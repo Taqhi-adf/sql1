@@ -1,0 +1,933 @@
+#Home work for happy weekend :
+Array Creation and Initialization
+1. How do you create a 1D NumPy array from a Python list?
+You can create a 1D NumPy array from a Python list using the `numpy.array()` function. 
+Here's how to do it:
+
+```python
+import numpy as np
+
+# Create a Python list
+python_list = [1, 2, 3, 4, 5]
+
+# Create a 1D NumPy array from the Python list
+array = np.array(python_list)
+
+print(array)
+```
+
+### Explanation:
+- `numpy.array(python_list)` converts the Python list into a NumPy array.
+
+The output will be:
+
+```
+[1 2 3 4 5]
+```
+
+This will give you a 1D NumPy array containing the elements from the original Python list.
+2. How do you create a 2D NumPy array from a list of lists?
+You can create a 2D NumPy array from a list of lists using the `numpy.array()` function. 
+Here's how to do it:
+
+```python
+import numpy as np
+
+# Create a list of lists
+list_of_lists = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+
+# Create a 2D NumPy array from the list of lists
+array = np.array(list_of_lists)
+
+print(array)
+```
+
+### Explanation:
+- `numpy.array(list_of_lists)` converts the list of lists into a 2D NumPy array.
+
+The output will be:
+
+```
+[[1 2 3]
+ [4 5 6]
+ [7 8 9]]
+```
+
+This will give you a 2D NumPy array where each inner list corresponds to a row in the array.
+3. How can you create an array of all zeros of shape (3, 4)?
+You can create an array of all zeros with a shape of (3, 4) using `numpy`'s `np.zeros()` function. Here's how to do it:
+
+```python
+import numpy as np
+
+# Create an array of zeros with shape (3, 4)
+array = np.zeros((3, 4))
+
+print(array)
+```
+
+### Explanation:
+- `np.zeros((3, 4))` creates a 2D array filled with zeros, 
+where the shape is specified as `(3, 4)`.
+
+The output will be:
+
+```
+[[0. 0. 0. 0.]
+ [0. 0. 0. 0.]
+ [0. 0. 0. 0.]]
+```
+
+This results in a 2D array with 3 rows and 4 columns, all initialized to zero.
+4. How can you create an array of all ones with shape (2, 5)?
+You can create an array of all ones with a shape of (2, 5) using `numpy`'s `np.ones()` function. Here's how to do it:
+
+```python
+import numpy as np
+
+# Create an array of ones with shape (2, 5)
+array = np.ones((2, 5))
+
+print(array)
+```
+
+### Explanation:
+- `np.ones((2, 5))` creates a 2D array filled with ones, 
+where the shape is specified as `(2, 5)`.
+
+The output will be:
+
+```
+[[1. 1. 1. 1. 1.]
+ [1. 1. 1. 1. 1.]]
+```
+
+This results in a 2D array with 2 rows and 5 columns, all initialized to one.
+5. How can you create an array with random floating-point numbers between 0 and 1 with shape (3, 3)?
+You can create an array filled with random floating-point numbers between 0 and 1 with a shape of (3, 3) using `numpy`'s `np.random.random()` function. Here's how to do it:
+
+```python
+import numpy as np
+
+# Create an array of shape (3, 3) with random floating-point numbers between 0 and 1
+array = np.random.random((3, 3))
+
+print(array)
+```
+
+### Explanation:
+- `np.random.random((3, 3))` generates a 2D array of shape `(3, 3)` 
+filled with random floating-point numbers in the range `[0.0, 1.0)`.
+
+The output will look something like this:
+
+```
+[[0.1444107  0.02898179 0.76468298]
+ [0.19360184 0.63742868 0.0041964 ]
+ [0.49358669 0.77547476 0.97023209]]
+```
+
+Each time you run this code, you'll get different random values within the specified range.
+6. How do you create an array with values ranging from 1 to 20?
+You can create an array with values ranging from 1 to 20 using `numpy`'s `np.arange()` function. Here's how to do it:
+
+```python
+import numpy as np
+
+# Create an array with values ranging from 1 to 20
+array = np.arange(1, 21)
+
+print(array)
+```
+
+### Explanation:
+- `np.arange(1, 21)` generates an array of integers starting from 1 up to (but not including) 21, effectively creating an array with values from 1 to 20.
+
+The output will be:
+
+```
+[ 1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20]
+```
+
+This results in a 1D array containing the integers from 1 to 20.
+7. How do you create an array of even numbers from 10 to 50?
+You can create an array of even numbers from 10 to 50 using `numpy`'s `np.arange()` function. Here's how to do it:
+
+```python
+import numpy as np
+
+# Create an array of even numbers from 10 to 50
+array = np.arange(10, 51, 2)  # Start at 10, go up to 50, with a step of 2
+
+print(array)
+```
+
+### Explanation:
+- `np.arange(10, 51, 2)` generates an array starting from 10 up to (but not including) 51, 
+with a step of 2, which gives you all the even numbers in that range.
+
+The output will be:
+
+```
+[10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 46 48 50]
+```
+
+This results in a 1D array containing all the even numbers from 10 to 50.
+8. How can you create a 1D array with 10 evenly spaced numbers between 0 and 100?
+You can create a 1D array with 10 evenly spaced numbers between 0 and 100 using `numpy`'s `np.linspace()` function. Here's how to do it:
+
+```python
+import numpy as np
+
+# Create a 1D array with 10 evenly spaced numbers between 0 and 100
+array = np.linspace(0, 100, num=10)
+
+print(array)
+```
+
+### Explanation:
+- `np.linspace(0, 100, num=10)` generates 10 evenly spaced numbers starting from 0 to 100, 
+inclusive.
+
+The output will be:
+
+```
+[  0.          11.11111111  22.22222222  33.33333333  44.44444444
+  55.55555556  66.66666667  77.77777778  88.88888889 100.        ]
+```
+
+This results in a 1D array containing 10 evenly spaced numbers from 0 to 100.
+9. How do you create an array with a specific data type (e.g., float)?
+You can create an array with a specific data type (such as `float`) using the `dtype` parameter in NumPy's `np.array()`, `np.zeros()`, `np.ones()`, or `np.empty()` functions. Here's how to do it for different scenarios:
+
+### Example 1: Creating an array from a list with a specific data type
+
+```python
+import numpy as np
+
+# Create an array from a list with data type float
+array = np.array([1, 2, 3, 4], dtype=float)
+
+print(array)
+```
+
+### Example 2: Creating an array of zeros with a specific data type
+
+```python
+# Create an array of zeros with shape (3, 4) and data type float
+array_zeros = np.zeros((3, 4), dtype=float)
+
+print(array_zeros)
+```
+
+### Example 3: Creating an array of ones with a specific data type
+
+```python
+# Create an array of ones with shape (2, 5) and data type float
+array_ones = np.ones((2, 5), dtype=float)
+
+print(array_ones)
+```
+
+### Example 4: Creating an empty array with a specific data type
+
+```python
+# Create an empty array with shape (3, 3) and data type float
+array_empty = np.empty((3, 3), dtype=float)
+
+print(array_empty)
+```
+
+### Explanation:
+- In all examples, the `dtype` parameter specifies the desired data type for the array. Using `dtype=float` ensures that the array will be of type float.
+
+The output for each example will show the created array with the specified data type.
+10. How do you create an array that is the same shape as another array, but filled with a constant value?
+You can create an array that has the same shape as another array, but filled with a constant value, using NumPy's `np.full_like()` function. Here's how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create an original array
+original_array = np.array([[1, 2, 3], [4, 5, 6]])
+
+# Create an array with the same shape as the original array, filled with a constant value (e.g., 7)
+constant_array = np.full_like(original_array, fill_value=7)
+
+print(constant_array)
+```
+
+### Explanation:
+- `np.full_like(original_array, fill_value=7)` creates a new array with the same shape and type as `original_array`, but filled with the constant value `7`.
+
+The output will be:
+
+```
+[[7 7 7]
+ [7 7 7]]
+```
+
+### Alternative Method
+
+You can also achieve this using `np.ones_like()` or `np.zeros_like()` combined with multiplication or addition:
+
+```python
+# Using np.ones_like() to create an array of the same shape filled with a constant value
+constant_array_alternative = np.ones_like(original_array) * 7
+
+print(constant_array_alternative)
+```
+
+This will yield the same result:
+
+```
+[[7 7 7]
+ [7 7 7]]
+```
+
+Both methods effectively create an array of the same shape as the original 
+but filled with the specified constant value.
+Inspecting Arrays
+11. How do you find the shape of an array?
+You can find the shape of a NumPy array using the `.shape` attribute. Here’s how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample array
+array = np.array([[1, 2, 3], [4, 5, 6]])
+
+# Find the shape of the array
+shape = array.shape
+
+print(shape)
+```
+
+### Explanation:
+- The `.shape` attribute returns a tuple representing the dimensions of the array. For a 2D array, the output will be in the form `(number of rows, number of columns)`.
+
+The output for the above example will be:
+
+```
+(2, 3)
+```
+
+This indicates that the array has 2 rows and 3 columns. 
+
+### Example with a 3D Array
+
+```python
+# Create a 3D array
+array_3d = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+
+# Find the shape of the 3D array
+shape_3d = array_3d.shape
+
+print(shape_3d)
+```
+
+The output will be:
+
+```
+(2, 2, 2)
+```
+
+This indicates that the 3D array has 2 blocks, 
+each containing 2 rows and 2 columns.
+12. How do you find the number of dimensions of an array?
+You can find the number of dimensions of a NumPy array using the `.ndim` attribute. Here's how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample array
+array = np.array([[1, 2, 3], [4, 5, 6]])
+
+# Find the number of dimensions of the array
+num_dimensions = array.ndim
+
+print(num_dimensions)
+```
+
+### Explanation:
+- The `.ndim` attribute returns an integer representing the number of dimensions of the array.
+
+The output for the above example will be:
+
+```
+2
+```
+
+This indicates that the array is a 2-dimensional array.
+
+### Example with a 3D Array
+
+```python
+# Create a 3D array
+array_3d = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+
+# Find the number of dimensions of the 3D array
+num_dimensions_3d = array_3d.ndim
+
+print(num_dimensions_3d)
+```
+
+The output will be:
+
+```
+3
+```
+
+This indicates that the 3D array has 3 dimensions. You can use the `.ndim` attribute on any NumPy 
+array to quickly find out its dimensionality.
+13. How can you find the size (number of elements) in an array?
+You can find the size (number of elements) in a NumPy array using the `.size` attribute. Here's how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample array
+array = np.array([[1, 2, 3], [4, 5, 6]])
+
+# Find the size (number of elements) in the array
+size = array.size
+
+print(size)
+```
+
+### Explanation:
+- The `.size` attribute returns an integer representing the total number of elements in the array.
+
+The output for the above example will be:
+
+```
+6
+```
+
+This indicates that the array has a total of 6 elements.
+
+### Example with a 3D Array
+
+```python
+# Create a 3D array
+array_3d = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+
+# Find the size of the 3D array
+size_3d = array_3d.size
+
+print(size_3d)
+```
+
+The output will be:
+
+```
+8
+```
+
+This indicates that the 3D array has a total of 8 elements. You can use the `.size` attribute on any NumPy array to quickly
+ determine how many elements it contains.
+14. How can you check the data type of the elements in a NumPy array?
+You can check the data type of the elements in a NumPy array using the `.dtype` attribute. Here’s how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample array
+array = np.array([1, 2, 3, 4])
+
+# Check the data type of the elements in the array
+data_type = array.dtype
+
+print(data_type)
+```
+
+### Explanation:
+- The `.dtype` attribute returns the data type of the elements in the array.
+
+The output for the above example will be:
+
+```
+int64
+```
+
+This indicates that the elements in the array are of type `int64` (integer type).
+
+### Example with a Float Array
+
+```python
+# Create an array with floating-point numbers
+float_array = np.array([1.0, 2.5, 3.2])
+
+# Check the data type of the elements in the float array
+float_data_type = float_array.dtype
+
+print(float_data_type)
+```
+
+The output will be:
+
+```
+float64
+```
+
+This indicates that the elements in the array are of type 
+`float64` (floating-point type).
+
+### Example with a String Array
+
+```python
+# Create an array with strings
+string_array = np.array(['apple', 'banana', 'cherry'])
+
+# Check the data type of the elements in the string array
+string_data_type = string_array.dtype
+
+print(string_data_type)
+```
+
+The output will be:
+
+```
+<U6
+```
+
+This indicates that the elements are of type `unicode` with a maximum string length of 6.
+
+You can use the `.dtype` attribute on any NumPy array to quickly determine the data type of its elements.
+15. How do you change the data type of an array to integers?
+You can change the data type of a NumPy array to integers using the `.astype()` method. Here's how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample array with floating-point numbers
+array = np.array([1.5, 2.3, 3.9, 4.1])
+
+# Change the data type of the array to integers
+int_array = array.astype(int)
+
+print(int_array)
+```
+
+### Explanation:
+- The `.astype(int)` method converts the elements of the array to the specified data type, which in this case is `int`.
+
+The output for the above example will be:
+
+```
+[1 2 3 4]
+```
+
+This shows that the floating-point numbers have been converted to integers, truncating the decimal part.
+
+### Example with a Different Data Type
+
+```python
+# Create an array with string representations of numbers
+string_array = np.array(['1', '2', '3', '4'])
+
+# Change the data type of the string array to integers
+int_array_from_string = string_array.astype(int)
+
+print(int_array_from_string)
+```
+
+The output will be:
+
+```
+[1 2 3 4]
+```
+
+This shows that the string representations of numbers have been successfully converted to integers.
+
+### Important Note
+- When converting to integers, if there are any decimal values, they will be truncated (not rounded).
+- If the array contains non-numeric values that cannot be converted to integers, a `ValueError` will be raised.
+
+You can use the `.astype()` method to convert the data type of a NumPy array to various types, not just integers. For example, you could also use 
+`float`, `str`, etc., depending on your needs.
+16. How do you find the index of the maximum element in a 1D array?
+You can find the index of the maximum element in a 1D NumPy array using the `np.argmax()` function. Here’s how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample 1D array
+array = np.array([1, 3, 2, 5, 4])
+
+# Find the index of the maximum element
+max_index = np.argmax(array)
+
+print(max_index)
+```
+
+### Explanation:
+- `np.argmax(array)` returns the index of the first occurrence of the maximum value in the array.
+
+The output for the above example will be:
+
+```
+3
+```
+
+This indicates that the maximum element (which is `5`) is located at index `3`.
+
+### Example with Negative Values
+
+```python
+# Create an array with negative values
+array_with_negatives = np.array([-1, -3, -2, -5, -4])
+
+# Find the index of the maximum element
+max_index_negatives = np.argmax(array_with_negatives)
+
+print(max_index_negatives)
+```
+
+The output will be:
+
+```
+0
+```
+
+This indicates that the maximum element (which is `-1`) is located at index `0`.
+
+### Important Note
+- If the array contains multiple occurrences of the maximum value, `np.argmax()` will return the index of the first occurrence.
+- For multi-dimensional arrays, `np.argmax()` can also be used with an additional axis argument to specify the dimension along which to find the maximum.
+
+You can use `np.argmax()` on any 1D NumPy array to quickly find the index of its maximum element.
+17. How can you find the sum of all elements in a 2D array?
+You can find the sum of all elements in a 2D NumPy array using the `np.sum()` function. Here’s how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample 2D array
+array_2d = np.array([[1, 2, 3],
+                     [4, 5, 6]])
+
+# Find the sum of all elements in the 2D array
+total_sum = np.sum(array_2d)
+
+print(total_sum)
+```
+
+### Explanation:
+- `np.sum(array_2d)` calculates the sum of all elements in the 2D array.
+
+The output for the above example will be:
+
+```
+21
+```
+
+This indicates that the sum of all elements in the array (1 + 2 + 3 + 4 + 5 + 6) is `21`.
+
+### Example with a Larger 2D Array
+
+```python
+# Create a larger 2D array
+array_2d_large = np.array([[7, 8, 9],
+                            [10, 11, 12]])
+
+# Find the sum of all elements in the larger 2D array
+total_sum_large = np.sum(array_2d_large)
+
+print(total_sum_large)
+```
+
+The output will be:
+
+```
+57
+```
+
+### Summing Along Specific Axes
+You can also sum the elements along a specific axis by providing the `axis` parameter:
+
+- To sum along the columns (axis 0):
+
+```python
+# Sum along the columns
+sum_columns = np.sum(array_2d, axis=0)
+
+print(sum_columns)  # Output: [5 7 9]
+```
+
+- To sum along the rows (axis 1):
+
+```python
+# Sum along the rows
+sum_rows = np.sum(array_2d, axis=1)
+
+print(sum_rows)  # Output: [ 6 15]
+```
+
+### Summary
+Using `np.sum()` allows you to efficiently find the sum of all elements in a 2D array
+or sum along specific dimensions as needed.
+18. How do you compute the cumulative sum of an array’s elements?
+You can compute the cumulative sum of a NumPy array’s elements using the `np.cumsum()` function. This function returns an array where each element at index `i` is the sum of the elements from the original array up to index `i`. Here's how to use it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample 1D array
+array = np.array([1, 2, 3, 4])
+
+# Compute the cumulative sum of the array
+cumulative_sum = np.cumsum(array)
+
+print(cumulative_sum)
+```
+
+### Explanation:
+- `np.cumsum(array)` calculates the cumulative sum of the elements in the array.
+
+The output for the above example will be:
+
+```
+[ 1  3  6 10]
+```
+
+This indicates:
+- The first element is `1`.
+- The second element is `1 + 2 = 3`.
+- The third element is `1 + 2 + 3 = 6`.
+- The fourth element is `1 + 2 + 3 + 4 = 10`.
+
+### Example with a 2D Array
+
+```python
+# Create a sample 2D array
+array_2d = np.array([[1, 2, 3],
+                     [4, 5, 6]])
+
+# Compute the cumulative sum of the 2D array
+cumulative_sum_2d = np.cumsum(array_2d)
+
+print(cumulative_sum_2d)
+```
+
+The output will be:
+
+```
+[ 1  3  6 10 15 21]
+```
+
+In this case, the cumulative sum is computed in a flattened manner, treating the 2D array as a 1D array.
+
+### Cumulative Sum Along a Specific Axis
+You can also compute the cumulative sum along a specific axis by providing the `axis` parameter:
+
+- To compute the cumulative sum along the rows (axis 0):
+
+```python
+# Cumulative sum along rows
+cumulative_sum_rows = np.cumsum(array_2d, axis=0)
+
+print(cumulative_sum_rows)
+```
+
+The output will be:
+
+```
+[[1 2 3]
+ [5 7 9]]
+```
+
+- To compute the cumulative sum along the columns (axis 1):
+
+```python
+# Cumulative sum along columns
+cumulative_sum_columns = np.cumsum(array_2d, axis=1)
+
+print(cumulative_sum_columns)
+```
+
+The output will be:
+
+```
+[[ 1  3  6]
+ [ 4  9 15]]
+```
+
+### Summary
+You can use `np.cumsum()` to efficiently compute the cumulative sum of an array's elements, whether for 1D or 2D arrays, and specify the axis 
+for cumulative sums along specific dimensions.
+19. How do you find the mean of all elements in an array?
+You can find the mean (average) of all elements in a NumPy array using the `np.mean()` function. Here's how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample array
+array = np.array([1, 2, 3, 4, 5])
+
+# Find the mean of all elements in the array
+mean_value = np.mean(array)
+
+print(mean_value)
+```
+
+### Explanation:
+- `np.mean(array)` calculates the mean of all elements in the array.
+
+The output for the above example will be:
+
+```
+3.0
+```
+
+This indicates that the mean of the elements (1, 2, 3, 4, 5) is `3.0`.
+
+### Example with a 2D Array
+
+```python
+# Create a sample 2D array
+array_2d = np.array([[1, 2, 3],
+                     [4, 5, 6]])
+
+# Find the mean of all elements in the 2D array
+mean_value_2d = np.mean(array_2d)
+
+print(mean_value_2d)
+```
+
+The output will be:
+
+```
+3.5
+```
+
+### Mean Along Specific Axes
+You can also compute the mean along a specific axis by providing the `axis` parameter:
+
+- To find the mean along the rows (axis 0):
+
+```python
+# Mean along the rows
+mean_rows = np.mean(array_2d, axis=0)
+
+print(mean_rows)  # Output: [2.5 3.5 4.5]
+```
+
+- To find the mean along the columns (axis 1):
+
+```python
+# Mean along the columns
+mean_columns = np.mean(array_2d, axis=1)
+
+print(mean_columns)  # Output: [2. 5.]
+```
+
+### Summary
+You can use `np.mean()` to efficiently find the mean of all elements in a NumPy array or compute
+the mean along specific dimensions as needed.
+20. How do you check if any element in an array is greater than a specified value?
+You can check if any element in a NumPy array is greater than a specified value using the `np.any()` function combined with a comparison operation. Here’s how to do it:
+
+### Example
+
+```python
+import numpy as np
+
+# Create a sample array
+array = np.array([1, 2, 3, 4, 5])
+
+# Specify the value to compare
+value = 3
+
+# Check if any element in the array is greater than the specified value
+is_any_greater = np.any(array > value)
+
+print(is_any_greater)
+```
+
+### Explanation:
+- The expression `array > value` creates a Boolean array where each element indicates whether the corresponding element in `array` is greater than `value`.
+- `np.any()` checks if any of the values in this Boolean array are `True`.
+
+The output for the above example will be:
+
+```
+True
+```
+
+This indicates that there are elements in the array that are greater than `3`.
+
+### Example with a Different Value
+
+```python
+# Check if any element is greater than 5
+is_any_greater_than_5 = np.any(array > 5)
+
+print(is_any_greater_than_5)
+```
+
+The output will be:
+
+```
+False
+```
+
+### Summary
+Using `np.any()` along with a comparison operation allows you to easily check if any elements in a NumPy array meet a specified condition,
+such as being greater than a certain value.
+
+Array Mathematics
+21. How do you add two NumPy arrays element-wise?
+22. How can you subtract two arrays element-wise?
+23. How do you multiply two arrays element-wise?
+24. How do you divide one array by another element-wise?
+25. How can you calculate the square root of each element in an array?
+26. How can you raise every element in an array to the power of 2?
+27. How can you compute the dot product of two matrices?
+28. How do you calculate the exponential of each element in an array?
+29. How do you compute the element-wise maximum of two arrays?
+30. How do you compute the product of all elements in an array?
+
+Indexing and Slicing
+31. How do you access the first element of a 1D array?
+32. How do you access the last element of a 1D array?
+33. How do you slice a 1D array to get the elements from index 2 to 5?
+34. How do you access the element at row 1, column 2 of a 2D array?
+35. How do you extract the second row from a 2D array?
+36. How do you extract the last column from a 2D array?
+37. How can you reverse the elements in a 1D array?
+38. How do you slice a 2D array to get the top-left 2x2 subarray?
+39. How can you replace all elements greater than a given value with a specified value?
+40. How do you use fancy indexing to access the elements at indices [1, 3, 5] of a 1D array?
+
+Array Manipulation
+41. How do you reshape a 1D array of 12 elements into a 2D array of shape (4, 3)?
+42. How can you flatten a 2D array into a 1D array?
+43. How do you concatenate two 1D arrays?
+44. How can you concatenate two 2D arrays vertically (row-wise)?
+45. How can you concatenate two 2D arrays horizontally (column-wise)?
+46. How do you split a 1D array into three equal parts?
+47. How do you split a 2D array into multiple sub-arrays along rows?
+48. How do you transpose a 2D array?
+49. How do you remove duplicate elements from a 1D array?
+50. How do you append a new column to an existing 2D array?
