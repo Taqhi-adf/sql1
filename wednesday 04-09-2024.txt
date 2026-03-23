@@ -1,0 +1,105 @@
+#Checking the python syntax for output - display: print()
+# hash# tag is used for comments or only for programmer information
+print("Welcome to CTE Academy!")
+#4.9.2024 WEDNESDAY
+#Fundamentals of Python --- for the applications to Data Science, AI, ML
+
+#variables
+#assigning a data / value to a variable
+x = 1
+#x is a variable
+#= is operator
+#1 is data / value
+#x = 1 is an expression
+print(x)
+#data types - type of data ---> data structures
+x = 1
+y = 2
+
+z = 3.5
+
+a = "apple"
+b = "banana"
+c = "carrot"
+
+l = True
+m = False
+
+print(x)
+print(y)
+print(z)
+print(a)
+print(b)
+print(c)
+print(l)
+print(m)
+#type() - it gives data type of a variable
+
+print(type(x))
+print(type(y))
+print(type(z))
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(l))
+print(type(m))
+#Arithmetic operators:
+'''
+#1. addition +
+#2. subtraction -
+#3. multiplication *
+#4. division /
+#5. floor division // -- only give integer part
+#6. modulus % --- give remainder
+#7. exponential ** --- power of the number to the base
+'''
+
+x = 4
+y = 2
+
+print(x+y)
+print(x-y)
+print(x*y)
+print(x/y) 5/2 --- 2.5 -- normal division.
+print(x//y) 5//2 -- 2*2 = 4 (1 is remainder) --- integer part of the answer
+print(x%y) #4%2 --- remainder of the answer
+print(x**y) #x^y 4^2 4*4 = 16
+#home-work-1
+1) define 10 variables and assign different data types values to them.
+2) display the values
+3) display types of the values
+4) define 2 variables. use arithemetic operators, print them.
+#homework-2
+Variables
+1. Q1: Create a variable `x` and assign it the value 10. What is the type of `x`?
+2. Q2: Write a Python program that swaps the values of two variables `a` and `b`.
+3. Q3: Create a variable `name` and assign it your full name as a string. Print the variable.
+4. Q4: Declare a variable `is_student` and assign it the value `True`. What is the type of `is_student`?
+5. Q5: Assign the result of `5 + 10 * 3` to a variable `result`. What is the value of `result`?
+
+Data Types
+6. Q6: What is the type of the following variable: `temperature = 36.5`?
+7. Q7: Write a Python program to convert the integer `100` to a string and print it.
+8. Q8: Create a list `fruits` containing the names of three fruits. Access the second fruit in the list.
+9. Q9: Create a tuple `coordinates` with values `(10, 20, 30)`. Can you change the first value to `15`? Why or why not?
+10. Q10: Write a Python program that checks the type of a variable `data` and prints whether it is an integer, float, string, or list.
+
+Arithmetic Operators
+11. Q11: Write a Python program that adds two numbers and prints the result.
+12. Q12: Calculate the remainder when `25` is divided by `4` and store the result in a variable `remainder`. Print the value.
+13. Q13: Write a Python program to calculate `3` to the power of `4` using the exponentiation operator.
+14. Q14: If `a = 15` and `b = 4`, what is the result of `a // b`?
+15. Q15: Write a program that multiplies two floating-point numbers and prints the result.
+
+Mixed Concepts
+16. Q16: Create variables `length` and `width` with values `5` and `3`, respectively. Calculate and print the area of a rectangle.
+17. Q17: Write a Python program that prompts the user to input their age and then prints the age plus 5 years.
+18. Q18: If `x = 10` and `y = 3`, write a program that calculates `x / y` and prints the result rounded to 2 decimal places.
+19. Q19: Write a Python program that takes the radius of a circle as input and calculates the area using the formula `π * radius  2`. Assume `π = 3.14`.
+20. Q20: Write a Python program to perform the following operations on two variables `a = 20` and `b = 7`:
+    - Addition
+    - Subtraction
+    - Multiplication
+    - Division
+    - Modulus
+    - Floor Division

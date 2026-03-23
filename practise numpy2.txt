@@ -1,0 +1,325 @@
+#1. Extract the element `25` from `arr = np.array([[10, 20], [25, 30]])`.
+import numpy as np                           |0   1
+arr = np.array([[10, 20], [25, 30]])        0|10 20
+element = arr[1, 0]                         1|25 30
+print(element)                              
+
+#2. Given `arr = np.array([[4, 8, 12], [16, 20, 24], [28, 32, 36]])`, extract the element `20`.
+import numpy as np                                                    |0(-3)  1(-2)   2(-1)
+arr = np.array([[4, 8, 12], [16, 20, 24], [28, 32, 36]])         (-3)0|4,     8,      12 
+element = arr[1, 1] 						 (-2)1|16,    20,     24 
+print(element)							 (-1)2|28,    32,     36
+
+#3. Extract the last element from the first row in `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+element = arr[0, -1]
+print(element)
+
+#4. Retrieve the first element from the last row in `arr = np.array([[11, 12], [13, 14], [15, 16]])`.
+import numpy as np
+arr = np.array([[11, 12], [13, 14], [15, 16]])
+element = arr[-1, 0]
+print(element)
+
+#5. Extract the middle element `5` from `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+element = arr[1, 1]
+print(element)
+
+#6. Given `arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])`, extract `[[4, 6], [10, 12]]`.
+import numpy as np
+arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])
+# Extract the subarray [[4, 6], [10, 12]] by slicing rows 0 and 1, columns 1 and 2
+subarray = arr[0:2, 1:3]
+print(subarray)
+
+#7. From `arr = np.array([[1, 3, 5], [7, 9, 11], [13, 15, 17]])`, extract `[[7, 9], [13, 15]]`.
+import numpy as np
+arr = np.array([[1, 3, 5], [7, 9, 11], [13, 15, 17]])
+# Extract the subarray [[7, 9], [13, 15]] by slicing rows 1 and 2, columns 0 and 1
+subarray = arr[1:3, 0:2]
+print(subarray)
+
+#8. Extract a 2x2 subarray from `arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])` starting from the first element.
+import numpy as np
+arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])
+# Extract the 2x2 subarray starting from the first element
+subarray = arr[0:2, 0:2]
+print(subarray)
+
+9. Given `arr = np.array([[3, 6, 9], [12, 15, 18], [21, 24, 27]])`, extract `[[6, 9], [15, 18]]`.
+import numpy as np
+arr = np.array([[3, 6, 9], [12, 15, 18], [21, 24, 27]])
+# Extract the subarray [[6, 9], [15, 18]] by slicing rows 0 and 1, columns 1 and 2
+subarray = arr[0:2, 1:3]
+print(subarray)
+
+#10. From `arr = np.array([[2, 4, 6, 8], [10, 12, 14, 16], [18, 20, 22, 24]])`, extract the last two columns.
+import numpy as np
+arr = np.array([[2, 4, 6, 8], [10, 12, 14, 16], [18, 20, 22, 24]])
+last_two_columns = arr[:, -1:]
+print(last_two_columns)
+
+#11. Extract the entire first row from `arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])`.
+import numpy as np
+arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])
+first_row = arr[0]
+print(first_row)
+
+#12. Given `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`, extract the last row.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+last_row = arr[-1]
+print(last_row)
+
+#13. Retrieve the first column from `arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])`.
+import numpy as np
+arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])
+first_column = arr[:, 0]
+print(first_column)
+
+#14. Extract the second column from `arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])`.
+import numpy as np
+arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])
+second_column = arr[:, 1]
+print(second_column)
+
+#15. Retrieve both the first and last columns from `arr = np.array([[1, 3, 5], [7, 9, 11], [13, 15, 17]])`.
+import numpy as np
+arr = np.array([[1, 3, 5], [7, 9, 11], [13, 15, 17]])
+first_and_last_columns = arr[:, [0, -1]]
+print(first_and_last_columns)
+
+#16. Extract every other element from the first row of `arr = np.array([[2, 4, 6, 8], [10, 12, 14, 16], [18, 20, 22, 24]])`.
+import numpy as np
+arr = np.array([[2, 4, 6, 8], [10, 12, 14, 16], [18, 20, 22, 24]])
+every_other_element = arr[0, ::2]
+print(every_other_element)
+
+#17. Given `arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])`, extract every other row.
+import numpy as np
+arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])
+every_other_row = arr[::2]
+print(every_other_row)
+
+#18. From `arr = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14, 15, 16]])`, extract every other column.
+import numpy as np
+arr = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14, 15, 16]])
+every_other_column = arr[:, ::2]
+print(every_other_column)
+
+#19. Retrieve every element from the second row of `arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])` in reverse order.
+import numpy as np
+arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])
+reverse_second_row = arr[1, ::-1]
+print(reverse_second_row)
+
+#20. Extract every third element from the array `arr = np.array([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10], [11, 12, 13, 14, 15]])`.
+import numpy as np
+arr = np.array([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10], [11, 12, 13, 14, 15]])
+every_third_element = arr.flatten()[::3]
+print(every_third_element)
+
+#21. Reverse all rows in `arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])`.
+import numpy as np
+arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])
+reversed_rows = arr[:, ::-1]
+print(reversed_rows)
+
+#22. Reverse all columns in `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+reversed_columns = arr[::-1, :]
+print(reversed_columns)
+
+#23. Given `arr = np.array([[3, 6, 9], [12, 15, 18], [21, 24, 27]])`, reverse both rows and columns.
+import numpy as np
+arr = np.array([[3, 6, 9], [12, 15, 18], [21, 24, 27]])
+reversed_both = arr[::-1, ::-1]
+print(reversed_both)
+
+#24. Reverse the first row in `arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])`.
+import numpy as np
+arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])
+arr[0] = arr[0][::-1]
+print(arr)
+
+#25. Reverse the second column in `arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])`.
+import numpy as np
+arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])
+arr[:, 1] = arr[:, 1][::-1]
+print(arr)
+
+#26. Change the middle element to `99` in `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+arr[1, 1] = 99  # Change the middle element (row 1, column 1)
+print(arr)
+
+#27. Set all elements in the last row to `0` in `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+arr[-2] = 0  # Set all elements in the last row to 0
+print(arr)
+
+#28. Given `arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])`, set all elements in the first column to `100`.
+import numpy as np
+arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])
+arr[:, 2] = 100  # Set all elements in the first column to 100
+print(arr)
+
+#29. In `arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])`, change all elements in the second row to `-1`.
+import numpy as np
+arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])
+arr[-1] = -1  # Set all elements in the second row to -1
+print(arr)
+
+#30. Replace the last element of each row in `arr = np.array([[1, 3, 5], [7, 9, 11], [13, 15, 17]])` with `0`.
+import numpy as np
+arr = np.array([[1, 3, 5], [7, 9, 11], [13, 15, 17]])
+arr[:,-1] = 0
+print(arr)
+
+#31. Replace all elements greater than `15` with `0` in `arr = np.array([[10, 15, 20], [25, 30, 35]])`.
+import numpy as np
+arr = np.array([[10, 15, 20], [25, 30, 35]])
+arr[arr > 15] = 0  # Replace all elements greater than 15 with 0
+print(arr)
+
+
+#32. Set all even numbers to `-1` in `arr = np.array([[2, 3, 4], [5, 6, 7], [8, 9, 10]])`.
+import numpy as np
+arr = np.array([[2, 3, 4], [5, 6, 7], [8, 9, 10]])
+arr[arr % 2 == 0] = -1  # Replace all even numbers with -1
+print(arr)
+
+#33. Replace all elements divisible by `3` with `99` in `arr = np.array([[3, 6, 9], [12, 15, 18], [21, 24, 27]])`.
+import numpy as np
+arr = np.array([[3, 6, 9], [12, 15, 18], [21, 24, 27]])
+arr[arr % 3 == 0] = 99  # Replace all elements divisible by 3 with 99
+print(arr)
+
+#34. From `arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])`, create a new array of only values greater than `20`.
+import numpy as np
+arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])
+new_array = arr[arr > 20]  # Create a new array with values greater than 20
+print(new_array)
+
+#35. Find indices where elements are even in `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+         
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+even_indices = np.where(arr % 2 == 0)  # Find indices of even elements
+print(even_indices)
+
+#36. Swap the first and last rows in `arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])`.
+import numpy as np
+arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])
+arr[[0, -1]] = arr[[-1, 0]]  # Swap the first and last rows
+print(arr)
+
+
+#37. Swap the first and second columns in `arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])`.
+import numpy as np
+arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])
+arr[:, [0, 1]] = arr[:, [1, 0]]  # Swap the first and second columns
+print(arr)
+
+
+#38. Remove the last row from `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+arr_without_last_row = arr[:-1]  # Remove the last row
+print(arr_without_last_row)
+
+#39. Insert a row of all `0`s in the middle of `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+zero_row = np.zeros((1, arr.shape[1]))  # Create a row of zeros with the same number of columns
+arr_with_zero_row = np.insert(arr, 1, zero_row, axis=0)  # Insert the zero row in the middle (index 1)
+print(arr_with_zero_row)
+
+#40. Add a column of all `1`s to the start of `arr = np.array([[2, 3], [4, 5], [6, 7]])`.
+import numpy as np
+arr = np.array([[2, 3], [4, 5], [6, 7]])
+ones_column = np.ones((arr.shape[0], 1))  # Create a column of ones with the same number of rows
+arr_with_ones = np.insert(arr, 0, ones_column, axis=1)  # Insert the ones column at index 0
+print(arr_with_ones)
+
+2nd method: 
+import numpy as np
+arr = np.array([[2,3],[4,5],[6,7]])
+ones_column = np.ones((arr.shape[0],1))
+arr_with_ones = np.column_stack((ones_column,arr))
+print(arr_with_ones)
+
+41. Sum all elements in the first row of `arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])`.
+import numpy as np
+arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])
+sum_first_row = np.sum(arr[0])  # Sum all elements in the first row
+print(sum_first_row)
+
+#42. Calculate the mean of elements in the last column in `arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])`.
+import numpy as np
+arr = np.array([[5, 10, 15], [20, 25, 30], [35, 40, 45]])
+mean_last_column = np.mean(arr[:, -1])  # Calculate the mean of the last column
+print(mean_last_column)
+
+#43. Find the maximum in the second row of `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+max_in_second_row = np.max(arr[1])  # Find the maximum in the second row
+print(max_in_second_row)
+
+#44. Compute the product of all elements in the first column of `arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])`.
+import numpy as np
+arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])
+product_first_column = np.prod(arr[:, 0])  # Compute the product of the first column
+print(product_first_column)
+
+#45. Find the minimum in the last row of `arr = np.array([[3, 6, 9], [12, 15, 18], [21, 24, 27]])`.
+import numpy as np
+arr = np.array([[3, 6, 9], [12, 15, 18], [21, 24, 27]])
+min_in_last_row = np.min(arr[-1])  # Find the minimum in the last row
+print(min_in_last_row)
+
+46. Extract rows with even index values from `arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])`.
+import numpy as np                                                         0   1   2
+arr = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])               0|10, 20, 30  
+even_index_rows = arr[::2]  # Extract rows with even indices             1|40, 50, 60 
+print(even_index_rows)                                                   2|70, 80, 90
+
+#47. Extract columns with odd index values in `arr = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])`.
+import numpy as np                                                         0   1   2   3   
+arr = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]])            0|1,  2,  3,  4 
+odd_index_columns = arr[:, 1::2]  # Extract columns with odd indices     1|5,  6,  7,  8 
+print(odd_index_columns)                                                 2|9,  10, 11, 12
+
+#48. Create a transposed view of `arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])`.
+import numpy as np
+arr = np.array([[2, 4, 6], [8, 10, 12], [14, 16, 18]])
+arr_transposed = arr.T  # Transpose the array
+print(arr_transposed)
+
+#49. Extract a diagonal subarray from `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+diagonal_elements = np.diagonal(arr)  # Extract the main diagonal
+print(diagonal_elements)
+
+#50. Add `10` to all elements in the second row of `arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])`.
+import numpy as np
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+arr[1] += 10  # Add 10 to each element in the second row
+print(arr)
+
+
+
+
+
+
+
+
+

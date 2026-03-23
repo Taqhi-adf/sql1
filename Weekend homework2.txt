@@ -1,0 +1,1998 @@
+1.Python Program to Check if a Number is Odd or Even
+
+Given a number and our task is to check number is Even or Odd using Python. 
+Those numbers which are completely divisible by 2 or give 0 as the remainder are known as even number 
+and those that are not or gives a remainder other than 0 are known as odd numbers.
+
+Example:
+Input: 2
+Output: Even number
+
+Input: 41
+Output: Odd Number
+Check Even or Odd Number using the modulo operator in Python
+In this method, we use the modulo operator (%) to check if the number is even or odd in Python. 
+The Modulo operator returns the remainder when divided by any number so, 
+we will evaluate the x%2, and if the result is 0 a number is even otherwise it is an odd number.
+
+
+x = 24
+   
+if x % 24 == 0:
+    print(x,"Is Even Number")
+else:
+    print(x, "Is Odd Number")
+     
+y = 19
+   
+if y % 19 == 0:
+    print(y,"Is Even Number")
+else:
+    print(y, "Is Odd Number")
+Output
+24 Is Even Number
+19 Is Even Number
+
+#Time Complexity : O(1)
+#Auxiliary Space : O(1)
+
+Check Even or Odd Numbers using recursion in Python
+We use the concept of getting the remainder without using the modulus operator by subtracting the number by 2. 
+In the below code, we are calling the recursion function by subtracting the number by 2. 
+In the base condition, we are checking whether the n becomes equal to 1 or 0. 
+If n==1 it is odd and if n==0 number is even.
+
+
+# defining the function having the one parameter as input
+def evenodd(n):
+     
+    # if remainder is 0 then num is even
+    if(n==0):
+        return True
+       
+    # if remainder is 1 then num is odd
+    elif(n==1):
+        return False
+    else:
+        return evenOdd(n-2)
+       
+num=33
+ 
+if(evenOdd(num)):
+    print(num,"num is even")
+else:
+    print(num,"num is odd")
+Output
+33 num is odd
+
+Time Complexity: O(n/2)
+Auxiliary Space: O(1)
+
+Check Even or Odd Numbers using & operator in Python
+If we observe the binary representation of a number we will know that the rightmost bit of every odd number is 1 for even numbers it is 0. Bitwise AND (&) operator gives 1 only for (1&1) otherwise it gives 0. So, knowing this we are going to evaluate the bitwise AND of a number with 1 and if the result is 1 number is odd, and if it is 0 number is even. For example, 5 & 1 are evaluated as given below.
+
+   1 0 1 - 5    
+ & 0 0 1 - 1   
+   -----
+   0 0 1 - 1    
+   -----
+
+# defining the function having
+# the one parameter as input
+ 
+def evenOdd(n):
+ 
+  # if n&1 == 0, then num is even
+  if n & 1:
+    return False
+  # if n&1 == 1, then num is odd
+  else:
+    return True
+ 
+ 
+# Input by geeks
+num = 3
+if(evenOdd(num)):
+    print(num, "num is even")
+else:
+    print(num, "num is odd")
+Output
+3 num is odd
+
+Time Complexity : O(1)
+Auxiliary Space : O(1)
+
+
+
+Python program to count Even and Odd numbers in a List
+
+How to check if a number is odd or even in Python
+Similar Reads
+Program to check if a number is Positive, Negative, Odd, Even, Zero
+Given a number n, the task is to check whether the given number is positive, negative, odd, even, or zero. Method 1 : A number is positive if it is greater than zero. We check this in the expression of if.If it is False, the number will either be zero or negative.This is also tested in subsequent expressions.In the case of odd and even A number is
+15 min read
+Python Program To Check Whether The Length Of Given Linked List Is Even Or Odd
+Given a linked list, the task is to make a function which checks whether the length of the linked list is even or odd. Examples: Input : 1-&gt;2-&gt;3-&gt;4-&gt;NULL Output : Even Input : 1-&gt;2-&gt;3-&gt;4-&gt;5-&gt;NULL Output : OddRecommended: Please solve it on "PRACTICE" first, before moving on to the solution. Method 1: Count the codes linea
+4 min read
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Program to create grade calculator in Python
+---------------------------------------------------------------------------------------------------------------
+Given different scored marks of students. We need to find a Grade Calculator in Python. 
+The test score is an average of the respective marks scored in assignments, tests, and lab work. 
+The final test score is assigned using the below formula.
+
+10% of marks scored from submission of Assignments
+70% of marks scored from Test
+20% of marks scored in Lab-Works
+The grade will be calculated according to the:
+
+1. score >= 90 : "A"
+2. score >= 80 : "B"
+3. score >= 70 : "C"
+4. score >= 60 : "D"
+Also, calculate the total class average and letter grade of the class.
+
+Create a Grade Calculator in Python
+Enter Marks Obtained from 5 Subjects to get your Grade.
+
+Python3
+print("Enter Marks Obtained in 5 Subjects: ")
+total1 = 44
+total2 = 67
+total3 = 76
+total4 = 99
+total5 = 58
+ 
+tot = total1 + total2 + total3 + total4 + total5
+avg = tot / 5
+ 
+if avg >= 91 and avg <= 100:
+    print("Your Grade is A1")
+elif avg >= 81 and avg < 91:
+    print("Your Grade is A2")
+elif avg >= 71 and avg < 81:
+    print("Your Grade is B1")
+elif avg >= 61 and avg < 71:
+    print("Your Grade is B2")
+elif avg >= 51 and avg < 61:
+    print("Your Grade is C1")
+elif avg >= 41 and avg < 51:
+    print("Your Grade is C2")
+elif avg >= 33 and avg < 41:
+    print("Your Grade is D")
+elif avg >= 21 and avg < 33:
+    print("Your Grade is E1")
+elif avg >= 0 and avg < 21:
+    print("Your Grade is E2")
+else:
+    print("Invalid Input!")
+Output:
+
+Enter Marks Obtained in 5 Subjects: 
+Your Grade is B1
+Optimized code to create a grade calculator in Python
+Python3
+# Creating a dictionary which
+# consists of the student name,
+# assignment result test results
+# and their respective lab results
+ 
+# 1. Jack's dictionary
+jack = {"name": "Jack Frost",
+        "assignment": [80, 50, 40, 20],
+        "test": [75, 75],
+        "lab": [78.20, 77.20]
+        }
+ 
+# 2. James's dictionary
+james = {"name": "James Potter",
+         "assignment": [82, 56, 44, 30],
+         "test": [80, 80],
+         "lab": [67.90, 78.72]
+         }
+ 
+# 3. Dylan's dictionary
+dylan = {"name": "Dylan Rhodes",
+         "assignment": [77, 82, 23, 39],
+         "test": [78, 77],
+         "lab": [80, 80]
+         }
+ 
+# 4. Jessica's dictionary
+jess = {"name": "Jessica Stone",
+        "assignment": [67, 55, 77, 21],
+        "test": [40, 50],
+        "lab": [69, 44.56]
+        }
+ 
+# 5. Tom's dictionary
+tom = {"name": "Tom Hanks",
+       "assignment": [29, 89, 60, 56],
+       "test": [65, 56],
+       "lab": [50, 40.6]
+       }
+ 
+# Function calculates average
+ 
+ 
+def get_average(marks):
+    total_sum = sum(marks)
+    total_sum = float(total_sum)
+    return total_sum / len(marks)
+ 
+# Function calculates total average
+ 
+ 
+def calculate_total_average(students):
+    assignment = get_average(students["assignment"])
+    test = get_average(students["test"])
+    lab = get_average(students["lab"])
+ 
+    # Return the result based
+    # on weightage supplied
+    # 10 % from assignments
+    # 70 % from test
+    # 20 % from lab-works
+    return (0.1 * assignment +
+            0.7 * test + 0.2 * lab)
+ 
+ 
+# Calculate letter grade of each student
+def assign_letter_grade(score):
+    if score >= 90:
+        return "A"
+    elif score >= 80:
+        return "B"
+    elif score >= 70:
+        return "C"
+    elif score >= 60:
+        return "D"
+    else:
+        return "E"
+ 
+# Function to calculate the total
+# average marks of the whole class
+ 
+ 
+def class_average_is(student_list):
+    result_list = []
+ 
+    for student in student_list:
+        stud_avg = calculate_total_average(student)
+        result_list.append(stud_avg)
+        return get_average(result_list)
+ 
+ 
+# Student list consisting the
+# dictionary of all students
+students = [jack, james, dylan, jess, tom]
+ 
+# Iterate through the students list
+# and calculate their respective
+# average marks and letter grade
+for i in students:
+    print(i["name"])
+    print("=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=")
+    print("Average marks of %s is : %s " % (i["name"],
+                            calculate_total_average(i)))
+ 
+    print("Letter Grade of %s is : %s" % (i["name"],
+             assign_letter_grade(calculate_total_average(i))))
+ 
+    print()
+ 
+ 
+# Calculate the average of whole class
+class_av = class_average_is(students)
+ 
+print("Class Average is %s" % (class_av))
+print("Letter Grade of the class is %s "
+      % (assign_letter_grade(class_av)))
+Output
+Jack Frost
+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=
+Average marks of Jack Frost is : 72.79 
+Letter Grade of Jack Frost is : C
+
+James Potter
+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=
+Average marks of James Potter is : 75.962 
+Letter Grade of James Potter is : C
+
+Dylan Rhodes
+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=
+Average marks of Dylan Rhodes is : 75.775 
+Letter Grade of Dylan Rhodes is : C
+
+Jessica Stone
+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=
+Average marks of Jessica Stone is : 48.356 
+Letter Grade of Jessica Stone is : E
+
+Tom Hanks
+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=
+Average marks of Tom Hanks is : 57.26 
+Letter Grade of Tom Hanks is : E
+
+Class Average is 72.79
+Letter Grade of the class is C 
+Time Complexity: O(n*l), Here n is the number of students and l is the total number of subjects
+Auxiliary Space: O(1), As constant extra space is used.
+
+Three 90 Challenge is back on popular demand! After processing refunds worth INR 1CR+, we are back with the offer if you missed it the first time. Get 90% course fee refund in 90 days. Avail now!
+"This course is very well structured and easy to learn. Anyone with zero experience of data science, python or ML can learn from this. This course makes things so easy that anybody can learn on their own. It's helping me a lot. Thanks for creating such a great course."-  Ayushi Jain | Placed at Microsoft
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+program to check if a given year is a leap year.
+---------------------------
+Python programming to create a simple yet effective 
+Example:
+
+Check If A Given Year Is Leap Year Using Modulo Operator.
+
+
+def is_leap_year_modulo(year):
+    return (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0)
+
+# Example
+year_to_check = 2024
+result_modulo = is_leap_year_modulo(year_to_check)
+print(f"{year_to_check} is a leap year: {result_modulo}")
+
+Output
+2024 is a leap year: True
+Explanation:In this example, The function `is_leap_year_modulo` checks if a given year is a leap year using the modulo operator 
+to verify divisibility by 4, excluding years divisible by 100 unless divisible by 400. 
+The provided example checks if the year 2024 is a leap year.
+
+Python Program To Check If A Given Year Is Leap Year
+Main Logic
+
+The determination of leap years involves a set of rules that can be expressed mathematically. 
+The main logic behind leap year detection is based on the following criteria:
+
+If a year is divisible by 4, it is a leap year.
+However, if that year is divisible by 100, it is not a leap year, unless…
+It is also divisible by 400, in which case, it is a leap year.
+Expressed in mathematical form, the conditions can be written as follows:
+
+(year % 4 = 0) && ((year % 100 ≠ 0) ∥∥ (year % 400 = 0))
+(year % 4 = 0) && ((year % 100 = 0) ∥∥ (year % 400 = 0))
+
+Below, are the methods for Python programs to Check If A Given Year Is a Leap Year.
+
+Table of Content
+
+Python Program To Check If A Given Year Is Leap Year
+Check If A Given Year Is Leap Year Using Calendar Module
+Check If A Given Year Is Leap Year Using Lambda Function
+Program to Check Leap Year in Python Using any() Method
+Check If A Given Year Is Leap Year Using Calendar Module
+In this example, The code uses Python’s `calendar` module to determine whether a given year is a leap year by invoking the `isleap` function. In the provided example, the year 2024 is checked.
+
+
+import calendar
+
+def is_leap_year_calendar(year):
+    return calendar.isleap(year)
+
+# Example
+year_to_check = 2024  
+result_calendar = is_leap_year_calendar(year_to_check)
+print(f"{year_to_check} is a leap year: {result_calendar}")
+
+Output
+2024 is a leap year: True
+Check If A Given Year Is Leap Year Using Lambda Function
+In this example, the lambda function `is_leap_year_lambda` checks if a given year is a leap year using a concise 
+expression with the modulo operator. In the provided example, the year 2023 is checked, 
+and the result (True or False) is printed indicating whether it is a leap year or not.
+
+
+is_leap_year_lambda = lambda year: (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0)
+
+# Example
+year_to_check = 2023
+result_lambda = is_leap_year_lambda(year_to_check)
+print(f"{year_to_check} is a leap year: {result_lambda}")
+
+Output
+2023 is a leap year: False
+Program to Check Leap Year in Python Using any() Method
+In this example, The function `is_leap_year` checks if a given year is a leap year using a list comprehension and the `any` function to evaluate conditions involving the modulo operator. In the provided example, the year 2018 is checked, and the result (True or False) is printed indicating whether it is a leap year or not.
+
+
+def is_leap_year(year):
+    return any([(year % 4 == 0 and year % 100 != 0) or (year % 400 == 0)])
+
+# Example
+year_to_check = 2018
+result_list = is_leap_year(year_to_check)
+print(f"{year_to_check} is a leap year: {result_list}")
+
+Output
+2018 is a leap year: False
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Program to Calculate Body Mass Index (BMI)
+
+The Body Mass Index (BMI) or Quetelet index is a value derived from the mass (weight) and height of an individual, 
+male or female.The BMI is defined as the body mass divided by the square of the body height and is universally 
+expressed in units of kg/m2, resulting from the mass in kilograms and height in meters. 
+The formula is: 
+ 
+
+BMI = (mass or weight)/(height*height)
+where,
+mass or weight is in Kg,
+height is in meters
+
+Examples: 
+ 
+ 
+Input : height(in meter): 1.79832
+weight(in Kg): 70
+Output : The BMI is 21.64532402096181, so Healthy.
+Explanation : 70/(1.79832*1.79832)
+
+Input : height(in meter): 1.58496
+weight(in Kg): 85
+Output : The BMI is 33.836256857260594 so Suffering from Obesity
+Explanation : 70/(1.58496*1.58496)
+ 
+
+ 
+
+C++
+#include <iomanip> 
+#include <iostream> 
+#include <math.h> 
+using namespace std; 
+  
+// C++ program to illustrate 
+// how to calculate BMI 
+float BMI(float height, float weight) 
+{ 
+    float bmi = weight / pow(height, 2); 
+    return bmi; 
+} 
+int main() 
+{ 
+    float height = 1.79832; 
+    float weight = 70; 
+    // Function call 
+    float bmi = BMI(height, weight); 
+    cout << "The BMI is " << setprecision(15) << bmi 
+         << " so "; 
+    // Conditions to find out BMI category 
+    if (bmi < 18.5) 
+        cout << "underweight"; 
+  
+    else if (bmi >= 18.5 && bmi < 24.9) 
+        cout << "Healthy"; 
+  
+    else if (bmi >= 24.9 && bmi < 30) 
+        cout << "overweight"; 
+  
+    else if (bmi >= 30) 
+        cout << "Suffering from Obesity"; 
+  
+    return 0; 
+} 
+  
+// This code is contributed by aarohirai2616.
+Java
+Python3
+C#
+Javascript
+Output: 
+ 
+
+The BMI is 21.64532402096181 so Healthy
+Time complexity: O(1) since constant operations are done
+Auxiliary Space: O(1)
+ 
+
+
+program to calculate profit or loss?
+How to create BMI Calculator Web App using Python and PyWebIO ?
+In this article, we are going to create a BMI calculator using the PyWebIO module. 
+This is a python module mostly used to create simple and interactive interfaces on the web using Python programming. 
+It can be installed using the below command: pip install pywebio Before creating a calculator let's take a brief 
+understanding of BMI, The Body Mass I
+3 min read
+Simple BMI calculator using Python
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+Python Program to Check Prime Number
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Given a positive integer N, the task is to write a Python program to check if the number is Prime or not in Python.
+
+Examples: 
+
+Input:  n = 11
+Output: True
+Input:  n = 1
+Output: False
+Explanation: A prime number is a natural number greater than 1 that
+ has no positive divisors other than 1 and itself.
+  The first few prime numbers are {2, 3, 5, 7, 11, ….}. 
+Python Program to Check Prime Number 
+The idea to solve this problem is to iterate through all the numbers starting from 2 to (N/2) using a for loop and for every number check if it divides N. If we find any number that divides, we return false. If we did not find any number between 2 and N/2 which divides N then it means that N is prime and we will return True.
+
+
+num = 11
+# Negative numbers, 0 and 1 are not primes
+if num > 1:
+  
+    # Iterate from 2 to n // 2
+    for i in range(2, (num//2)+1):
+      
+        # If num is divisible by any number between
+        # 2 and n / 2, it is not prime
+        if (num % i) == 0:
+            print(num, "is not a prime number")
+            break
+    else:
+        print(num, "is a prime number")
+else:
+    print(num, "is not a prime number")
+
+Output
+11 is a prime number
+Time complexity: O(n)
+Auxiliary space: O(1)
+
+Find Prime Numbers with a flag variable
+Instead of checking till n, we can check till √n because a larger factor of n must be a multiple of a smaller factor that has been already checked. Now let’s see the code for the first optimization method ( i.e. checking till √n )
+
+
+from math import sqrt
+# n is the number to be check whether it is prime or not
+n = 1
+
+# this flag maintains status whether the n is prime or not
+prime_flag = 0
+
+if(n > 1):
+    for i in range(2, int(sqrt(n)) + 1):
+        if (n % i == 0):
+            prime_flag = 1
+            break
+    if (prime_flag == 0):
+        print("True")
+    else:
+        print("False")
+else:
+    print("False")
+
+Output
+False
+Time complexity: O(sqrt(n))
+Auxiliary space: O(1)
+
+Check Prime Numbers Using Recursion
+We can also find the number prime or not using recursion. 
+We can use the exact logic shown in method 2 but in a recursive way.
+
+
+from math import sqrt
+
+def Prime(number,itr):  #prime function to check given number prime or not
+  if itr == 1 or itr == 2:   #base condition
+    return True
+  if number % itr == 0:  #if given number divided by itr or not
+    return False
+  if Prime(number,itr-1) == False:   #Recursive function Call
+    return False 
+    
+  return True
+ 
+num = 13
+
+itr = int(sqrt(num)+1)
+
+print(Prime(num,itr))
+
+Output
+True
+Time complexity: O(sqrt(n))
+Auxiliary space: O(sqrt(n))
+
+Check the Prime Trial Division Method
+
+def is_prime_trial_division(n):
+  
+    # Check if the number is less than
+    # or equal to 1, return False if it is
+    if n <= 1:
+        return False
+      
+    # Loop through all numbers from 2 to
+    # the square root of n (rounded down to the nearest integer)
+    for i in range(2, int(n**0.5)+1):
+      
+        # If n is divisible by any of these numbers, return False
+        if n % i == 0:
+            return False
+          
+    # If n is not divisible by any of these numbers, return True
+    return True
+
+
+# Test the function with n = 11
+print(is_prime_trial_division(11))
+
+Output
+True
+Time complexity: O(sqrt(n))
+Auxiliary space: O(sqrt(n))
+
+Recommended Artilce – Analysis of Different Methods to find Prime Number in Python
+
+Python Program to Check Prime Number Using a while loop to check divisibility
+Initialize a variable i to 2, While i squared is less than or equal to n, check if n is divisible by i. If n is divisible by i, return False. Otherwise, increment i by 1. If the loop finishes without finding a divisor, return True.
+
+
+import math
+
+def is_prime(n):
+    if n < 2:
+        return False
+    i = 2
+    while i*i <= n:
+        if n % i == 0:
+            return False
+        i += 1
+    return True
+
+print(is_prime(11))  # True
+print(is_prime(1))   # False
+
+Output
+True
+False
+Time Complexity: O(sqrt(n))
+Auxiliary Space: O(1)
+
+Python Program to Check Prime Number Using Math module
+The code implements a basic approach to check if a number is prime or not, 
+by traversing all the numbers from 2 to sqrt(n)+1 and checking if n is divisible by any of those numbers. 
+
+
+import math
+
+def is_prime(n):
+    if n <= 1:
+        return False
+    for i in range(2, int(math.sqrt(n)) + 1):
+        if n % i == 0:
+            return False
+    return True
+
+n = 11
+print(is_prime(n))
+
+Output
+True
+
+
+
+Output
+True
+Time complexity: O(sqrt(n))
+The time complexity of the code is O(sqrt(n)) because we traverse all numbers in the range of 2 to sqrt(n)+1 to check if n is divisible by any of them.
+
+Auxiliary Space: O(1)
+The space complexity of the code is O(1) because we are only using a constant amount of memory to store the input number n and the loop variables.
+
+Python Program to Check Prime Number Using sympy.isprime() method
+In the sympy module, we can test whether a given number n is prime or not using sympy.isprime() function. For n < 264 the answer is definitive; larger n values have a small probability of actually being pseudoprimes.
+
+N.B.: Negative numbers (e.g. -13) are not considered prime number.
+
+
+# Python program to check prime number
+# using sympy.isprime() method
+
+# importing sympy module
+from sympy import *
+
+# calling isprime function on different numbers
+geek1 = isprime(30)
+geek2 = isprime(13)
+geek3 = isprime(2)
+
+print(geek1) # check for 30 is prime or not
+print(geek2) # check for 13 is prime or not
+print(geek3) # check for 2 is prime or not
+
+# This code is contributed by Susobhan Akhuli
+Output
+
+False
+True
+True
+Time Complexity: O(sqrt(n)), where n is the input number.
+Auxiliary Space: O(1)
+
+Python Program to Check Prime Number – FAQs
+How to find prime numbers in a range in Python?
+You can find prime numbers in a range using a function to check for primality and then iterating through the range to collect prime numbers.
+
+def is_prime(n):
+    if n <= 1:
+        return False
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+
+def prime_numbers_in_range(start, end):
+    primes = []
+    for num in range(start, end + 1):
+        if is_prime(num):
+            primes.append(num)
+    return primes
+
+print(prime_numbers_in_range(10, 50))  # Output: [11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
+How to add prime numbers in Python?
+You can sum prime numbers by using a similar approach to finding primes and then summing the resulting list.
+
+def sum_of_primes(start, end):
+    primes = prime_numbers_in_range(start, end)
+    return sum(primes)
+
+print(sum_of_primes(10, 50))  # Output: 328
+How to find prime factors in Python?
+You can find the prime factors of a number by dividing the number by the smallest possible prime and continuing 
+with the quotient.
+
+def prime_factors(n):
+    i = 2
+    factors = []
+    while i * i <= n:
+        if n % i:
+            i += 1
+        else:
+            n //= i
+            factors.append(i)
+    if n > 1:
+        factors.append(n)
+    return factors
+
+print(prime_factors(56))  # Output: [2, 2, 2, 7]
+How to find the prime number list in Python?
+To find a list of prime numbers up to a given number, you can use the Sieve of Eratosthenes algorithm.
+
+def sieve_of_eratosthenes(limit):
+    is_prime = [True] * (limit + 1)
+    p = 2
+    while p * p <= limit:
+        if is_prime[p]:
+            for i in range(p * p, limit + 1, p):
+                is_prime[i] = False
+        p += 1
+    primes = [p for p in range(2, limit + 1) if is_prime[p]]
+    return primes
+
+print(sieve_of_eratosthenes(50))  # Output: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
+Is there a formula to find prime numbers?
+There is no simple formula to generate prime numbers. However, various algorithms, such as the Sieve of Eratosthenes, can efficiently find all prime numbers up to a certain limit. Formulas and methods like Wilson’s theorem can help check the primality of a given number but are not practical for generating prime numbers.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Python Program to Print the Fibonacci sequence
+----------------------------------------------------------------------------------------------------------------------
+The Fibonacci numbers are the numbers in the following integer sequence. 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, …….. 
+In mathematical terms, the sequence Fn of Fibonacci numbers is defined by the recurrence relation.
+
+Fn = Fn-1 + Fn-2
+
+with seed values : F0 = 0 and F1 = 1.
+
+Table of Content
+
+Fibonacci Numbers using Native Approach
+Python Program for Fibonacci numbers using Recursion   
+Fibonacci Sequence using DP (Dynamic Programming)
+Optimization of Fibonacci sequence
+Fibonacci Sequence using Cache  
+Fibonacci Sequence using Backtracking
+Fibonacci Numbers using Native Approach
+Fibonacci series using a Python while loop is implemented.
+
+
+n = 10
+num1 = 0
+num2 = 1
+next_number = num2  
+count = 1
+
+while count <= n:
+    print(next_number, end=" ")
+    count += 1
+    num1, num2 = num2, next_number
+    next_number = num1 + num2
+print()
+Output
+
+1 2 3 5 8 13 21 34 55 89 
+Python Program for Fibonacci numbers using Recursion   
+Python Function to find the nth Fibonacci number using Python Recursion.
+
+
+def Fibonacci(n):
+
+    # Check if input is 0 then it will
+    # print incorrect input
+    if n < 0:
+        print("Incorrect input")
+
+    # Check if n is 0
+    # then it will return 0
+    elif n == 0:
+        return 0
+
+    # Check if n is 1,2
+    # it will return 1
+    elif n == 1 or n == 2:
+        return 1
+
+    else:
+        return Fibonacci(n-1) + Fibonacci(n-2)
+
+
+# Driver Program
+print(Fibonacci(9))
+
+Output
+34
+Time complexity: O(2 ^ n)  Exponential
+Auxiliary Space: O(n)
+
+Fibonacci Sequence using DP (Dynamic Programming)
+Python Dynamic Programming takes 1st two Fibonacci numbers as 0 and 1.
+
+
+# Function for nth fibonacci 
+# number
+FibArray = [0, 1]
+
+def fibonacci(n):
+  
+    # Check is n is less 
+    # than 0
+    if n < 0:
+        print("Incorrect input")
+        
+    # Check is n is less 
+    # than len(FibArray)
+    elif n < len(FibArray):
+        return FibArray[n]
+    else:        
+        FibArray.append(fibonacci(n - 1) + fibonacci(n - 2))
+        return FibArray[n]
+
+# Driver Program
+print(fibonacci(9))
+
+Output
+34
+Time complexity: O(n)
+Auxiliary Space: O(n)
+
+Optimization of Fibonacci sequence
+Here, also Space Optimisation Taking 1st two Fibonacci numbers as 0 and 1.
+
+
+# Function for nth fibonacci number 
+def fibonacci(n):
+    a = 0
+    b = 1
+    
+    # Check is n is less
+    # than 0
+    if n < 0:
+        print("Incorrect input")
+        
+    # Check is n is equal
+    # to 0
+    elif n == 0:
+        return 0
+      
+    # Check if n is equal to 1
+    elif n == 1:
+        return b
+    else:
+        for i in range(1, n):
+            c = a + b
+            a = b
+            b = c
+        return b
+
+# Driver Program
+print(fibonacci(9))
+
+Output
+34
+Time complexity: O(n)
+Auxiliary Space: O(1)
+
+Fibonacci Sequence using Cache  
+lru_cache will store the result so we don’t have to find Fibonacci for the same num again.
+
+
+from functools import lru_cache
+
+# Function for nth Fibonacci number
+
+@lru_cache(None)
+def fibonacci(num: int) -> int:
+
+    # check if num is less than 0
+    # it will return none
+    if num < 0:
+        print("Incorrect input")
+        return
+
+    # check if num between 1, 0
+    # it will return num
+    elif num < 2:
+        return num
+
+    # return the fibonacci of num - 1 & num - 2
+    return fibonacci(num - 1) + fibonacci(num - 2)
+
+
+# Driver Program
+print(fibonacci(9))
+
+Output
+34
+Time complexity: O(n)
+Auxiliary Space: O(n)
+
+Fibonacci Sequence using Backtracking
+Function for nth Fibonacci number using Backtracking.
+
+
+def fibonacci(n, memo={}):
+    if n <= 0:
+        return 0
+    elif n == 1:
+        return 1
+    elif n in memo:
+        return memo[n]
+    else:
+        memo[n] = fibonacci(n-1) + fibonacci(n-2)
+        return memo[n]
+
+# Driver Program
+print(fibonacci(9))
+
+Output
+34
+Time complexity: O(n)
+Auxiliary Space: O(n)
+
+Please refer complete article on the Program for Fibonacci numbers for more details! 
+
+-----------------------------------------------------------------------------------------------------------------------------------
+Python Program to Check if a String is Palindrome or Not
+----------------------------------------------------------------------------
+Given a string, write a python function to check if it is palindrome or not. 
+A string is said to be a palindrome if the reverse of the string is the same as the string. 
+For example, “radar” is a palindrome, but “radix” is not a palindrome.
+
+Examples: 
+
+Input : malayalam
+Output : Yes
+Input : geeks
+Output : No
+Python Program to Check if a String is Palindrome or Not Using Native Approach
+Here we will find reverse of the string and then Check if reverse and original are same or not.
+
+
+# function which return reverse of a string
+
+def isPalindrome(s):
+    return s == s[::-1]
+
+
+# Driver code
+s = "malayalam"
+ans = isPalindrome(s)
+
+if ans:
+    print("Yes")
+else:
+    print("No")
+
+Output
+Yes
+Time complexity: O(n)
+Auxiliary Space: O(1)
+
+Check if a String is Palindrome or Not Using Iterative Method
+Run a loop from starting to length/2 and check the first character to the last character of the string and second to second last one and so on …. If any character mismatches, the string wouldn’t be a palindrome.
+
+Below is the implementation of above approach: 
+
+
+# function to check string is
+# palindrome or not
+def isPalindrome(str):
+
+    # Run loop from 0 to len/2
+    for i in range(0, int(len(str)/2)):
+        if str[i] != str[len(str)-i-1]:
+            return False
+    return True
+
+# main function
+s = "malayalam"
+ans = isPalindrome(s)
+
+if (ans):
+    print("Yes")
+else:
+    print("No")
+
+Output
+Yes
+Time complexity: O(n)
+Auxiliary Space: O(1)
+
+Check String is Palindrome or Not Using the inbuilt function to reverse a string
+In this method, the predefined function ‘ ‘.join(reversed(string)) is used to reverse string. 
+
+Below is the implementation of the above approach: 
+
+
+# function to check string is
+# palindrome or not
+def isPalindrome(s):
+
+    # Using predefined function to
+    # reverse to string print(s)
+    rev = ''.join(reversed(s))
+
+    # Checking if both string are
+    # equal or not
+    if (s == rev):
+        return True
+    return False
+
+# main function
+s = "malayalam"
+ans = isPalindrome(s)
+
+if (ans):
+    print("Yes")
+else:
+    print("No")
+
+Output
+Yes
+Time complexity: O(n)
+Auxiliary Space: O(n)
+
+Check String is Palindrome using one extra variable
+In this method, the user takes a character of string one by one and store it in an empty variable. After storing all the characters user will compare both the string and check whether it is palindrome or not. 
+
+
+# Python program to check
+# if a string is palindrome
+# or not
+
+x = "malayalam"
+
+w = ""
+for i in x:
+    w = i + w
+
+if (x == w):
+    print("Yes")
+else:
+    print("No")
+
+Output
+Yes
+Time complexity: O(n)
+Auxiliary Space: O(n)
+
+Check String is Palindrome using flag
+In this method, the user compares each character from starting and ending in a for loop and if the character does not match then it will change the status of the flag. Then it will check the status of the flag and accordingly and print whether it is a palindrome or not.  
+
+
+# Python program to check
+# if a string is palindrome
+# or not
+st = 'malayalam'
+j = -1
+flag = 0
+for i in st:
+    if i != st[j]:
+        flag = 1
+        break
+    j = j - 1
+if flag == 1:
+    print("NO")
+else:
+    print("Yes")
+
+Output
+Yes
+Time complexity: O(n)
+Auxiliary Space: O(1)
+
+Check String is Palindrome using recursion
+This method compares the first and the last element of the string and gives the rest of the substring to a recursive call to itself. 
+
+
+# Recursive function to check if a
+# string is palindrome
+def isPalindrome(s):
+
+    # to change it the string is similar case
+    s = s.lower()
+    # length of s
+    l = len(s)
+
+    # if length is less than 2
+    if l < 2:
+        return True
+
+    # If s[0] and s[l-1] are equal
+    elif s[0] == s[l - 1]:
+
+        # Call is palindrome form substring(1,l-1)
+        return isPalindrome(s[1: l - 1])
+
+    else:
+        return False
+
+# Driver Code
+s = "MalaYaLam"
+ans = isPalindrome(s)
+
+if ans:
+    print("Yes")
+
+else:
+    print("No")
+
+Output
+Yes
+Time complexity: O(n)
+Auxiliary Space: O(n)
+
+Python Program to Check if a String is Palindrome or Not – FAQs
+What is a strong number in Python?
+A strong number (or Krishnamurthy number) is a number whose sum of the factorial of its digits equals the original number. For example, 145 is a strong number because 1!+4!+5!=1+24+120=145.
+
+What are any four palindrome words?
+“racecar”
+“level”
+“radar”
+“civic”
+How do you identify a palindrome function?
+A function correctly checks for palindromes if it returns True for strings that read the same forward and backward and False otherwise. Test it with known palindromes (e.g., “madam”) and non-palindromes (e.g., “hello”).
+
+Can I use slicing or reversing techniques to check for palindromes?
+Yes, you can use slicing (s == s[::-1]) or reversing techniques (s == ''.join(reversed(s))) to check if a string is a palindrome. Both methods compare the string with its reverse to determine if it reads the same forward and backward.
+
+How to write a Python program to check whether a string is palindrome or not using a stack?
+Here’s a Python program that checks whether a string is a palindrome using a stack:
+
+def is_palindrome(s):
+    stack = []
+    
+    # Push all characters to the stack
+    for char in s:
+        stack.append(char)
+    
+    # Pop characters from the stack and compare with the original string
+    for char in s:
+        if char != stack.pop():
+            return False
+    
+    return True
+
+# Example usage
+string = "racecar"
+print(f"{string} is a palindrome: {is_palindrome(string)}")  # Output: True
+
+string = "hello"
+print(f"{string} is a palindrome: {is_palindrome(string)}")  # Output: False
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Python Course
+Python Basics
+Interview Questions
+Python Quiz
+Popular Packages
+Python Projects
+Practice Python
+AI With Python
+Learn Python3
+Python Automation
+Python Web Dev
+DSA with Python
+Python OOPs
+Lists
+Strings
+Dictionaries
+Multiplication Table Using While Loop in Python
+Last Updated : 07 Mar, 2024
+Generative Summary
+Now you can generate the summary of any article of your choice.
+Got it
+Multiplication tables are fundamental in mathematics, serving as the building blocks for more advanced concepts. In Python, we can use various methods to generate multiplication tables, and one versatile tool for this task is the ‘while’ loop. In this article, we will explore some commonly used and straightforward methods to create multiplication tables using while loops.
+
+Multiplication Table Using While Loop In Python
+Below, are the methods of Multiplication Table Using While Loop In Python.
+
+Basic While Loop
+User-Defined While Loop
+Nested While Loop
+Multiplication Table Using Basic While Loop
+In this example basic while loop generates and prints the multiplication table for the 5 times table, iterating from 1 to 10, demonstrating a fundamental use of while loops for repetitive tasks in Python.
+
+Python3
+# Basic While Loop 
+multiplier = 5
+counter = 1
+  
+while counter <= 10: 
+    result = counter * multiplier 
+    print(f"{counter} x {multiplier} = {result}") 
+    counter += 1
+Output
+1 x 5 = 5
+2 x 5 = 10
+3 x 5 = 15
+4 x 5 = 20
+5 x 5 = 25
+6 x 5 = 30
+7 x 5 = 35
+8 x 5 = 40
+9 x 5 = 45
+10 x 5 = 50
+
+Multiplication Table Using User-Defined While Loop
+In this example, user-defined while loop takes user input for a multiplier and a specified range, then generates and prints the corresponding multiplication table, showcasing the flexibility of while loops in customizing repetitive tasks based on user preferences in Python.
+
+Python3
+# User-Defined While Loop 
+multiplier = int(input("Enter the multiplier: ")) 
+start = 1
+end = int(input("Enter the range end: ")) 
+  
+while start <= end: 
+    result = start * multiplier 
+    print(f"{start} x {multiplier} = {result}") 
+    start += 1
+Output
+
+Enter the multiplier: 5
+Enter the range end: 5
+1 x 5 = 5
+2 x 5 = 10
+3 x 5 = 15
+4 x 5 = 20
+5 x 5 = 25
+Multiplication Table Using Nested While Loop
+In this example, This nested while loop produces a left-to-right formatted multiplication table, iterating through rows and columns from 1 to 10, showcasing the versatility of while loops in organizing and presenting tabular data efficiently in Python.
+
+Python3
+# Nested While Loop (Left-to-Right Format) 
+row = 1
+  
+while row <= 10: 
+    col = 1
+    while col <= 10: 
+        result = row * col 
+        print(f"{row} x {col} = {result}", end="\t") 
+        col += 1
+    print()  # Move to the next line for the next row 
+    row += 1
+Output
+1 x 1 = 1    1 x 2 = 2    1 x 3 = 3    1 x 4 = 4    1 x 5 = 5    1 x 6 = 6    1 x 7 = 7    1 x 8 = 8    1 x 9 = 9    1 x 10 = 10    
+2 x 1 = 2    2 x 2 = 4    2 x 3 = 6    2 x 4 = 8    2 x 5 = 10    2 x 6 = 12    2 x 7 = 14    2 x 8 = 16    2 x 9 = 18    2 ...
+Conclusion
+In this article, we explored three different methods for creating multiplication tables using while loops in Python. The basic while loop, user-defined while loop, and nested while loop offer flexibility in generating tables for specific use cases. Understanding these methods provides a solid foundation for tackling more advanced programming challenges involving loops and mathematical operations.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Python Course
+Python Basics
+Interview Questions
+Python Quiz
+Popular Packages
+Python Projects
+Practice Python
+AI With Python
+Learn Python3
+Python Automation
+Python Web Dev
+DSA with Python
+Python OOPs
+Lists
+Strings
+Dictionaries
+Python program to count words in a sentence
+Last Updated : 05 Apr, 2023
+Generative Summary
+Now you can generate the summary of any article of your choice.
+Got it
+Data preprocessing is an important task in text classification. With the emergence of Python in the field of data science, it is essential to have certain shorthands to have the upper hand among others. This article discusses ways to count words in a sentence, it starts with space-separated words but also includes ways to in presence of special characters as well. Let’s discuss certain ways to perform this.
+
+Quick Ninja Methods: One line Code to find count words in a sentence with Static and Dynamic Inputs.
+
+Python3
+# Quick Two Line Codes
+countOfWords = len("Geeksforgeeks is best Computer Science Portal".split())
+print("Count of Words in the given Sentence:", countOfWords)
+ 
+# Quick One Line Codes
+print(len("Geeksforgeeks is best Computer Science Portal".split()))
+ 
+# Quick One Line Code with User Input
+print(len(input("Enter Input:").split()))
+Output:
+
+
+ 
+
+Method #1: Using split() split function is quite useful and usually quite generic method to get words out of the list, but this approach fails once we introduce special characters in the list. 
+
+Python3
+# Python3 code to demonstrate 
+# to count words in string 
+# using split()
+ 
+# initializing string 
+test_string = "Geeksforgeeks is best Computer Science Portal"
+ 
+# printing original string
+print ("The original string is : " + test_string)
+ 
+# using split()
+# to count words in string
+res = len(test_string.split())
+ 
+# printing result
+print ("The number of words in string are : " + str(res))
+Output
+The original string is : Geeksforgeeks is best Computer Science Portal
+The number of words in string are : 6
+Method #2 : Using regex(findall()) Regular expressions have to be used in case we require to handle the cases of punctuation marks or special characters in the string. This is the most elegant way in which this task can be performed. 
+
+Example
+
+Python3
+# Python3 code to demonstrate 
+# to count words in string 
+# using regex (findall())
+import re
+ 
+# initializing string 
+test_string = "Geeksforgeeks, is best @# Computer Science Portal.!!!"
+ 
+# printing original string
+print ("The original string is : " + test_string)
+ 
+# using regex (findall())
+# to count words in string
+res = len(re.findall(r'\w+', test_string))
+ 
+# printing result
+print ("The number of words in string are : " + str(res))
+Output
+The original string is : Geeksforgeeks, is best @# Computer Science Portal.!!!
+The number of words in string are : 6
+Method #3 : Using sum() + strip() + split() This method performs this particular task without using regex. In this method we first check all the words consisting of all the alphabets, if so they are added to sum and then returned. 
+ 
+
+Python3
+# Python3 code to demonstrate 
+# to count words in string 
+# using sum() + strip() + split()
+import string
+ 
+# initializing string 
+test_string = "Geeksforgeeks, is best @# Computer Science Portal.!!!"
+ 
+# printing original string
+print ("The original string is : " + test_string)
+ 
+# using sum() + strip() + split()
+# to count words in string
+res = sum([i.strip(string.punctuation).isalpha() for i in test_string.split()])
+ 
+# printing result
+print ("The number of words in string are : " + str(res))
+Output
+The original string is : Geeksforgeeks, is best @# Computer Science Portal.!!!
+The number of words in string are : 6
+Method #4: Using count() method
+
+Python3
+# Python3 code to demonstrate
+# to count words in string
+ 
+# initializing string
+test_string = "Geeksforgeeks is best Computer Science Portal"
+ 
+# printing original string
+print ("The original string is : " + test_string)
+ 
+# to count words in string
+res = test_string.count(" ")+1
+ 
+# printing result
+print ("The number of words in string are : " + str(res))
+Output
+The original string is : Geeksforgeeks is best Computer Science Portal
+The number of words in string are : 6
+Method #5 : Using the shlex module:
+
+Here is a new approach using the split() method in shlex module:
+
+Python3
+import shlex
+ 
+# Initialize a string
+test_string = "Geeksforgeeks is best Computer Science Portal"
+ 
+# Split the string into a list of words using shlex
+words = shlex.split(test_string)
+ 
+# Count the number of words in the list
+count = len(words)
+print(count)  # Output: 6
+#This code is contributed by Edula Vinay Kumar Reddy
+Output
+6
+The shlex module provides a lexical analyzer for simple shell-like syntaxes. It can be used to split a string into a list of words while taking into account quotes, escapes, and other special characters. This makes it a good choice for counting words in a sentence that may contain such characters.
+
+Note: The shlex.split function returns a list of words, so you can use the len function to count the number of words in the list. The count method can also be used on the list to achieve the same result.
+
+Method #6: Using operator.countOf() method
+
+Python3
+# Python3 code to demonstrate
+# to count words in string
+import operator as op
+# initializing string
+test_string = "Geeksforgeeks is best Computer Science Portal"
+ 
+# printing original string
+print("The original string is : " + test_string)
+ 
+# to count words in string
+res = op.countOf(test_string, " ")+1
+ 
+# printing result
+print("The number of words in string are : " + str(res))
+Output
+The original string is : Geeksforgeeks is best Computer Science Portal
+The number of words in string are : 6
+The time complexity of this approach is O(n), where n is the length of the input string. 
+The Auxiliary space is also O(n), as the shlex.split function creates a new list of words from the input string. This approach is efficient for small to medium-sized inputs, but may not be suitable for very large inputs due to the use of additional memory.
+
+Method #7:Using reduce()
+
+Initialize a variable res to 1 to account for the first word in the string.
+For each character ch in the string, do the following:
+a. If ch is a space, increment res by 1.
+Return the value of res as the result.
+Python3
+# Python3 code to demonstrate
+# to count words in string using reduce
+ 
+from functools import reduce
+ 
+# initializing string
+test_string = "Geeksforgeeks is best Computer Science Portal"
+ 
+# printing original string
+print("The original string is : " + test_string)
+ 
+# to count words in string using reduce
+res = reduce(lambda x, y: x + 1 if y == ' ' else x, test_string, 1)
+ 
+# printing result
+print("The number of words in string are : " + str(res))
+#This code is contributed Vinay Pinjala.
+Output
+The original string is : Geeksforgeeks is best Computer Science Portal
+The number of words in string are : 6
+The time complexity of the algorithm for counting the number of words in a string using the count method or reduce function is O(n), where n is the length of the string. This is because we iterate over each character in the string once to count the number of spaces.
+
+The auxiliary space of the algorithm is O(1), since we only need to store a few variables (res and ch) at any given time during the execution of the algorithm. The space required is independent of the length of the input string.
+
+Method #8: Using  numpy:
+
+Algorithm:
+
+Initialize the input string ‘test_string’
+Print the original string
+Use the numpy ‘char.count()’ method to count the number of spaces in the string and add 1 to it to get the count of words.
+Print the count of words.
+Python3
+import numpy as np
+ 
+# initializing string
+test_string = "Geeksforgeeks is best Computer Science Portal"
+ 
+# printing original string
+print("The original string is : " + test_string)
+ 
+# using numpy to count words in string
+res = np.char.count(test_string, ' ') + 1
+ 
+# printing result
+print("The number of words in string are : " + str(res))
+ 
+# This code is contributed Rayudu.
+Output:
+The original string is : Geeksforgeeks is best Computer Science Portal
+The number of words in string are : 6
+Time complexity: O(n)
+The time complexity of the ‘char.count()’ method is O(n), where n is the length of the input string. The addition operation takes constant time. Therefore, the time complexity of the code is O(n).
+
+Auxiliary Space: O(1)
+The space complexity of the code is constant, as we are not using any additional data structures or variables that are dependent on the input size. Therefore, the space complexity of the code is O(1).
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+To convert temperatures in Python, you can use a function that accepts a temperature in one unit and returns the temperature in the other unit:
+Celsius to Fahrenheit: Use the formula Fahrenheit = (Celsius * 9/5) + 32.
+Fahrenheit to Celsius: Use the formula Celsius = (Fahrenheit - 32) / 1.8. 
+ 
+Here are some tips for writing a temperature converter in Python: 
+ 
+Create a function
+Define a function that takes a temperature in one unit as input and returns the temperature in the other unit. 
+ 
+Use the float() function
+Convert the input temperature to a floating-point number using the float() function. 
+ 
+Format the output
+Use the format() function to print the result with a desired number of decimal places. 
+
+
+
+Python Course
+Python Basics
+Interview Questions
+Python Quiz
+Popular Packages
+Python Projects
+Practice Python
+AI With Python
+Learn Python3
+Python Automation
+Python Web Dev
+DSA with Python
+Python OOPs
+Lists
+Strings
+Dictionaries
+Python Program to Convert Celsius To Fahrenheit
+Last Updated : 23 Aug, 2023
+In temperature conversions, it is often necessary to convert temperatures between different scales. One common conversion is from Celsius to Fahrenheit and vice-versa. In this article, we will see how to convert Celsius to Fahrenheit and vice-versa.
+
+Input1: 40 Celsius
+Output1: 104.00 Fahrenheit
+Input2: 140 Fahrenheit
+Output2: 60 Celsius
+We would be given the temperature in Celsius or Fahrenheit and our task will be to convert the temperature value in the Fahrenheit or Celsius scale and display it.
+To convert the temperature from Celsius to Fahrenheit or vice versa in Python firstly we will take the input in Celsius or Fahrenheit and then convert that temperature to another unit using the required formula and then print the output.
+
+Convert Celsius to Fahrenheit using Python
+To convert Celsius to Fahrenheit we are going to use the formula “F = (C * 9/5) + 32″. We will take Celsius temperature as input from the user, apply the conversion formula of Fahrenheit from Celsius, and display the result. We have used “%.2f” to represent the floating point number up to two decimal places in Python.
+
+Python3
+# Temperature in celsius degree
+celsius = 47
+ 
+# Converting the temperature to
+# fehrenheit using the formula
+fahrenheit = (celsius * 1.8) + 32
+ 
+# printing the result
+print('%.2f Celsius is equivalent to: %.2f Fahrenheit'
+      % (celsius, fahrenheit))
+Output
+47.00 Celsius is equivalent to: 116.60 Fahrenheit
+
+
+Taking input from the user to convert Fahrenheit to Celsius in Python:
+
+In the below example, we will simply take temperature input from the user in Celsius and then applied the conversion formula and after that print the result.
+
+Python3
+celsius = float(input("Enter temperature\
+in celsius: "))
+ 
+fahrenheit = (celsius * 1.8) + 32
+ 
+print(str(celsius )+ " degree Celsius\
+is equal to " + str(fahrenheit )+
+       " degree Fahrenheit.")
+Output:
+
+Enter temperaturein celsius: 40
+40.0 degree Celsiusis equal to 104.0 degree Fahrenheit.
+Python Program to Convert Fahrenheit to Celsius
+To convert Celsius to Fahrenheit we are going to use the formula “C = (F – 32)/1.8“. We will take Fahrenheit temperature as input from the user, apply the conversion formula of Celsius from Fahrenheit, and display the result.
+
+Python3
+# Temperature in Fahrenheit degree
+fahrenheit = 104
+ 
+# Converting the temperature to
+# fehrenheit
+celsius = (fahrenheit-32)/1.8
+ 
+# printing the result
+print('%.2f Fahrenheit is equivalent to: %.2f Celsius'
+      % (fahrenheit ,celsius))
+Output
+104.00 Fahrenheit is equivalent to: 40.00 Celsius
+
+
+Taking input from the user to Convert Fahrenheit to Celsius in Python
+
+In the below example, we will simply take temperature input from the user in Fahrenheit and then applied the conversion formula and after that, we print the result.
+
+Python3
+fahrenheit = float(input("Enter temperature in fahrenheit: "))
+ 
+celsius = (fahrenheit - 32)/1.8
+ 
+print(str(fahrenheit )+ " degree Fahrenheit is equal\
+to " + str(celsius ) + " degree Celsius." )
+Output:
+
+Enter temperature in fahrenheit: 140
+140.0 degree Fahrenheit is equalto 60.0 degree Celsius.
+------------------------------------------------------------------------------
+
+Python Course
+Python Basics
+Interview Questions
+Python Quiz
+Popular Packages
+Python Projects
+Practice Python
+AI With Python
+Learn Python3
+Python Automation
+Python Web Dev
+DSA with Python
+Python OOPs
+Lists
+Strings
+Dictionaries
+Python program to calculate age in year
+Last Updated : 14 Mar, 2023
+Generative Summary
+Now you can generate the summary of any article of your choice.
+Got it
+Given birth date in y/m/d format, write a Python program to find the present age in years.
+
+Examples: 
+
+Input : 1997/2/3
+Output : 21 years (for present year i.e 2018)
+
+Input : 2010/12/25
+Output : 8 years (for present year i.e 2018)
+Approach # 1: 
+The naive approach to find the current age in years is to find the difference between the current year and birth year. Refer the Naive approach from here.
+
+Approach #2: Using datetime module 
+Python provides datetime module to deal with all datetime related issues in python. Using datetime we can find the age by subtracting birth year from current year. Along with this, we need to focus on the birth month and birthday. For this, we check if current month and date are less than birth month and date. If yes subtract 1 from age, otherwise 0. 
+
+Python3
+# Python3 code to  calculate age in years
+ 
+from datetime import date
+ 
+def calculateAge(birthDate):
+    today = date.today()
+    age = today.year - birthDate.year -
+         ((today.month, today.day) <
+         (birthDate.month, birthDate.day))
+ 
+    return age
+     
+# Driver code 
+print(calculateAge(date(1997, 2, 3)), "years")
+Output: 
+21 years
+ 
+
+The time complexity of the provided code is O(1) as it involves basic arithmetic operations and date comparisons.
+
+The auxiliary space complexity of the code is O(1) as it only uses a constant amount of extra space to store the today object, age variable, and the boolean result of the date comparison.
+
+  
+Approach #3 : Efficient datetime approach 
+The above approaches do not deal with a special case i.e. when birth date is February 29 and the current year is not a leap year. This case has to be raised as an exception because the calculation of birthdate may be inaccurate. This method includes try and catch for this exception. 
+
+Python3
+# Python3 code to  calculate age in years
+from datetime import date
+ 
+def calculateAge(born):
+    today = date.today()
+    try: 
+        birthday = born.replace(year = today.year)
+ 
+    # raised when birth date is February 29
+    # and the current year is not a leap year
+    except ValueError: 
+        birthday = born.replace(year = today.year,
+                  month = born.month + 1, day = 1)
+ 
+    if birthday > today:
+        return today.year - born.year - 1
+    else:
+        return today.year - born.year
+         
+# Driver code
+print(calculateAge(date(1997, 2, 3)), "years")
+Output: 
+21 years
+ 
+
+Approach #4: Using division
+In this approach, we calculate the number of date from the birth date till current date. Divide the number of date by the days in a year i.e 365.2425. 
+
+Python3
+# Python3 code to  calculate age in years
+from datetime import date
+ 
+def calculateAge(birthDate):
+    days_in_year = 365.2425   
+    age = int((date.today() - birthDate).days / days_in_year)
+    return age
+         
+# Driver code
+print(calculateAge(date(1997, 2, 3)), "years")
+Output: 
+21 years
+ 
+
+Time complexity: O(1)
+Auxiliary space: O(1)
+
+Approach #5 : Use dateutil module
+
+To install dateutil, you can use the following pip command:
+
+pip install python-dateutil
+This will install the dateutil library, which provides a powerful set of tools for manipulating dates and times in Python. You can then use the library in your Python code by importing it.
+
+One approach is to use the relativedelta function from the dateutil module. This function allows you to calculate the difference between two dates in terms of years, months, days, etc. Here is an example of how you can use it to calculate the age in years:
+
+Python3
+from dateutil.relativedelta import relativedelta
+from datetime import date
+ 
+def calculate_age(birth_date):
+    today = date.today()
+    age = relativedelta(today, birth_date)
+    return age.years
+ 
+# Test the function
+birth_date = date(1997, 2, 3)
+age = calculate_age(birth_date)
+print(f"Age in years: {age}")
+ 
+#This code is contributed by Edula Vinay Kumar Reddy
+Output:
+Age in years: 25
+Time Complexity: The time complexity of this program is O(1) because the execution time of this program does not depend on the input size. 
+
+Auxiliary Space: The program uses a constant amount of auxiliary space, regardless of the input size.  The auxiliary space used by this program is O(1).
+
+This approach has the advantage of being able to handle cases where the birth date is in the future or the current date is not a valid date (e.g. February 29 in a non-leap year). It also allows you to easily calculate the age in other units, such as months or days, by simply accessing the corresponding attribute of the relativedelta object (e.g. age.months or age.days).
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Python Course
+Python Basics
+Interview Questions
+Python Quiz
+Popular Packages
+Python Projects
+Practice Python
+AI With Python
+Learn Python3
+Python Automation
+Python Web Dev
+DSA with Python
+Python OOPs
+Lists
+Strings
+Dictionaries
+Currency Converter in Python
+Last Updated : 16 May, 2022
+Generative Summary
+Now you can generate the summary of any article of your choice.
+Got it
+Python is a very versatile programming language. Python is being used in almost each mainstream technology and one can develop literally any application with it. Let’s see a Python program to convert the currency of one country to that of another country. To use this service, one must need the API key, which can be get from here. We will use fixer API to get the live conversion rates and convert the corresponding amount.
+
+Case 1
+Modules needed:
+1.1: requests: This module does not build in with python. To install it type the below command in the terminal or cmd.
+
+pip install requests
+Below is the implementation: 
+
+Python3
+# Python program to convert the currency
+# of one country to that of another country 
+ 
+# Import the modules needed
+import requests
+ 
+class Currency_convertor:
+    # empty dict to store the conversion rates
+    rates = {} 
+    def __init__(self, url):
+        data = requests.get(url).json()
+ 
+        # Extracting only the rates from the json data
+        self.rates = data["rates"] 
+ 
+    # function to do a simple cross multiplication between 
+    # the amount and the conversion rates
+    def convert(self, from_currency, to_currency, amount):
+        initial_amount = amount
+        if from_currency != 'EUR' :
+            amount = amount / self.rates[from_currency]
+ 
+        # limiting the precision to 2 decimal places
+        amount = round(amount * self.rates[to_currency], 2)
+        print('{} {} = {} {}'.format(initial_amount, from_currency, amount, to_currency))
+ 
+# Driver code
+if __name__ == "__main__":
+ 
+    # YOUR_ACCESS_KEY = 'GET YOUR ACCESS KEY FROM fixer.io'
+    url = str.__add__('http://data.fixer.io/api/latest?access_key=', YOUR_ACCESS_KEY)  
+    c = Currency_convertor(url)
+    from_country = input("From Country: ")
+    to_country = input("TO Country: ")
+    amount = int(input("Amount: "))
+ 
+    c.convert(from_country, to_country, amount)
+Input : 
+
+From Country: USD 
+TO Country: INR 
+Amount: 1 
+Output :
+
+1 USD = 70.69 INR
+Case 2
+Modules needed:
+
+2.1: tkinter: It facilities  Graphical User interfaces (GUIs).
+
+pip install tkinter
+2.2: forex_python:  It is a Free Foreign exchange rate and currency conversion library.
+
+pip install forex_python
+Implementation: 
+
+Python
+#pip install tkinter
+import tkinter as tk  
+from tkinter import *
+import tkinter.messagebox 
+#GUI
+root = tk.Tk()
+ 
+root.title("Currency converter:GeeksForGeeks")
+ 
+Tops = Frame(root, bg = '#e6e5e5', pady=2, width=1850, height=100, relief="ridge")
+Tops.grid(row=0, column=0)
+ 
+headlabel = tk.Label(Tops, font=('lato black', 19, 'bold'), text='Currency converter :GeeksForGeeks ',
+                    bg='#e6e5e5', fg='black')
+headlabel.grid(row=1, column=0, sticky=W)
+ 
+variable1 = tk.StringVar(root)
+variable2 = tk.StringVar(root)
+ 
+variable1.set("currency")
+variable2.set("currency")
+#Function To For Real Time Currency Conversion
+ 
+def RealTimeCurrencyConversion():
+    from forex_python.converter import CurrencyRates
+    c = CurrencyRates()
+ 
+    from_currency = variable1.get()
+    to_currency = variable2.get()
+ 
+    if (Amount1_field.get() == ""):
+        tkinter.messagebox.showinfo("Error !!", "Amount Not Entered.\n Please a valid amount.")
+ 
+    elif (from_currency == "currency" or to_currency == "currency"):
+        tkinter.messagebox.showinfo("Error !!",
+                                    "Currency Not Selected.\n Please select FROM and TO Currency form menu.")
+ 
+    else:
+        new_amt = c.convert(from_currency, to_currency, float(Amount1_field.get()))
+        new_amount = float("{:.4f}".format(new_amt))
+        Amount2_field.insert(0, str(new_amount))
+ 
+#clearing all the data entered by the user
+def clear_all():
+    Amount1_field.delete(0, tk.END)
+    Amount2_field.delete(0, tk.END)
+ 
+ 
+CurrenyCode_list = ["INR", "USD", "CAD", "CNY", "DKK", "EUR"]
+ 
+root.configure(background='#e6e5e5')
+root.geometry("700x400")
+ 
+Label_1 = Label(root, font=('lato black', 27, 'bold'), text="", padx=2, pady=2, bg="#e6e5e5", fg="black")
+Label_1.grid(row=1, column=0, sticky=W)
+ 
+label1 = tk.Label(root, font=('lato black', 15, 'bold'), text="\t    Amount  :  ", bg="#e6e5e5", fg="black")
+label1.grid(row=2, column=0, sticky=W)
+ 
+label1 = tk.Label(root, font=('lato black', 15, 'bold'), text="\t    From Currency  :  ", bg="#e6e5e5", fg="black")
+label1.grid(row=3, column=0, sticky=W)
+ 
+label1 = tk.Label(root, font=('lato black', 15, 'bold'), text="\t    To Currency  :  ", bg="#e6e5e5", fg="black")
+label1.grid(row=4, column=0, sticky=W)
+ 
+label1 = tk.Label(root, font=('lato black', 15, 'bold'), text="\t    Converted Amount  :  ", bg="#e6e5e5", fg="black")
+label1.grid(row=8, column=0, sticky=W)
+ 
+Label_1 = Label(root, font=('lato black', 7, 'bold'), text="", padx=2, pady=2, bg="#e6e5e5", fg="black")
+Label_1.grid(row=5, column=0, sticky=W)
+ 
+Label_1 = Label(root, font=('lato black', 7, 'bold'), text="", padx=2, pady=2, bg="#e6e5e5", fg="black")
+Label_1.grid(row=7, column=0, sticky=W)
+ 
+FromCurrency_option = tk.OptionMenu(root, variable1, *CurrenyCode_list)
+ToCurrency_option = tk.OptionMenu(root, variable2, *CurrenyCode_list)
+ 
+FromCurrency_option.grid(row=3, column=0, ipadx=45, sticky=E)
+ToCurrency_option.grid(row=4, column=0, ipadx=45, sticky=E)
+ 
+Amount1_field = tk.Entry(root)
+Amount1_field.grid(row=2, column=0, ipadx=28, sticky=E)
+ 
+Amount2_field = tk.Entry(root)
+Amount2_field.grid(row=8, column=0, ipadx=31, sticky=E)
+ 
+Label_9 = Button(root, font=('arial', 15, 'bold'), text="   Convert  ", padx=2, pady=2, bg="lightblue", fg="white",
+                 command=RealTimeCurrencyConversion)
+Label_9.grid(row=6, column=0)
+ 
+Label_1 = Label(root, font=('lato black', 7, 'bold'), text="", padx=2, pady=2, bg="#e6e5e5", fg="black")
+Label_1.grid(row=9, column=0, sticky=W)
+ 
+Label_9 = Button(root, font=('arial', 15, 'bold'), text="   Clear All  ", padx=2, pady=2, bg="lightblue", fg="white",
+                 command=clear_all)
+Label_9.grid(row=10, column=0)
+ 
+ 
+root.mainloop()
+Output:
+
+
+ 
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------

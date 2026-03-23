@@ -1,0 +1,2157 @@
+
+---# home work for 28.08.2024 -----
+print("hello")
+------------------------------
+# home work for 28.08.2024 
+print("hello")
+------------------------------
+print("Welcome to Python")
+------------------------------
+print("Welcome to python!!!!!!!!!!!!!!!!!!!!!!!!!!!")
+-------------------------------
+print("...............")
+-------------------------------------
+print("Welcome to Python!12345@#$%")
+-----------# home work for 28.08.2024----------------------------------------
+# ctrl + enter for execution.
+print("good boy")
+-----------------------------------------------------
+print("good boy_good girl_good")
+------------------------------------------------------
+# alt + enter 
+print("good boy")
+-------------------------------------------
+# home work for 28.08.2024 (to be discussed)
+# Data Science & Data Analytics: case study on marketing campaign analysis
+# 1.Data processing
+import pandas as pd
+
+# Load the dataset
+data =  pd.read_csv("marketing_campaign.csv")
+
+# Display basic information about the dataset
+print(data.info())
+
+#  Display summary statistics
+print(data.describe())
+
+# Handle missing values if any
+data.fillna(0, inplace=True)
+
+#Encode categorical variables
+data_encoded   pd.get_dummies(data)
+
+# separate features and target variable
+x = data_encoded.drop(columns=['Conversion_Rate'])
+y = data_encoded['Conversion_Rate']
+
+--------#HW 30-08-2024---------------------------------------------------------------------
+print("Google")
+print("Google")
+print("Google")
+print("Google")
+print("Google")
+print("Google")
+print("Google")
+-------# 30-08-2024-----------------------------------------------
+# means it is comment only for displaying for information.!!!!!!!
+print("Hello Software Demo!!!!")
+-------# 30-08-2024----------------------------------------------
+#there are predefined words and libraries of python.
+print("Hello Software World!!!!")
+------# 30-08-2024-----------------------------------------------------------------------
+# variables in python.
+x = 1
+print(x)
+------# 30-08-2024-----------------------------------
+# variables in python.
+x = 1
+print(x)
+# xis variable
+# 1 is a data
+#= is an operator
+#x = 1 is an expression
+----# 30-08-2024-------------------------------------------------
+# two variables  assignements in python.
+x = 1 
+y = 2
+print(x)
+print(y)
+-----# 30-08-2024-------------------------------------------
+# multiple variables in python.
+x = y = 2
+print(x)
+print(y)
+-------# 30-08-2024---------------------------------------------------
+# multiple assignments variables in python.
+x = y = 3, 4
+print(x)
+print(y)
+---# 30-08-2024--------------------------------------------------
+# multiple assignments variables in python
+x , y = 3, 4
+print(x)
+print(y)
+-------# 30-08-2024----------------------------------
+# data 
+# data types
+int
+float
+boolean 
+string
+so on 
+---# 30-08-2024----------------------------------------
+# variables in python.
+x = 10
+y = 20
+print(x + y)
+print(x - y)
+print(x / y)
+print(x % y)
+print(x ** y)
+print(x == y)
+-----# Tuesday 03-09-2024-----------------------------------------
+IDE integrated development environment for DS,ML,python,AI JS , HTML,MSSQL.
+TOOLS
+WINDOWS: jupyter notebooks, 
+vs code:
+mac,linux
+pycharm.
+mobiles :cloud technology.
+cloud technologies: saas paas aaas(colab notebooks)
+   google notebooks(colab)
+how to install the anaconda jupyer notebooks using python environment.
+-------# Tuesday 03-09-2024-----------------------------------------------
+#CHECKING THE PYTHON SYNTAX for output display: print command
+# hash tags are used for comments or only for programmers info.
+print("Welcome to cte academy")
+------# Tuesday 03-09-2024----------------------------------------
+for any project deployment we use vs code:html.js,css,python,django flask.
+download vs code for windows
+                three platforms
+jupyter notebooks to practise.
+colab: ml,ds,ai
+--------# wednesday 04-09-2024------------------------------------------
+#variables and data types
+# fundamentals of python------for the applications to data science.AI , ML.
+----# wednesday 04-09-2024--------------------------------------------------
+check the programs from python and access to above one.
+write algoithms for machine
+what kind of machines like alexa.chatbot,cars,youtube,siri.google assitants.
+need to give training for the machines.
+there are libraries available need to now
+numpy,pandas,matplotlib(libraries).
+------# wednesday 04-09-2024--------------------------------------------------------------------
+fundamentals of python are very important 
+control structures 
+lists
+tuples 
+dictionaries
+ds libraries
+-------# wednesday 04-09-2024---------------------------------------------------------
+data types and there assignments.
+numpy pandas consists of conditions and loopings concepts
+functions like pandas lin space between the data values.(1,2).
+as data scientist made of some custom functions.
+def functionname
+  x = 1
+print(x)
+
+libraries of machine learning and ai goes next after the python programming.
+-------# wednesday 04-09-2024------------------------------------------------------------------------------
+introduction to python
+object oriented high level programming language.
+every data is an object in python 
+every function is also objects
+objects are stored in classes or class
+class means types (data types)
+object is a real world intity.
+ex: bird or parrot
+    parrot is bird.
+parrot(entity) is bird(object).
+object oriented programming languages.
+(oops)
+c,c++,then oops concepts defines classes inside class objects
+
+----------------------------------------------------------------------------
+# wednesday 04-09-2024
+business logic 
+we need to have few lines of code to run(not 100 or 1000lines of code)
+we need to follow business logic within time.
+sum 
+a,b 
+result(a+b)
+
+creating an alexa app,uber app,google voice,any you need to create and common programming.
+with ready function.
+there is no semicolon ,braces, in python.
+
+create a website? what time you will take?
+it may be 30 mins 2 hours or 1 month or 1 year.
+time depends of complexity of website.
+with ai we are creating tenserflow,pytorch,keras.
+pyspark itis a tools or libraries which are used in modules.
+
+tenserflow (ai modules nlps)
+bhasini (nlp natural language programming)
+automation scripting : testing selinium,autopy,selenium with pyhon.
+ready made things we use in business logic
+cyber security(nmap,skypy)
+
+you need to keep in touch in community with linked in or python
+data applications buit with ai.
+web development: django,flask.
+------# wednesday 04-09-2024-------------------------------------------------------------------------------------
+# variables:
+when ever built any application 
+we need to store the data in container (variable)
+a-apple b-ball system memory 
+conditons :
+rules of the defining a variables in python.
+it must start with a letter or underscore.
+declaration of variable:
+a,A,123 alphanumeric
+    keywords cant be defined:if ,else,elif(predefined)
+    meaningful names
+age = 21 good
+a = 21 wrong
+
+lowercase with underscores is best practise.
+for constants we use upper case.PR2 area of circle
+-----# wednesday 04-09-2024---------------------------------------------------------------------
+graphy vendor
+aws for recordings
+ai for all life time recordings.
+# variables
+#assigning data or value  to a variable.
+x = 1
+= operator
+1 is data or value
+x is variable.
+x = 1 it is an expression 
+print(x)   # print x value.
+-----# wednesday 04-09-2024-----------------------------------------------------
+data types ---data structures
+a,true,false,a+1,0101 ,Apple,aPPLe.
+-------------------------------------------------
+x = 1
+y = 2
+z = 3.5
+a = "apple"
+b = "banana"
+c = "carrot"
+l = True
+m = False
+
+print(x)
+print(y)
+print(z)
+print(a)
+print(b)
+print(c)
+print(l)
+print(m)
+
+print(type(x))
+print(type(y))
+print(type(x))
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(l))
+print(type(m))
+-------# wednesday 04-09-2024----------------------------------------------
+# type() command
+it gives data type of a variable 
+diplay any thing 
+print()
+to print with type
+print(type())
+class :
+integer -1 0 1
+float  0.2 , -0,2
+"string" 
+boolean 0,1(True,False)
+----# wednesday 04-09-2024----------------------------------
+operators and expressions
+arithmetic  (+ -  *  / % //  **)
+comparision (+= , -= , *= , /=)
+logical  (and,or, not)
+assignment =
+bitwise  ^ & 
+memebership is 
+identity 
+logarithms 
+trigonmetry functions
+------# wednesday 04-09-2024------------------------------------------------
+x=20
+y=4
+print(x+y)
+print(x-y)
+print(x*y)
+print(x/y)
+print(x//y)  
+print(x**y)
+print(x|y)
+print(x%y)
+------#home work 04-09-2024----------------------------------------------
+1. define 10 variables and assign different data types values.
+Here’s an example of defining 10 variables in Python, each with a different data type:
+# 1. Integer
+var1 = 10
+
+# 2. Float
+var2 = 3.14
+
+# 3. String
+var3 = "Hello, Python!"
+
+# 4. Boolean
+var4 = True
+
+# 5. List
+var5 = [1, 2, 3, 4, 5]
+
+# 6. Tuple
+var6 = (10, 20, 30)
+
+# 7. Dictionary
+var7 = {"name": "Alice", "age": 25}
+
+# 8. Set
+var8 = {1, 2, 3, 4, 5}
+
+# 9. NoneType (null value)
+var9 = None
+
+# 10. Complex Number
+var10 = 1 + 2j
+-----------# 2. display the values 
+to display we need to print()-------------------------------------------------
+# 1. Integer
+var1 = 10
+print(var1)
+
+# 2. Float
+var2 = 3.14
+print(var2)
+
+# 3. String
+var3 = "Hello, Python!"
+print(var3)
+
+# 4. Boolean
+var4 = True
+print(var4)
+
+# 5. List
+var5 = [1, 2, 3, 4, 5]
+print(var5)
+
+# 6. Tuple
+var6 = (10, 20, 30)
+print(var6)
+
+# 7. Dictionary
+var7 = {"name": "Alice", "age": 25}
+print(var7)
+
+# 8. Set
+var8 = {1, 2, 3, 4, 5}
+print(var8)
+
+# 9. NoneType (null value)
+var9 = None
+print(var9)
+
+# 10. Complex Number
+var10 = 1 + 2j
+print(var10)
+--------# 3.display types of the values--------------------------------------------
+
+# 1. Integer
+#for displaying the types we need to type()
+
+
+var1 = 10
+print(var1)
+print(type(var1))
+
+# 2. Float
+var2 = 3.14
+print(var2)
+print(type(var2))
+
+# 3. String
+var3 = "Hello, Python!"
+print(var3)
+print(type(var3))
+
+# 4. Boolean
+var4 = True
+print(var4)
+print(type(var4))
+
+# 5. List
+var5 = [1, 2, 3, 4, 5]
+print(var5)
+print(type(var5))
+
+# 6. Tuple
+var6 = (10, 20, 30)
+print(var6)
+print(type(var6))
+
+# 7. Dictionary
+var7 = {"name": "Alice", "age": 25}
+print(var7)
+print(type(var7))
+
+# 8. Set
+var8 = {1, 2, 3, 4, 5}
+print(var8)
+print(type(var8))
+
+# 9. NoneType (null value)
+var9 = None
+print(var9)
+print(type(var9))
+
+# 10. Complex Number
+var10 = 1 + 2j
+print(var10)
+print(type(var10))
+---------------------------------------------------
+ 4.define 2 variables.use a arthemetic operators.print them?
+# Defining two variables
+a = 15
+b = 5
+
+# Using an arithmetic operator (e.g., addition)
+result = a + b
+
+# Printing the result
+print("The result of a + b is:", result)
+------------#homework-2  05-09-2024----------------------------------------------------------------
+#Variables
+1. Q1: Create a variable `x` and assign it the value 10. What is the type of `x`?
+# Assigning value 10 to variable x
+x = 10
+
+# Checking the type of x
+print(type(x))
+
+2. Q2: Write a Python program that swaps the values of two variables `a` and `b`.
+# Defining two variables
+a = 5
+b = 10
+
+# Printing original values
+print("Before swapping:")
+print("a =", a)
+print("b =", b)
+
+# Swapping the values
+a, b = b, a
+
+# Printing swapped values
+print("\nAfter swapping:")
+print("a =", a)
+print("b =", b)
+
+3. Q3: Create a variable `name` and assign it your full name as a string. Print the variable.
+# Assigning a full name to the variable name
+name = "John Doe"
+# name = "ma taqhi"
+
+# Printing the variable
+print(name)
+
+4. Q4: Declare a variable `is_student` and assign it the value `True`. What is the type of `is_student`?
+# Assigning the value True to the variable is_student
+is_student = True
+
+# Checking the type of is_student
+print(type(is_student))
+
+5. Q5: Assign the result of `5 + 10 * 3` to a variable `result`. What is the value of `result`?
+# Assigning the result of the expression to the variable result
+result = 5 + 10 * 3
+
+# Printing the value of result
+print(result)
+-------------#homework-2  05-09-2024---------------------------------------------------------------------------------
+# Data Types
+6. Q6: What is the type of the following variable: `temperature = 36.5`?
+# Assigning a value to the variable temperature
+temperature = 36.5
+
+# Checking the type of temperature
+print(type(temperature))
+
+7. Q7: Write a Python program to convert the integer `100` to a string and print it.
+# Defining the integer
+num = 100
+
+# Converting the integer to a string
+num_str = str(num)
+
+# Printing the converted string
+print(num_str)
+
+8. Q8: Create a list `fruits` containing the names of three fruits. Access the second fruit in the list.
+# Creating a list of fruits
+fruits = ["Apple", "Banana", "Cherry"]
+#            0        1           2
+
+# Accessing the second fruit in the list
+first_fruit = fruits[0]
+second_fruit = fruits[1]
+third_fruit = fruits[2]
+
+# Printing the second fruit
+print(second_fruit)
+
+9. Q9: Create a tuple `coordinates` with values `(10, 20, 30)`. Can you change the first value to `15`? 
+Why or why not?
+# Creating a tuple
+coordinates = (10, 20, 30)
+#Tuples are immutable, meaning that once a tuple is created, you cannot modify its elements, add new elements, 
+or remove existing ones. 
+#If you need a collection of values that you can change, consider using a list instead.
+#If you want to create a new tuple with the first value changed, you could do something like this:
+# Creating a new tuple with the first value changed
+new_coordinates = (15, coordinates[1], coordinates[2])
+print(new_coordinates)
+
+10. Q10: Write a Python program that checks the type of a variable `data` and prints whether it is an 
+integer, float, string, or list.
+# Defining the variable data
+data = 42  # You can change this value to test different types
+
+# Checking the type of data and printing the result
+if isinstance(data, int):
+    print("data is an integer.")
+elif isinstance(data, float):
+    print("data is a float.")
+elif isinstance(data, str):
+    print("data is a string.")
+elif isinstance(data, list):
+    print("data is a list.")
+else:
+    print("data is of a different type.")
+---------#homework-2  05-09-2024-------------------------------------------------------------------------------------------------------------------------------------------------
+#Arithmetic Operators
+11. Q11: Write a Python program that adds two numbers and prints the result.
+# Defining two numbers
+num1 = 10
+num2 = 5
+
+# Adding the two numbers
+result = num1 + num2
+
+# Printing the result
+print("The sum of", num1, "and", num2, "is:", result)
+
+12. Q12: Calculate the remainder when `25` is divided by `4` and store the result in a variable `remainder`.
+ Print the value.
+# Calculating the remainder when 25 is divided by 4
+remainder = 25 % 4
+
+# Printing the value of remainder
+print("The remainder when 25 is divided by 4 is:", remainder)
+
+13. Q13: Write a Python program to calculate `3` to the power of `4` using the exponentiation operator.
+# Calculating 3 to the power of 4
+result = 3 ** 4
+
+# Printing the result
+print("3 to the power of 4 is:", result)
+
+14. Q14: If `a = 15` and `b = 4`, what is the result of `a // b`?
+# Defining the variables
+a = 15
+b = 4
+
+# Calculating floor division
+result = a // b
+
+# Printing the result
+print("The result of a // b is:", result)
+
+15. Q15: Write a program that multiplies two floating-point numbers and prints the result.
+# Defining two floating-point numbers
+num1 = 2.5
+num2 = 4.0
+
+# Multiplying the two numbers
+result = num1 * num2
+
+# Printing the result
+print("The result of multiplying", num1, "and", num2, "is:", result)
+--------------#homework-2  05-09-2024 -----------------------------------------------------------------------------------
+ # Mixed Concepts
+16. Q16: Create variables `length` and `width` with values `5` and `3`, respectively. 
+Calculate and print the area of a rectangle.
+# Defining the length and width
+length = 5
+width = 3
+
+# Calculating the area of the rectangle
+area = length * width
+
+# Printing the area
+print("The area of the rectangle is:", area)
+
+17. Q17: Write a Python program that prompts the user to input their age and then prints the age plus 5 years.
+# Prompting the user to input their age
+age = int(input("Please enter your age: "))
+
+# Calculating age plus 5 years
+future_age = age + 5
+
+# Printing the result
+print("In 5 years, you will be:", future_age)
+
+18. Q18: If `x = 10` and `y = 3`, write a program that calculates `x / y` and 
+prints the result rounded to 2 decimal places.
+# Defining the variables
+x = 10
+y = 3
+
+# Calculating the division
+result = x / y
+
+# Printing the result rounded to 2 decimal places
+print("The result of x / y rounded to 2 decimal places is:", round(result, 2))
+
+19. Q19: Write a Python program that takes the radius of a circle as input and 
+calculates the area using the formula `π * radius  2`. Assume `π = 3.14`.
+# Defining the value of π
+pi = 3.14
+
+# Prompting the user to input the radius
+radius = float(input("Please enter the radius of the circle: "))
+
+# Calculating the area of the circle
+area = pi * radius ** 2
+
+# Printing the result
+print("The area of the circle is:", area)
+
+20. Q20: Write a Python program to perform the following operations on two variables `a = 20` and `b = 7`:
+        - Addition
+        - Subtraction
+        - Multiplication
+        - Division
+        - Modulus
+        - Floor Division
+
+# Defining the variables
+a = 20
+b = 7
+
+# Performing operations
+addition = a + b
+subtraction = a - b
+multiplication = a * b
+division = a / b
+modulus = a % b
+floor_division = a // b
+
+# Printing the results
+print("Addition (a + b):", addition)
+print("Subtraction (a - b):", subtraction)
+print("Multiplication (a * b):", multiplication)
+print("Division (a / b):", division)
+print("Modulus (a % b):", modulus)
+print("Floor Division (a // b):", floor_division)
+
+-------#Weekend home-work:  50 questions-----------------------------------------------------
+
+Variables & Data Types
+#1. How do you declare a variable `name` with the value "John"?
+name = "John"
+
+#2. What data type is the value `45` in Python?
+Python automatically recognizes 45 as an integer because it is a whole number without a decimal point 
+or other notation.
+
+#3. How do you check the type of a variable `x` in Python?
+x = 45
+print(type(x))
+
+#4. What is the difference between an integer and a float in Python?
+In Python, the difference between an integer and a float primarily relates to how they represent numbers:
+
+1. Integer (`int`):
+   #Represents whole numbers without any decimal point.
+   #Example: `5`, `-100`, `0`
+   #No fractional or decimal component.
+   #Integers are of unlimited precision, meaning they can be arbitrarily large.
+x = 5  # int
+   
+2. Float (`float`):
+   #Represents numbers that can have a fractional (decimal) component.
+   #Example: `5.0`, `-3.14`, `0.001`
+   #Floats are stored with a finite precision (typically 64-bit in Python, conforming to IEEE 754 standard).
+y = 5.0  # float
+
+
+# Key Differences:
+Integers** do not have decimal points, while floats always include a decimal point, 
+even if the number is mathematically whole (e.g., `5.0`).
+Operations with floats may introduce small rounding errors due to finite precision, 
+while integers are precise for whole numbers.
+
+#5. How do you declare a variable `age` with the value `25`?
+age = 25
+
+#6. What data type would the value `True` have in Python?
+print(type(True))
+
+#7. How do you assign a string `"Hello, World!"` to a variable?
+greeting = "Hello, World!"
+
+#8. What is the result of the expression `type(3.14)`?
+<class 'float'>
+
+#9. How do you declare multiple variables `a`, `b`, and `c` with values `1`, `2`, and `3` on a single line?
+a, b, c = 1, 2, 3
+
+10. How can you declare an empty variable in Python?
+empty_variable = None
+empty_string = ""
+empty_list = []
+
+
+# `print()` & `input()`
+#11. How do you print the string `"Hello"` to the console in Python?
+print("Hello")
+
+#12. How do you print the value of a variable `x` using the `print()` function?
+x = 10  # or any other value
+print(x)
+
+#13. How do you ask the user to input their name using the `input()` function?
+name = input("Please enter your name: ")
+
+#14. What function is used to read input from the user in Python?
+user_input = input("Enter something: ")
+
+15. How can you print multiple values, such as `name` and `age`, in one `print()` statement?
+name = "Alice"
+age = 30
+print(name, age)
+
+or
+print(f"Name: {name}, Age: {age}")
+
+#16. How do you print a variable `x` along with the text `"The value of x is"`?
+x = 10
+print("The value of x is " + str(x))
+
+or usinf f-string
+x = 10
+print(f"The value of x is {x}")
+
+or using the format method.
+x = 10
+print("The value of x is {}".format(x))
+
+#17. What is the data type of the value returned by the `input()` function?
+user_input = input("Enter a number: ")
+number = int(user_input)  # Convert to an integer
+
+#18. How do you convert a user input to an integer using `input()`?
+user_input = input("Enter a number: ")
+number = int(user_input)  # Convert to an integer
+
+or
+user_input = input("Enter a number: ")
+number = int(user_input)  # Convert to an integer
+
+#19. Write a Python code that asks for a user’s name and prints `"Hello, [name]!"`.
+# Ask for the user's name
+name = input("Please enter your name: ")
+
+# Print the greeting
+print(f"Hello, {name}!")
+
+#20. How do you use `input()` to ask the user for a number and store it in the variable `num`?
+# Ask for a number and store it in num
+num = input("Please enter a number: ")
+
+# Optionally, convert it to an integer (or float) if needed
+num = int(num)  # Use float(num) if you expect decimal numbers
+
+
+# Arithmetic Operators
+#21. What is the result of `5 + 3` in Python?
+print( 5 + 3)
+
+#22. What does the `*` operator do in Python?
+result = 5 * 3
+or
+repeated = "Hello" * 3  # "HelloHelloHello"
+or
+def my_function(*args):
+    for arg in args:
+        print(arg)
+
+my_function(1, 2, 3)  # Prints 1, 2, 3
+
+
+#23. How do you calculate the remainder of `10 / 3`?
+remainder = 10 % 3
+print(remainder)
+
+
+#24. What is the result of the expression `4 - 2`?
+a = 4
+b = 2
+result = a - b  # result will be 7
+
+
+#25. How do you raise `2` to the power of `3` in Python?
+result = 2 ** 3
+print(result)
+
+#26. What is the result of `10 // 4` in Python?
+result = 10 // 4
+print(result)
+
+
+#27. How do you add 5 to a variable `x` using an arithmetic operator?
+x += 5  # This adds 5 to x and updates x with the new value
+
+or
+
+x = x + 5  # This adds 5 to x and assigns the result back to x
+
+
+#28. What does the `` operator do in Python?
+# white space
+if True:
+    print("This is indented")
+
+
+#29. What is the result of the expression `15 % 6`?
+result = 15 % 6
+print(result)
+
+30. How do you perform division in Python and get a floating-point result?
+result = 10 / 3
+print(result)
+
+
+Logical Operators
+31. What does the `and` operator do in Python?
+x = 10
+y = 5
+if x > 5 and y < 10:
+    print("Both conditions are true.")
+
+#32. How do you check if a number `n` is both greater than 0 and less than 10?
+n = 5  # You can change this value to test with different numbers
+
+if n > 0 and n < 10:
+    print("n is between 0 and 10.")
+else:
+    print("n is not between 0 and 10.")
+
+#33. How do you check if at least one of the conditions `x > 5` or `y < 8` is true?
+x = 6  # Example value for x
+y = 7  # Example value for y
+
+if x > 5 or y < 8:
+    print("At least one condition is true.")
+else:
+    print("Both conditions are false.")
+
+#34. What is the result of the expression `True and False`?
+
+result = True and False
+print(result)
+
+#35. What does the `or` operator do in Python?
+x = 3
+y = 10
+if x < 5 or y > 15:
+    print("At least one condition is true.")
+
+#36. How do you reverse the truth value of a Boolean variable `flag` using a logical operator?
+flag = True  # Example value
+
+# Reverse the truth value
+flag = not flag
+
+print(flag)  # This will print False
+
+#37. What is the result of the expression `not True`?
+The result of the expression not True in Python is False.
+
+
+#38. How do you check if `x` is not equal to `y` in Python?
+x = 5
+y = 10
+
+if x != y:
+    print("x is not equal to y.")
+else:
+    print("x is equal to y.")
+
+#39. How do you check if a number `n` is not between 1 and 100 using logical operators?
+n = 150  # Example value
+
+if n <= 1 or n >= 100:
+    print("n is not between 1 and 100.")
+else:
+    print("n is between 1 and 100.")
+
+40. How do you combine the expressions `a > b` and `c < d` using logical operators?
+if a > b and c < d:
+    print("Both conditions are true.")
+
+#using or 
+if a > b or c < d:
+    print("At least one condition is true.")
+
+#Assignment Operators
+#41. How do you assign the value `10` to the variable `a` in Python?
+a = 10
+#42. What does the `+=` operator do in Python?
+x = 5
+x += 3  # This is equivalent to x = x + 3
+print(x)  # Output will be 8
+
+#using the list method.
+my_list = [1, 2]
+my_list += [3, 4]  # This extends the list
+print(my_list)  # Output: [1, 2, 3, 4]
+
+#using operator
+greeting = "Hello"
+greeting += " World"  # Concatenates the strings
+print(greeting)  # Output: "Hello World"
+
+
+#43. How do you subtract 5 from a variable `x` using an assignment operator?
+x = 10  # Example initial value
+x -= 5  # This is equivalent to x = x - 5
+print(x)  # Output will be 5
+
+
+#44. How do you multiply `a` by 2 and store the result back in `a` using an assignment operator?
+
+a = 5  # Example initial value
+a *= 2  # This is equivalent to a = a * 2
+print(a)  # Output will be 10
+
+
+#45. How do you divide `n` by 4 and store the result back in `n` using an assignment operator?
+n = 20  # Example initial value
+n /= 4  # This is equivalent to n = n / 4
+print(n)  # Output will be 5.0
+
+
+#46. What is the difference between the `=` and `==` operators in Python?
+x = 5  # Assigns the value 5 to the variable x
+
+x = 5
+y = 10
+print(x == y)  # This will print False because 5 is not equal to 10
+
+
+#47. How do you increment the value of a variable `x` by 1 using an assignment operator?
+x = 5  # Example initial value
+x += 1  # This is equivalent to x = x + 1
+print(x)  # Output will be 6
+
+
+#48. How do you assign the remainder of `n / 2` to `n` using an assignment operator?
+n = 10  # Example initial value
+n = n % 2  # This assigns the remainder of n divided by 2 back to n
+print(n)  # Output will be 0
+
+
+#49. What does the `//=` operator do in Python?
+x = 10
+x //= 3  # This is equivalent to x = x // 3
+print(x)  # Output will be 3
+
+
+#50. How do you use an assignment operator to raise a variable `x` to the power of 3?
+x = 2  # Example initial value
+x **= 3  # This is equivalent to x = x ** 3
+print(x)  # Output will be 8
+---------#HW-4 16-09-2024------------------------------------------------------------------------------
+The terms package, library, and module in Python (and programming in general) are often used interchangeably,
+but they have distinct meanings.
+
+A module is a single Python file (with a .py extension) that contains Python definitions and statements
+(e.g., functions, classes, variables).
+--------# 16-09-2024--------------------------------------------------------------------------------------
+
+1. Compare two numbers:
+Take two numbers as input and print whether the first is greater than, less than, or
+equal to the second number using if-elif-else.
+
+2. Largest of three numbers:
+Take three numbers as input and find the largest among them using if-elif-else conditions.
+
+3. Day of the week:
+Write a program that takes an integer (1 to 7) as input and prints the corresponding
+day of the week using if-elif-else. (1 = Monday, 2 = Tuesday, etc.)
+
+4. Simple ATM transaction:
+Write a program that simulates a simple ATM transaction where the user is prompted
+for their balance and withdrawal amount. If the withdrawal amount is less than or equal
+to the balance, the program should deduct it and print the remaining balance;
+otherwise, print "Insufficient balance."
+
+5. Check if a number is divisible by both 3 and 5:
+Write a program that takes a number as input and checks whether it is divisible by both 3 and 5.
+
+6. Check if a character is a vowel or consonant:
+Write a program that takes a single character as input and checks whether it is a vowel
+(a, e, i, o, u) or a consonant.
+---------# home work to continued for-------------------------------------------------------------------------------------------------------------
+ 1. What is the primary purpose of comparison operators in Python?
+To compare two values or variables and return a Boolean result (True or False)
+based on the comparison.
+
+2. Which operator checks if two values are equal in Python?
+The == operator.
+
+3. How do you check if variable `a` is not equal to variable `b` in Python?
+By using the != operator: a != b.
+
+4. Which operator would you use to determine if one value is greater than another in Python?
+The > operator
+
+5. What does the `<=` operator do in Python?
+It checks if the value on the left is less than or
+equal to the value on the right
+
+6. In Python, what operator checks if two variables point to the same object in memory?
+TBD
+
+7. If `x = 5`, what is the result of the expression `x < 10` in Python?
+True, because 5 is less than 10.
+
+8. How do you check if a number `n` is between 1 and 100 inclusive in Python?
+TBD
+== checks if the values of two objects are equal,
+while is checks if they refer to the same object in memory.
+
+9. What is the difference between `==` and `is` in Python?
+TBD
+
+10. Which operator would you use to check if a value is less than or equal to another value in Python?
+The <= operator.
+------------------------#HW-2: # 16-09-2024-------------------------------------------------------------------------------------------------
+
+# Data Types & Variables-
+
+1. What are the basic data types in Python?
+Python has several basic data types, which are used to store different kinds of data. Here are the most common ones:
+
+1. Integer (`int`):  Represents whole numbers, both positive and negative. Example: `x = 10`
+2. Floating-point (`float`): Represents numbers with decimal points.  Example: `y = 3.14`
+3. String (`str`):  Represents sequences of characters, used for text.  Example: `name = "Alice"`
+4. Boolean (`bool`):  Represents `True` or `False` values. Example: `flag = True`
+5. List (`list`):  Represents an ordered, mutable collection of items (which can be of any data type). Example: `my_list = [1, 2, 3, "hello"]`
+6. Tuple (`tuple`): Represents an ordered, immutable collection of items. Example: `my_tuple = (1, 2, 3)`
+7. Dictionary (`dict`): Represents a collection of key-value pairs, where each key maps to a value. Ex: `my_dict = {"name": "John", "age": 25}`
+8. Set (`set`): Represents an unordered collection of unique items. Example: `my_set = {1, 2, 3, 4}`
+These basic data types are the building blocks of data manipulation in Python.
+    
+2. How do you define a variable in Python? Give an example.
+name = "John"  # Assigns the string "John" to the variable 'name'
+age = 25       # Assigns the integer 25 to the variable 'age'
+height = 5.9   # Assigns the float 5.9 to the variable 'height'
+
+3. What will be the output of this code?
+   x = 10
+   print(type(x))
+int
+   
+4. How do you assign a floating-point value to a variable?
+price = 19.99
+height = 6.2
+
+5. How can you create a string variable in Python?
+
+name = 'John'
+or
+greeting = "Hello, World!"
+
+6. What is the difference between `int`, `float`, and `str` data types?
+
+x = 5 + 2  # Addition with integers
+y = 5.0 / 2  # Division resulting in a float
+greeting = "Hello, " + "World!"  # String concatenation
+
+7. How do you declare a boolean variable in Python?
+
+is_sunny = True
+has_finished = False
+
+8. What is the output of this code?
+   
+   a = 5
+   b = 5.0
+   print(a == b)
+true
+   
+#9. Can a variable name start with a number? Explain.
+invalid name
+1st_variable = 10  # Invalid, as it starts with a number
+valid name
+first_variable = 10  # Valid, starts with a letter
+_variable = 20       # Valid, starts with an underscore
+
+            
+#10. How do you check the type of a variable in Python?
+x = 10
+y = 3.14
+z = "Hello, World!"
+
+print(type(x))  # Output: <class 'int'>
+print(type(y))  # Output: <class 'float'>
+print(type(z))  # Output: <class 'str'>
+#Print Statements-
+
+11. How do you print a string in Python?
+message = "Hello, World!"
+print(message)
+#method2
+print("This is a string.")
+
+    
+#12. What is the output of this code?
+name = "India"
+print(f"Hello {name}")
+Hello India
+   
+#13. How do you print multiple variables in a single `print()` statement?
+name = "Alice"
+age = 30
+height = 5.5
+print(name, age, height)
+
+#using formatted strings:
+print(f"{name} is {age} years old and {height} feet tall.")
+
+
+#14. What will be printed by this code?
+   print("Hello", "World", sep="-")
+Hello-World
+   
+#15. What is the use of the `end` parameter in the `print()` function?
+print("Hello")
+print("World")
+#using end 
+print("Hello", end=", ")
+print("World")
+#using space
+print("Hello", end=" ")
+print("World")
+# using custom strings
+print("Hello", end="!!! ")
+print("World")
+#using empty strings
+print("Hello", end="")
+print("World")
+
+#16. How can you print a string with double quotes inside it? Give an example.
+#using double quotes
+print('She said, "Hello, World!"')
+#escaping double quotes
+print("She said, \"Hello, World!\"")
+
+#17. What will be the output of this code?
+   print("Python\nis\nfun")
+Python
+is
+fun
+   
+#18. How do you format numbers in a `print()` statement to two decimal places?
+#using f strings
+value = 3.14159
+print(f"The value is {value:.2f}")
+#using the format method
+value = 3.14159
+print("{:.2f}".format(value))
+#using round method
+value = 3.14159
+print(round(value, 2))
+
+#19. How do you print a multi-line string in Python?
+#using triple double quotes
+multi_line_string = """This is a multi-line string.
+It can span multiple lines.
+Each new line is preserved."""
+print(multi_line_string)
+
+#using triple single quotes
+multi_line_string = '''This is also a multi-line string.
+It works the same way.
+New lines are preserved.'''
+print(multi_line_string)
+
+
+
+#20. Write a Python program to print the following pattern: 
+   *
+   **
+   ***
+   ****
+
+       #Input Statements-
+# Number of lines
+n = 4
+
+for i in range(1, n + 1):
+    print('*' * i)
+
+#21. How do you take input from a user in Python?
+user_input = input("Please enter something: ")
+print("You entered:", user_input)
+
+#basic input1
+name = input("Enter your name: ")
+print("Hello,", name)
+#basic input2
+age = int(input("Enter your age: "))  # Convert to integer
+print("You are", age, "years old.")
+#basic input3
+height = float(input("Enter your height in meters: "))  # Convert to float
+print("Your height is", height, "meters.")
+
+
+#22. What is the output of this code if the user inputs `5`?
+x = input("Enter a number: ")
+print(type(x))
+
+Enter a number:  5
+<class 'str'>
+
+#23. How do you take integer input from the user?
+
+#method1
+user_input = input("Enter an integer: ")  # Get input as a string
+integer_value = int(user_input)           # Convert the string to an integer
+print("You entered:", integer_value)
+
+#method2
+integer_value = int(input("Enter an integer: "))
+print("You entered:", integer_value)
+
+
+
+#24. How do you input two numbers from the user and add them?
+
+# Input two numbers from the user
+num1 = float(input("Enter the first number: "))  # Change to int() if you want integers
+num2 = float(input("Enter the second number: ")) # Change to int() if you want integers
+
+# Add the numbers
+sum_result = num1 + num2
+
+# Print the result
+print("The sum is:", sum_result)
+
+#25. What happens if you input a string when asked for an integer input?
+try:
+    number = int(input("Enter an integer: "))
+    print("You entered:", number)
+except ValueError:
+    print("That's not a valid integer.")
+
+
+#26. How do you take a floating-point number input from the user?
+# Input a floating-point number from the user
+user_input = input("Enter a floating-point number: ")  # Get input as a string
+float_value = float(user_input)                        # Convert the string to a float
+print("You entered:", float_value)
+
+#shorter version
+float_value = float(input("Enter a floating-point number: "))
+print("You entered:", float_value)
+
+#using value error
+try:
+    float_value = float(input("Enter a floating-point number: "))
+    print("You entered:", float_value)
+except ValueError:
+    print("That's not a valid floating-point number.")
+
+#27. Write a Python program to take a name as input and greet the user.
+
+# Take the user's name as input
+name = input("Enter your name: ")
+
+# Greet the user
+print(f"Hello, {name}! Nice to meet you!")
+
+
+#28. How can you convert user input into uppercase and print it?
+
+# Get input from the user
+user_input = input("Enter something: ")
+
+# Convert the input to uppercase
+uppercase_input = user_input.upper()
+
+# Print the uppercase input
+print("Uppercase version:", uppercase_input)
+
+
+#29. Write a program that takes two integers as input and prints their product.
+# Get the first integer from the user
+num1 = int(input("Enter the first integer: "))
+
+# Get the second integer from the user
+num2 = int(input("Enter the second integer: "))
+
+# Calculate the product
+product = num1 * num2
+
+# Print the result
+print("The product of", num1, "and", num2, "is:", product)
+
+#30. How do you take input in one line separated by spaces and store them in variables?
+
+# Take input from the user in one line, separated by spaces
+num1, num2 = map(int, input("Enter two integers separated by spaces: ").split())
+
+# Print the inputs
+print("First number:", num1)
+print("Second number:", num2)
+
+
+Type Conversion-
+
+#31. How do you convert a string to an integer in Python?
+
+# A string representing an integer
+string_num = "42"
+
+# Convert the string to an integer
+int_num = int(string_num)
+
+# Print the result
+print("The integer is:", int_num)
+
+#32. How can you convert an integer to a string?
+# An integer
+int_num = 42
+
+# Convert the integer to a string
+string_num = str(int_num)
+
+# Print the result
+print("The string is:", string_num)
+
+
+#33. What is typecasting? Explain with an example.
+# Explicit typecasting? 
+# Initial values as strings
+num1 = "10"
+num2 = "20"
+
+# Convert strings to integers (explicit typecasting)
+num1 = int(num1)
+num2 = int(num2)
+
+# Add the integers
+result = num1 + num2
+
+# Print the result
+print("The sum is:", result)
+
+#method 2
+#implicit typecasting? 
+num1 = 10  # Integer
+num2 = 5.5  # Float
+
+# Python implicitly converts num1 to a float
+result = num1 + num2
+
+# The result will be a float
+print("The result is:", result)
+
+
+
+#34. How do you convert a float to an integer?
+
+# A float value
+float_num = 9.87
+
+# Convert the float to an integer
+int_num = int(float_num)
+
+# Print the result
+print("The integer value is:", int_num)
+
+#method 2 using round function
+# A float value
+float_num = 9.87
+
+# Round and then convert to integer
+int_num = int(round(float_num))
+
+# Print the result
+print("The rounded integer value is:", int_num)
+
+
+#35. What will be the output of the following code?
+   a = "5"
+   b = 10
+   print(int(a) + b)
+15
+   
+#36. Write a program that takes a floating-point number as input and converts it to an integer.
+# Take input from the user (a floating-point number)
+float_num = float(input("Enter a floating-point number: "))
+
+# Convert the float to an integer
+int_num = int(float_num)
+
+# Print the result
+print("The integer value is:", int_num)
+
+
+37. What happens if you try to convert a non-numeric string to an integer?
+
+# A non-numeric string
+non_numeric_str = "hello"
+
+# Attempt to convert the string to an integer
+int_num = int(non_numeric_str)  # This will raise a ValueError
+
+#38. How do you convert a boolean to an integer?
+
+# Boolean values
+bool_true = True
+bool_false = False
+
+# Convert booleans to integers
+int_true = int(bool_true)
+int_false = int(bool_false)
+
+# Print the results
+print("Integer value of True is:", int_true)
+print("Integer value of False is:", int_false)
+
+
+#39. How do you convert an integer to a floating-point number in Python?
+
+# An integer value
+int_num = 42
+
+# Convert the integer to a float
+float_num = float(int_num)
+
+# Print the result
+print("The floating-point number is:", float_num)
+
+
+#40. What is the difference between implicit and explicit type conversion in Python?
+# method 1 implicit 
+num1 = 10    # Integer
+num2 = 3.5   # Float
+result = num1 + num2  # Implicit conversion of num1 to float
+print(result)  # Output: 13.5
+
+# another method 
+num_str = "100"
+num_int = int(num_str)  # Explicit conversion from string to integer
+print(num_int)  # Output: 100
+
+# method2 explicit
+# Implicit conversion from integer to float
+int_num = 10
+float_num = 3.5
+
+# Python implicitly converts int_num to a float during addition
+result = int_num + float_num
+
+# The result is a float
+print(result)  # Output: 13.5
+
+#another method
+# Explicitly converting a float to an integer
+float_num = 9.8
+
+# Manually converting the float to an integer (truncating the decimal part)
+int_num = int(float_num)
+
+# The result is an integer
+print(int_num)  # Output: 9
+
+#Conditional Statements-
+
+#41. What are the different conditional statements available in Python?
+In Python, conditional statements are used to execute different blocks of code based on certain conditions. 
+The main types of conditional statements are:
+
+#1.if Statement
+The `if` statement is used to test a specific condition. If the condition is true, 
+the block of code under the `if` statement is executed.
+x = 10
+if x > 5:
+    print("x is greater than 5")
+    
+#2.if-else Statement
+The `if-else` statement allows you to define an alternative block of code that executes when the condition is false.
+x = 3
+if x > 5:
+    print("x is greater than 5")
+else:
+    print("x is not greater than 5")
+
+#3. if-elif-else Statement
+The `if-elif-else` statement allows you to check multiple conditions. If the first condition is false, 
+it checks the next condition, and so on. If none of the conditions are true, the `else` block is executed.
+x = 7
+if x > 10:
+    print("x is greater than 10")
+elif x > 5:
+    print("x is greater than 5 but less than or equal to 10")
+else:
+    print("x is 5 or less")
+
+4. Nested if Statements
+You can also nest `if` statements within other `if` statements to check multiple conditions at different levels.
+x = 8
+if x > 5:
+    print("x is greater than 5")
+    if x < 10:
+        print("x is also less than 10")
+
+5. Ternary Operator (Conditional Expression)
+Python also provides a shorthand way to write `if-else` statements using a ternary operator.
+x = 5
+result = "Greater than 5" if x > 5 else "5 or less"
+print(result)
+These conditional statements allow you to control the flow of your programs by executing different code based on 
+varying conditions.
+
+
+#42. Write a Python program that checks if a number is even or odd.
+
+# Take input from the user
+number = int(input("Enter a number: "))
+
+# Check if the number is even or odd
+if number % 2 == 0:
+    print(f"{number} is even.")
+else:
+    print(f"{number} is odd.")
+
+
+#43. How do you write an `if` statement in Python? Give an example.
+# if condition:  # Code to execute if the condition is true
+# Take input from the user
+number = int(input("Enter a number: "))
+
+# Check if the number is positive
+if number > 0:
+    print(f"{number} is a positive number.")
+
+
+    
+#44. How do you write an `if-else` statement in Python? Give an example.
+# if condition:
+     # Code to execute if the condition is true
+else:
+    # Code to execute if the condition is false
+
+# method2
+# Take input from the user
+number = int(input("Enter a number: "))
+
+# Check if the number is positive or negative
+if number > 0:
+    print(f"{number} is a positive number.")
+else:
+    print(f"{number} is a negative number.")
+
+
+
+#45. Write a program that checks if a number is positive, negative, or zero.
+# Take input from the user
+number = float(input("Enter a number: "))
+
+# Check if the number is positive, negative, or zero
+if number > 0:
+    print(f"{number} is a positive number.")
+elif number < 0:
+    print(f"{number} is a negative number.")
+else:
+    print("The number is zero.")
+
+
+#46. What is the use of the `elif` statement? Write an example.
+if condition1:
+    # Code to execute if condition1 is true
+elif condition2:
+    # Code to execute if condition2 is true
+elif condition3:
+    # Code to execute if condition3 is true
+else:
+    # Code to execute if none of the above conditions are true
+
+
+#47. How do you check if a number is divisible by 5 and 3 using an `if` condition?
+# Take input from the user
+number = int(input("Enter a number: "))
+
+# Check if the number is divisible by 5 and 3
+if number % 5 == 0 and number % 3 == 0:
+    print(f"{number} is divisible by both 5 and 3.")
+else:
+    print(f"{number} is not divisible by both 5 and 3.")
+
+
+#48. Write a program that takes the age of a user as input and checks if they are eligible to vote (age ≥ 18).
+# Take age input from the user
+age = int(input("Enter your age: "))
+
+# Check if the user is eligible to vote
+if age >= 18:
+    print("You are eligible to vote.")
+else:
+    print("You are not eligible to vote.")
+
+#49. What is the output of the following code?
+   a = 10
+   if a > 5:
+       print("Greater")
+   else:
+       print("Smaller")
+(Greater)
+   
+50. Write a Python program that prints whether a given year is a leap year or not.
+# Take input from the user
+year = int(input("Enter a year: "))
+
+# Check if the year is a leap year
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    print(f"{year} is a leap year.")
+else:
+    print(f"{year} is not a leap year.")
+
+----------------#H/w for 18th - 19th Sep:--------------------------------------------------------
+
+1. Check if numbers from 1 to 10 are even or odd  
+   Write a program to print whether numbers from 1 to 10 are even or odd.
+# Loop through numbers from 1 to 10
+for number in range(1, 11):
+    # Check if the number is even or odd
+    if number % 2 == 0:
+        print(f"{number} is even.")
+    else:
+        print(f"{number} is odd.")
+
+
+2. Print positive and negative numbers from a list  
+   Write a program to check if numbers in the list `[5, -3, 7, -2, 0, 8, -1]` are positive, negative, or zero.
+# Define the list of numbers
+numbers = [5, -3, 7, -2, 0, 8, -1]
+
+# Loop through each number in the list
+for number in numbers:
+    # Check if the number is positive, negative, or zero
+    if number > 0:
+        print(f"{number} is positive.")
+    elif number < 0:
+        print(f"{number} is negative.")
+    else:
+        print(f"{number} is zero.")
+
+3. Print whether a number is divisible by 3 or 5  
+   Write a program to check if numbers from 1 to 20 are divisible by 3, 5, or both.
+# Loop through numbers from 1 to 20
+for number in range(1, 21):
+    # Check divisibility by 3 and 5
+    if number % 3 == 0 and number % 5 == 0:
+        print(f"{number} is divisible by both 3 and 5.")
+    elif number % 3 == 0:
+        print(f"{number} is divisible by 3.")
+    elif number % 5 == 0:
+        print(f"{number} is divisible by 5.")
+    else:
+        print(f"{number} is not divisible by 3 or 5.")
+
+
+4. Classify age groups  
+Write a program that checks the age in a list `[10, 18, 25, 60, 45]` and 
+classifies them as "Child", "Adult", or "Senior".
+# Define the list of ages
+ages = [10, 18, 25, 60, 45]
+
+# Loop through each age in the list
+for age in ages:
+    # Classify the age group
+    if age < 18:
+        print(f"{age} years old: Child")
+    elif age < 65:
+        print(f"{age} years old: Adult")
+    else:
+        print(f"{age} years old: Senior")
+
+
+5. Check if numbers are prime or not  
+   Write a program that checks if numbers from 1 to 20 are prime.
+
+# Function to check if a number is prime
+def is_prime(num):
+    if num <= 1:
+        return False
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:
+            return False
+    return True
+
+# Loop through numbers from 1 to 20
+for number in range(1, 21):
+    if is_prime(number):
+        print(f"{number} is a prime number.")
+    else:
+        print(f"{number} is not a prime number.")
+
+
+6. Find the maximum number in a list  
+Write a program that finds the maximum number in a list `[2, 5, 1, 8, 3]` using a `for` loop and `if` statements.
+# Define the list of numbers
+numbers = [2, 5, 1, 8, 3]
+
+# Initialize max_number to the first element of the list
+max_number = numbers[0]
+
+# Loop through each number in the list
+for number in numbers:
+    # Check if the current number is greater than max_number
+    if number > max_number:
+        max_number = number
+
+# Print the maximum number
+print(f"The maximum number in the list is: {max_number}")
+
+
+7. Check if a string contains vowels or consonants  
+   Write a program that checks whether each character in the string "education" is a vowel or consonant.
+# Define the string
+word = "education"
+
+# Define a set of vowels
+vowels = "aeiou"
+
+# Loop through each character in the string
+for char in word:
+    if char in vowels:
+        print(f"{char} is a vowel.")
+    else:
+        print(f"{char} is a consonant.")
+
+
+8. Classify scores as Pass/Fail  
+Write a program to classify scores in a list `[45, 67, 85, 30, 92]` as "Pass" if greater than or equal to 40, 
+otherwise "Fail".
+# Define the list of scores
+scores = [45, 67, 85, 30, 92]
+
+# Loop through each score in the list
+for score in scores:
+    # Check if the score is a Pass or Fail
+    if score >= 40:
+        print(f"Score {score}: Pass")
+    else:
+        print(f"Score {score}: Fail")
+
+9. Calculate grades from marks  
+   Write a program to classify marks in a list `[88, 73, 95, 60, 82]` as A, B, or C based on ranges.
+# Define the list of marks
+marks = [88, 73, 95, 60, 82]
+
+# Loop through each mark in the list
+for mark in marks:
+    # Classify the mark into grades A, B, or C
+    if mark >= 85:
+        grade = 'A'
+    elif mark >= 70:
+        grade = 'B'
+    else:
+        grade = 'C'
+    
+    print(f"Mark: {mark}, Grade: {grade}")
+
+
+10. Check if elements in a list are multiples of 2, 3, or neither  
+Write a program to check whether numbers in a list `[6, 7, 9, 12, 15]` are divisible by 2, 3, or neither.
+# Define the list of numbers
+numbers = [6, 7, 9, 12, 15]
+
+# Loop through each number in the list
+for number in numbers:
+    # Check divisibility by 2 and 3
+    if number % 2 == 0 and number % 3 == 0:
+        print(f"{number} is divisible by both 2 and 3.")
+    elif number % 2 == 0:
+        print(f"{number} is divisible by 2.")
+    elif number % 3 == 0:
+        print(f"{number} is divisible by 3.")
+    else:
+        print(f"{number} is neither divisible by 2 nor by 3.")
+
+
+#11. Find even and odd numbers separately  
+    Write a program that separates even and odd numbers from a list `[1, 2, 3, 4, 5, 6]` and prints them.
+# Define the list of numbers
+numbers = [1, 2, 3, 4, 5, 6]
+
+# Initialize lists to hold even and odd numbers
+even_numbers = []
+odd_numbers = []
+
+# Loop through each number in the list
+for number in numbers:
+    # Check if the number is even or odd
+    if number % 2 == 0:
+        even_numbers.append(number)  # Add to even list
+    else:
+        odd_numbers.append(number)   # Add to odd list
+
+# Print the results
+print("Even numbers:", even_numbers)
+print("Odd numbers:", odd_numbers)
+
+#12. Check for palindromes in a list of words  
+    Write a program to check whether words in a list `["madam", "apple", "level", "radar"]` are palindromes.
+
+# Define the list of words
+words = ["madam", "apple", "level", "radar"]
+
+# Loop through each word in the list
+for word in words:
+    # Check if the word is a palindrome
+    if word == word[::-1]:
+        print(f"{word} is a palindrome.")
+    else:
+        print(f"{word} is not a palindrome.")
+
+
+#13. Calculate total price with discount  
+Write a program to calculate the final price for a list of items `[120, 150, 200]` where if the price is above 100, 
+apply a 10% discount.
+                                                                                                                      
+# Define the list of item prices
+prices = [120, 150, 200]
+
+# Initialize a variable to hold the total price
+total_price = 0
+
+# Loop through each price in the list
+for price in prices:
+    # Check if the price is greater than 100 to apply discount
+    if price > 100:
+        discounted_price = price * 0.9  # Apply 10% discount
+    else:
+        discounted_price = price  # No discount
+
+    # Add the (possibly discounted) price to the total
+    total_price += discounted_price
+
+# Print the total price after discounts
+print(f"The total price after discounts is: ${total_price:.2f}")
+
+
+#14. Check if numbers are divisible by 2, 3, or both  
+Write a program to check numbers from 1 to 20 and classify them as divisible by 2, 3, both, or neither.
+# Loop through numbers from 1 to 20
+for number in range(1, 21):
+    # Check divisibility by 2 and 3
+    if number % 2 == 0 and number % 3 == 0:
+        print(f"{number} is divisible by both 2 and 3.")
+    elif number % 2 == 0:
+        print(f"{number} is divisible by 2.")
+    elif number % 3 == 0:
+        print(f"{number} is divisible by 3.")
+    else:
+        print(f"{number} is neither divisible by 2 nor by 3.")
+
+
+#15. Categorize numbers as small, medium, or large  
+Write a program that categorizes numbers in a list `[3, 12, 25, 40, 2]` as small (<=10), medium (11-30), 
+or large (>30).
+# Define the list of numbers
+numbers = [3, 12, 25, 40, 2]
+
+# Loop through each number in the list
+for number in numbers:
+    # Categorize the number
+    if number <= 10:
+        category = "small"
+    elif 11 <= number <= 30:
+        category = "medium"
+    else:
+        category = "large"
+    
+    print(f"{number} is categorized as {category}.")
+
+
+#16. Find numbers greater than 50 in a list  
+Write a program that checks if numbers in the list `[45, 67, 25, 55, 10, 90]` are greater than 50.
+
+# Define the list of numbers
+numbers = [45, 67, 25, 55, 10, 90]
+
+# Initialize a list to hold numbers greater than 50
+greater_than_50 = []
+
+# Loop through each number in the list
+for number in numbers:
+    # Check if the number is greater than 50
+    if number > 50:
+        greater_than_50.append(number)  # Add to the list if greater than 50
+
+# Print the results
+print("Numbers greater than 50:", greater_than_50)
+
+
+#17. Check whether strings in a list start with a vowel  
+Write a program to check if words in the list `["apple", "banana", "orange", "grape"]` start with a vowel or not.
+words = ["apple", "banana", "orange", "grape"]
+vowels = ('a', 'e', 'i', 'o', 'u')
+
+result = {word: word.startswith(vowels) for word in words}
+print(result)
+
+
+#18. Identify leap years in a range  
+Write a program that identifies leap years between 2000 and 2020.
+leap_years = []
+
+for year in range(2000, 2021):
+    if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+        leap_years.append(year)
+
+print(leap_years)
+
+#19. Classify numbers as positive, negative, or zero  
+Write a program to classify the numbers in the list `[12, -4, 0, 5, -9]` as positive, negative, or zero.
+numbers = [12, -4, 0, 5, -9]
+classification = {}
+
+for number in numbers:
+    if number > 0:
+        classification[number] = 'Positive'
+    elif number < 0:
+        classification[number] = 'Negative'
+    else:
+        classification[number] = 'Zero'
+
+print(classification)
+
+
+#20. Count vowels and consonants in a string  
+Write a program that counts the number of vowels and consonants in the string "python programming".
+
+string = "python programming"
+vowels = "aeiou"
+vowel_count = 0
+consonant_count = 0
+
+for char in string:
+    if char.isalpha():  # Check if the character is a letter
+        if char.lower() in vowels:
+            vowel_count += 1
+        else:
+            consonant_count += 1
+
+print("Number of vowels:", vowel_count)
+print("Number of consonants:", consonant_count)
+
+
+#21. Check if numbers in a list are within a specific range  
+Write a program that checks whether numbers in `[22, 45, 63, 10]` fall between 20 and 50.
+numbers = [22, 45, 63, 10]
+lower_bound = 20
+upper_bound = 50
+
+in_range = {number: (lower_bound <= number <= upper_bound) for number in numbers}
+
+print(in_range)
+
+#22. Check if numbers are prime or composite  
+Write a program that checks if numbers from 2 to 10 are prime or composite.
+def is_prime(num):
+    if num < 2:
+        return False
+    for i in range(2, int(num**0.5) + 1):
+        if num % i == 0:
+            return False
+    return True
+
+results = {}
+for number in range(2, 11):
+    if is_prime(number):
+        results[number] = 'Prime'
+    else:
+        results[number] = 'Composite'
+
+print(results)
+
+#23. Classify numbers as perfect squares  
+Write a program to check whether numbers in `[4, 9, 16, 25, 7, 18]` are perfect squares.
+import math
+
+numbers = [4, 9, 16, 25, 7, 18]
+perfect_squares = {}
+
+for number in numbers:
+    root = math.isqrt(number)  # Get the integer square root
+    if root * root == number:
+        perfect_squares[number] = True
+    else:
+        perfect_squares[number] = False
+
+print(perfect_squares)
+
+
+#24. Identify uppercase and lowercase characters in a string  
+Write a program that checks whether each character in the string "Python123" is uppercase, lowercase, or a digit.
+string = "Python123"
+character_classification = {}
+
+for char in string:
+    if char.isupper():
+        character_classification[char] = 'Uppercase'
+    elif char.islower():
+        character_classification[char] = 'Lowercase'
+    elif char.isdigit():
+        character_classification[char] = 'Digit'
+    else:
+        character_classification[char] = 'Special Character'  # In case there are special characters
+
+print(character_classification)
+
+#25. Categorize list elements by their data type  
+Write a program that checks whether elements in a list `[1, 'a', 2.5, 'b', 3]` are integers, strings, or floats.
+string = "Python123"
+character_types = {}
+
+for char in string:
+    if char.isupper():
+        character_types[char] = 'Uppercase'
+    elif char.islower():
+        character_types[char] = 'Lowercase'
+    elif char.isdigit():
+        character_types[char] = 'Digit'
+        print(character_types)
+
+#method 2
+elements = [1, 'a', 2.5, 'b', 3]
+type_classification = {}
+
+for element in elements:
+    if isinstance(element, int):
+        type_classification[element] = 'Integer'
+    elif isinstance(element, str):
+        type_classification[element] = 'String'
+    elif isinstance(element, float):
+        type_classification[element] = 'Float'
+
+print(type_classification)
+
+
+# 26. Find the sum of even numbers in a list  
+Write a program that calculates the sum of even numbers in the list `[1, 2, 3, 4, 5, 6]`.
+numbers = [1, 2, 3, 4, 5, 6]
+even_sum = sum(num for num in numbers if num % 2 == 0)
+
+print("Sum of even numbers:", even_sum)
+
+#27. Print the index of numbers divisible by 5  
+Write a program that prints the index of numbers divisible by 5 in the list `[10, 15, 20, 25, 30]`.
+
+numbers = [10, 15, 20, 25, 30]
+indices = []
+
+for index, num in enumerate(numbers):
+    if num % 5 == 0:
+        indices.append(index)
+
+print("Indices of numbers divisible by 5:", indices)
+
+
+#28. Check if strings contain digits  
+    Write a program to check if strings in a list `["abc", "123", "hello5", "world"]` contain digits.
+strings = ["abc", "123", "hello5", "world"]
+contains_digits = {}
+
+for string in strings:
+    contains_digits[string] = any(char.isdigit() for char in string)
+
+print(contains_digits)
+
+
+#29. Calculate factorial of numbers  
+Write a program to calculate the factorial of numbers from 1 to 5 using a loop and `if-elif-else` logic.
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    else:
+        result = 1
+        for i in range(2, n + 1):
+            result *= i
+        return result
+
+# Calculate factorials from 1 to 5
+for num in range(1, 6):
+    fact = factorial(num)
+    print(f"Factorial of {num} is {fact}")
+
+
+#30. Check if elements in a list are divisible by 2, 3, or 5  
+Write a program that checks if numbers in `[10, 15, 8, 9, 20]` are divisible by 2, 3, or 5, 
+and prints the result accordingly.
+numbers = [10, 15, 8, 9, 20]
+divisibility_results = {}
+
+for number in numbers:
+    divisible_by = []
+    if number % 2 == 0:
+        divisible_by.append(2)
+    if number % 3 == 0:
+        divisible_by.append(3)
+    if number % 5 == 0:
+        divisible_by.append(5)
+    
+    if divisible_by:
+        divisibility_results[number] = divisible_by
+    else:
+        divisibility_results[number] = []
+
+print("Divisibility results:")
+for num, divisors in divisibility_results.items():
+    if divisors:
+        print(f"{num} is divisible by: {', '.join(map(str, divisors))}")
+    else:
+        print(f"{num} is not divisible by 2, 3, or 5.")
+
+
+
+
+                           
+
+
+
+
+
+
+

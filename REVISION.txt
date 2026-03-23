@@ -1,0 +1,703 @@
+program for swapping two values?
+#swapping two values
+a = 9 
+b = 12
+#printing original values
+print("before swapping:")
+print("a=",a)
+print("b=",b)
+#swap 
+a,b =b,a
+#printing duplicate values
+print("\nafter swapping:")
+-------square pattern-------------------------------------------
+rows = 4
+for i in range(1,rows + 1):
+    print("*" * rows)
+
+****
+****
+****
+****
+---------right angled traingle pattern-------------------------------------
+rows = int(input("enter the numer of rows to print stars:"))
+for i in range(1, rows+1):
+    print('*'*i)
+
+*
+**
+***
+****
+*****
+******
+--------right angled trangles of 1-----------------------
+rows = int(input("enter the numer of rows to print stars:"))
+for i in range(1, rows+1):
+    print('1'*i)
+
+1
+11
+111
+1111
+11111
+--------pattern-----------------------
+rows = int(input("enter the numer of rows to print numbers:"))
+for i in range(rows):
+    for j in range(i+1):
+        print(j + 1,end = '')
+    print()
+
+1
+12
+123
+1234
+12345
+------swapping two values----------------------
+a = str(input("enter a city:"))
+b = str(input("enter a city:"))
+#printng original values
+print("before swapping:")
+print("a=",a)
+print("b=",b)
+#swap
+a,b=b,a
+#printing duplicate values
+print("\nafter swapping:")
+print("a=",a)
+print("b=",b)
+-----#int to str-------------------------------------
+num = 100
+num_str = str(num)
+print(num_str)
+-----#int to float--------------------
+num = 10
+num_float = float(num)
+print(num_float)
+----#float to int---------
+num = 10.9
+num_int = int(num)
+print(num_int)
+-------#converting a str to int----------------
+str = "eleven"
+str_int = int(str)
+print(str_int)
+------print with {}------------------------
+num = int(input("enter a number:"))
+print("The {num} is equal to: ", num)
+--------print with {}---------------------------------
+num = float(input("enter a number:"))
+print("The {num_float} is equal to:" ,num)
+-------indexing of list-------in jupyter no need to print last line. it automatic prints.---------------------------------
+fruits = ["Apple","Banana","cherry"]
+#           0        1         2
+fruits[2]
+--------------to print the list ------------------------------------------
+fruits = ["Apple","Banana","cherry"]
+#           0        1          2
+first_fruit = print(fruits[0])
+second_fruit = print(fruits[1])
+third_fruit = print(fruits[2])
+-----changing coordinates of tuples----------------------------------------
+coordinates = (34,59,343)
+                0  1  2
+new_coordinates = (40,59,343)
+print(new_coordinates)
+------------2nd value changed -------------------------------------
+coordinate = (88,33,32)
+new_coordinates = (88,22,32)
+print(new_coordinates)
+------f strings------add two numbers----------------------------
+num1 = 10
+num2 = 5
+result = num1 + num2
+print(f"the {result} is the result")
+---------f strings to print----------------------------------
+print(f"The result of above one is :",result)
+-----given number---and---other number---------
+given_number = 25
+other_number = 4
+result = given_number / other_number
+print(f"the result is equal to {result}")
+--------remainder----------------
+given_number = 25
+other_number = 4
+remainder = given_number % other_number
+print(f"the result is equal to {remainder}")
+---------above one is same as--------------------------
+remainder = 25 % 4
+print("The remainder when 25 is divided by 4 is:", remainder)
+--------power of --------------------
+result = 3 ** 4
+print("3 to the power of 4 is:",result)
+------quotient-------------------
+a = 34
+b = 3
+result = a//b
+print("the result of two  numbers is", result)
+--------multiplication------------------------------
+num1 = 45
+num2 = 34.4
+result = num1 * num2
+print("the result of multiplying", num1 ,"and",  num2, "is:",result)
+----Area of rectangle------------------------------------
+length =int(input("enter the lenght: "))
+width = int(input("enter the width: "))
+area = length * width
+print(f"the {"Area"} of rectangle is:", area)
+-------age after some years-----------------------------------
+age = int(input("Please enter your age: "))
+
+# Calculating age plus 5 years
+future_age = age + 5
+
+# Printing the result
+print("In 5 years, you will be:", future_age)
+----same as above one-----------------------------------------------
+age = int(input("please enter your age: "))
+future_age = age + 5
+print("after five years,you will be of:",future_age)
+----------rounded to two decimals------------------------------------------------
+x =10
+y = 3
+result = x/y
+#round(result,2)
+print(" the {Result} is rounded to 2 decimal places:",round(result,2))
+---------Area of circle-----------------------------------------------------------------------
+pi = 3.14
+
+# Prompting the user to input the radius
+radius = float(input("Please enter the radius of the circle: "))
+
+# Calculating the area of the circle
+area = pi * radius ** 2
+
+# Printing the result
+print("The area of the circle is:", area)
+---------------Area of rectangle is--------------------------------------------------------
+length =int(input("enter the length"))
+width = int(input("enter the width"))
+area = length * width
+print(f"the {"Area"} of rectangle is:", area)
+-----Reverse a string----------------------
+user_input = input("Please enter a string: ")
+
+# Reversing the string
+reversed_string = user_input[::-1]
+
+# Printing the reversed string
+print("The reversed string is:", reversed_string)
+---------Largest of three--------------------------
+num1 = int(input("enter first number:"))
+num2 = int(input("enter second number:"))
+num3 = int(input("enter third number:"))
+
+largest = max(num1,num2,num3)
+print("The largest number is:", largest)
+----------Largest of three using (if elif and else)------------------
+num1 = float(input("enter first number:"))
+num2 = float(input("enter second number:"))
+num3 = float(input("enter third number:"))
+
+if num1>=num2 and num1>=num3:
+    print("num1 is greatest")
+elif num2>=num1 and num2>=num3:
+    print(f"num2 is greatest:",num2)
+else:
+    print(f"num3 is greatest:",num3)
+----------simple f string------------------------------------------
+name = "alid"
+age = 78
+print(f"Name: {name}, Age: {age}")
+-------------------------------------
+name = 'taqhi'
+age = 32
+height = 5.5
+print(f"{name} is {age} years old and {height} feet tall.")
+#print(f"{name} is {age} years old and {height} feet tall.")
+-------------------------------
+-------------simple f string----------------------------------------
+name = input("enter the name what you have:")
+age = input("enter the age what you have:")
+print(f"Name: {name}, Age: {age}")
+-----------------------------------------------------
+name = input("enter the name what you have:")
+age = input("enter the age what you have:")
+print(f"{name} is ,{age} years old.")
+-------------print x--------------------------------------------------
+x = 10
+print("The value of x is:" ,x)
+x = 30
+print(f"The value of x is {x}")
+------concatenate-----------------------------------
+x = 30
+print("The value of x is " + str(x))
+-------using format--------------------------------------
+x = 10
+print("The value of x is {}".format(x))
+--------input variables---------------------------------------
+user_input = input("Enter a number: ")
+number = int(user_input) 
+-----------------------------------
+name = input("Please enter your name: ")
+# Print the greeting
+print(f"Hello, {name}!")
+------------using %------------------------------
+remainder = 10 % 3
+print(remainder)
+---------using /---------------------------
+result = 10 / 3
+print(result)
+---------using float--------------------
+num = float(input("enter a number:"))
+result = num / 3
+print("the Result is :" ,result)
+-------checking conditions using (if else)---------------
+x = 100
+y = 56
+if x > 56 and y < 100:
+    print("Both conditions are true.")
+else:
+    print("numbers are not matched")
+----#check if a number `n` is both greater than 0 and less than 10-----------------
+n = int(input("enter a number:")) # use int or float
+if n > 0 and n < 10:
+    print("number lies in between 0 and 10")
+else:
+    print("number does not lies in between 0 and 10")
+----#least one of the conditions x > 5 or y < 8 is true?------------------------------------
+num = input("enter the number:")
+if x > 5 or y < 8:
+    print("enter the conditon is true")
+else:
+    print("enter the condition is false")
+-----logical statements---------------------
+result = True and True
+print(result)
+result = True and False
+print(result)
+result = False and True
+print(result)
+result = False and False
+print(result)
+------check for same value--------------------
+x = 10
+y = 10
+
+if x != y:
+    print("x is not equal to y.")
+else:
+    print("x is equal to y.")
+--#check if a number `n` is not between 1 and 100--------------------------------------------
+num = float(input("enter a number"))
+if num <= 1 or num <= 100:
+    print(" lies in  between 0 and 100")
+else:
+    print("does not lies between 0 and 100")
+-----increments------------
+x = 56
+x += 3  # This is equivalent to x = x + 3
+print(x)
+----------------
+value += value1
+sum += sum1
+diff += diff1
+anything += anything1
+discount += discount1
+amount += amount1
+--------same for decrement-------------------------------
+value -= value1
+sum -= sum1
+diff -= diff1
+anything -= anything1
+discount -= discount1
+amount -= amount1
+--------#one  variable-----------------------------
+my_list = [1, 0]
+my_list += [9, 4]  # This extends the list
+print(my_list)  # Output: [1, 0, 9, 4]
+--------# two variables-----------------------------
+list1 =[1,0]
+list2 =[9,4]
+list = list1 + list2
+print(list)
+----------multiply 3 times------------------------------------------
+#result = 5 * 3
+repeated = "Hello" * 3  # "HelloHelloHello"
+print(repeated)
+------------repeats and multiplies-------------------------------
+repeat = ("Hello taqhi","") * 4
+print(repeat)
+#output: ('Hello taqhi', '', 'Hello taqhi', '', 'Hello taqhi', '', 'Hello taqhi', '')
+-------------repeats and multiplies---------------------------------
+repeat = ("Hello taqhi",  ) * 4
+print(repeat)
+------taking two numbers as input from user-------------------------------------
+num1 = float(input("enter the first number:"))
+num2 = float(input("enter the second number:"))
+if num1>num2:
+             print(f"{num1} is greater than {num2}")
+elif num1<num2:
+    print(f"{num1} is less than {num2}")
+else:
+    print(f"{num1} is equal to {num2}"
+--------three numbers which is largest----------------------------------
+num1 = float(input("enter the first number:"))
+num2 = float(input("enter the second number:"))
+num3 = float(input("enter the third number:"))
+if (num1>num2) and (num1>num3):
+    print(f"The largest number is:{num1}")
+elif (num2>num1) and (num2>num3):
+    print(f"The largest number is:{num2}")
+else:
+    print(f"The largest number is: {num3}")
+----------day of the week------------------------------------------------
+day_number = int(input("enter a number (1-7):"))
+if day_number == 1:
+                 print("Monday")
+if day_number == 2:
+                 print("Tuesday")
+if day_number == 3:
+                 print("wednesday")
+if day_number == 4:
+                 print("thursday")
+if day_number == 5:
+                 print("Friday")
+if day_number == 6:
+                 print("Saturday")
+if day_number == 7:
+                 print("Sunday")
+else:
+                 print("Invalid input! Please enter a number between 1 and 7.")
+-------check balance and withdraw----------------------------------------------------------------------------
+balance = float(input("enter the current balance you have:"))
+withdraw = float(input("enter the amount to be withdraw:"))
+if withdraw <= balance:
+    balance -= withdraw
+    print(f"transaction is successful! your remaining balance is: {balance:.2f}")
+else:
+    print("insufficient balance.")
+--------------------------divisible by 3 and 5------------------------
+number = int(input("enter a number:"))
+if (number % 3 == 0) and (number % 5 == 0):
+             print(f"the {number} is divisible by 3 and 5.")
+else:
+    print(f"the {number} is not divisible by 3 and 5.")
+----# Checking if the character is an alphabet (i.e., not a digit or symbol)-------------------------------------------
+char = input("enter a single character:").lower()
+if char in ('A','E','I','O','U','a','e','i','o','u'):
+    print(f"{char} is a vowel.")
+elif char.isalpha():
+    print(f"{char} is a consonant.")
+elif char.isnumeric():
+    print(f"{char} is a numeric")
+else:
+    print("invalid input!.")
+
+--------------list comparision----------------------------------------------
+a = [1, 2, 3]
+b = a  # Both 'a' and 'b' point to the same list object in memory
+c = [1, 2, 3]  # 'c' points to a different list object with the same values
+
+print(a is b)  # True, since 'a' and 'b' refer to the same object
+print(a is c)  # False, because 'a' and 'c' refer to different objects, even though their contents are the same
+----------------True , False----------------------------------------------------
+a = [1,2,3]
+b = a
+c = [1,2,3]
+print(a is b)
+print(a is c)  # its not same
+print( a==c)   # its same
+-----------------------
+a = [1, 2, 3]
+b = [1, 2, 3]
+print(a == b)  # True, because the values (contents) of a and b are equal
+--------------------------
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+
+print(a is b)  # False, because a and b are different objects in memory
+print(a is c)  # True, because a and c refer to the same object
+--------------------------------------------
+x = 1000
+y = 1000
+print(x == y)  # True, because the values of x and y are equal
+print(x is y)  # False, because x and y are different objects in memory
+
+----------n lies between 1 and 100 inclusive---------------------------------
+n = int(input("enter the number:"))
+if 1<=n<=100:
+    print(f"{n} is between 1 and 100 inclusive.")
+else:
+    print(f"{n} is not between 1 and 100 inclusive.")
+---------------line by line ---------------------------------------
+print("Ma", "Taqhi", sep="-")
+print("is", "practising", sep="-")
+print("python", "from", sep="-")
+print("begining", "and", sep="-")
+print("he is doing", "well", sep="-")
+----------in single line---------------------------------------------------------------------------------------
+print("Ma", "-","Taqhi","-","is","-", "practising","-","python","-", "from","-", "begining","-", "and","-","he is doing","-", "well")
+----------ends and spaces-------------------------------
+print("Hello")
+print("World")
+#using end 
+print("Hello", end=", ")
+print("World")
+#using space
+print("Hello", end=" ")
+print("World")
+# using custom strings
+print("Hello", end="!!! ")
+print("World")
+#using empty strings
+print("Hello", end="")
+print("World")
+------------------------------------------------
+print('She said, "Hello, World!","welcome to cte"')
+#escaping double quotes
+print("She said, \"Hello, World!\"","welcome to cte")
+print('"She said, \"Hello, World!\"","welcome to cte"')
+----------line by line (\n)--------------------------------------------
+print("Python\nis\nfun")
+print("he\nis\ngood\nboy.\nand\nhe\nis\ndoing\nwell.")
+-----------f string(.2f,.3f,.4f),format,round----------------------------------
+#using f strings
+value = 3.14159
+print(f"The value is {value:.2f}")
+#using the format method
+value = 3.14159
+print("{:.2f}".format(value))
+#using round method
+value = 3.14159
+print(round(value, 2))
+---------range()---------------------
+n = 4
+for n in range(1,5):
+    print(n)
+   # n replaces with  (* *i)
+---------pattern-------------------------
+n = 4
+for i in range(1, n + 1):
+    print('*' * i)
+--------print age-----------------
+age = int(input("enter your age:"))
+print("you are",age,"years old.")
+-----print height-----------
+height =float(input("enter your height in meters:"))
+print("your height is",height,"meters.")
+-----------------------------------------
+
+----age,height calculator-----------------
+name = input("Enter your name: ")
+print("Hello,", name)
+#basic input2
+age = int(input("Enter your age: "))  # Convert to integer
+print("You are", age, "years old.")
+#basic input3
+height = float(input("Enter your height in meters: "))  # Convert to float
+print("Your height is", height, "meters.")
+--------------------------------
+
+
+
+
+
+
+
+
+
+
+
+----------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---Print numbers from 1 to 10 using a while loop.---------
+i = 1
+while i <= 10:
+    print(i)
+    i += 1
+--------10 to 1--------------------
+number = 10
+while number > 0:
+    print(number)
+    number -= 1
+
+--------Reverse number-------------------
+user_input = int(input("enter a number:"))
+
+def reverse_number(number):
+    reverse = 0
+    while number > 0:
+        remainder = number % 10
+        reverse = (reverse * 10) + remainder
+        number //= 10
+    return reverse
+
+reversed_number = reverse_number(abs(user_input))
+
+if user_input < 0:
+    reversed_number = -reversed_number
+print(f"the reversed number is: {reversed_number}")
+---------prime number using while loop-----------------------------------------
+
+user_input = int(input("enter a number:"))
+def is_prime(number):
+    if number <= 1:
+        return False
+
+    divisor = 2
+    while divisor * divisor <= number:
+        if number % divisor == 0:
+            return False
+        divisor += 1
+       
+    return True
+
+
+
+if is_prime(user_input):
+    print(f"{user_input} is a prime number.")
+else:
+    print(f"{user_input} is not a prime number.")
+------------GCD (Greatest Common Divisor) of two numbers using a while loop.----------------------------------------
+num1 = int(input("enter the first number:"))
+num2 = int(input("enter the second number:"))
+
+def find_gcd(a,b):
+    while b!= 0:
+        a,b = b,a % b
+    return a
+gcd = find_gcd(num1,num2)
+
+print(f"The GCD of {num1} and {num2} is: {gcd}")
+--------sum of digits using while loop-----------------------------------------------------
+number = int(input("enter a number:"))
+
+def sum_of_digits(n):
+    total_sum = 0
+    while n > 0:
+        digit = n % 10
+        total_sum += digit
+        n//= 10
+    return total_sum
+result = sum_of_digits(number)
+print(f"The sum of the digits of number is : {result}")
+-------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------------sum of digits-------------------
+number = 5674
+def sum_of_digits(number):
+    total = 0
+    while number > 0:
+        total += number % 10
+        number //= 10
+    return total
+
+print(f"the sum of digits of {number} is:",sum_of_digits(number))
+
+-----fibonacci series up to n terms-------------------------------------
+N = 12 
+
+def fibonacci_series(n):
+    a,b = 0,1
+    print("fibonacci series up to", n, "terms:")
+    for _ in range(n):
+        print(a,end=' ')
+        a, b = b, a + b
+
+fibonacci_series(N)
+--------print each character of a string using a for loop.----------------------------------------
+input_string = "Hello, world!"
+
+def print_characters(string):
+    for char in string:
+        print(char)
+
+print_characters(input_string)
+-------------pattern for square sizes----------------------------------------
+square_size = 5
+
+def print_square_pattern(size):
+    for i in range(size):
+        for j in range(size):
+            print("*",end=' ')
+        print()
+
+print_square_pattern(square_size)
+-----------Average of N numbers using a for loop----------------------------------------
+N = int(input("enter the number of elements:"))
+def calculate_average(n):
+    total = 0
+    for i in range(n):
+        number = float(input(f"enter number {i + 1}:"))
+        total += number
+    average = total / n
+    return average
+
+average = calculate_average(N)
+print(f"The average of the {N} numbers is: {average}")
+
+------count the digits in a number using a while loop-----------------------
+user_input = int(input("enter a number:"))
+
+def count_digits(number):
+    count = 0
+    while number != 0:
+        number //= 10
+        count += 1
+    return count
+
+if user_input == 0:
+    print("the number has 1 digit.")
+else:
+    result = count_digits(abs(user_input))
+    print(f"the number has {result} digits.")
+---------------------------------------------------------
+
+
+
+
+
+
+

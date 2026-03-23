@@ -1,0 +1,784 @@
+#1. How do you create a 1D NumPy array from a Python list?
+import numpy as np
+my_list = [10, 20, 30, 40, 50]
+my_array = np.array(my_list)
+print(my_array)
+
+2. How do you create a 2D NumPy array from a list of lists?
+import numpy as np
+my_list_of_lists = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+my_2d_array = np.array(my_list_of_lists)
+print(my_2d_array)
+
+3. How can you create an array of all zeros of shape (3, 4)?
+import numpy as np
+zeros_array = np.zeros((3, 4))
+print(zeros_array)
+
+#4. How can you create an array of all ones with shape (2, 5)?
+import numpy as np
+ones_array = np.ones((2, 5))
+print(ones_array)
+
+5. How can you create an array with random floating-point numbers between 0 and 1 with shape (3, 3)?
+import numpy as np
+random_array = np.random.rand(3, 3)
+print(random_array)
+
+#6. How do you create an array with values ranging from 1 to 20?
+import numpy as np
+array_range = np.arange(1, 21)
+print(array_range)
+
+#7. How do you create an array of even numbers from 10 to 50?
+import numpy as np
+even_array = np.arange(10, 51, 2)
+print(even_array)
+
+#8. How can you create a 1D array with 10 evenly spaced numbers between 0 and 100?
+import numpy as np
+evenly_spaced_array = np.linspace(0, 100, 10)
+print(evenly_spaced_array)
+
+9. How do you create an array with a specific data type (e.g., float)?
+`dtype` parameter in functions like numpy.array(), numpy.zeros(), `numpy.ones()`, and others. 
+
+import numpy as np
+array_float = np.array([1, 2, 3, 4], dtype=float)
+print(array_float)
+print(array_float.dtype)  # Output: float64
+
+2. Using `numpy.zeros()`:
+zeros_float_array = np.zeros(5, dtype=float)
+print(zeros_float_array)
+print(zeros_float_array.dtype)  # Output: float64
+
+3. Using `numpy.ones()`:
+ones_float_array = np.ones((3, 3), dtype=float)
+print(ones_float_array)
+print(ones_float_array.dtype)  # Output: float64
+
+#10. How do you create an array that is the same shape as another array, but filled with a constant value?
+import numpy as np
+original_array = np.array([[1, 2, 3], [4, 5, 6]])
+constant_array = np.full_like(original_array, 7)
+print(constant_array)
+
+(for addition and multiplication)
+
+import numpy as np
+original_array = np.array([[1,2,3],[4,5,6]])
+constant_array = np.ones_like(original_array)*7
+print(constant_array)
+
+11. How do you find the shape of an array?
+#You can find the shape of a NumPy array using the `.shape` attribute.This attribute returns a tuple representing the dimensions of the array.
+import numpy as np
+array = np.array([[1, 2, 3], [4, 5, 6]])
+array_shape = array.shape
+print(array_shape)
+
+1. 1D Array:
+
+array_1d = np.array([1, 2, 3, 4])
+print(array_1d.shape)  # Output: (4,)
+
+2.3D Array:
+
+array_3d = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+print(array_3d.shape)  # Output: (2, 2, 2)
+
+#12. How do you find the number of dimensions of an array?
+import numpy as np
+array_2d = np.array([[1, 2, 3], [4, 5, 6]])
+num_dimensions_2d = array_2d.ndim
+print(num_dimensions_2d)  # Output: 2
+
+#For Other Array Types
+
+1. 1D Array:
+array_1d = np.array([1, 2, 3, 4])
+print(array_1d.ndim)  # Output: 1
+
+2. 3D Array:
+array_3d = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+print(array_3d.ndim)  # Output: 3
+
+
+#13. How can you find the size (number of elements) in an array?
+import numpy as np
+array = np.array([[1, 2, 3], [4, 5, 6]])
+size_of_array = array.size
+print(size_of_array)  # Output: 6
+
+
+1. 1D Array:
+array_1d = np.array([1, 2, 3, 4])
+print(array_1d.size)  # Output: 4
+
+2. 3D Array:
+array_3d = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+print(array_3d.size)  
+
+
+14. How can you check the data type of the elements in a NumPy array?
+import numpy as np
+array_int = np.array([1, 2, 3, 4])
+data_type_int = array_int.dtype
+print(data_type_int)  # Output: int64 (or int32 depending on the platform)
+
+1. Float Array:
+array_float = np.array([1.0, 2.0, 3.5])
+print(array_float.dtype)  # Output: float64
+
+2. String Array:
+array_str = np.array(['a', 'b', 'c'])
+print(array_str.dtype)  # Output: <U1 (Unicode string)
+
+3. Boolean Array:
+array_bool = np.array([True, False, True])
+print(array_bool.dtype)  # Output: bool
+
+
+#15. How do you change the data type of an array to integers?
+import numpy as np
+array_float = np.array([1.5, 2.7, 3.3, 4.9])
+array_int = array_float.astype(int)
+print(array_int)          # Output: [1 2 3 4]
+print(array_int.dtype)
+
+import numpy as np
+array_float = np.array([1.2,3.4,3.4,5.4])
+array_int = array_float.astype(int)
+print(array_int)
+print(array_int.dtype)
+
+import numpy as np
+array_string = np.array(['1','2', '3','4'])
+array_int = array_string.astype(int)
+print(array_int)
+print(array_int.dtype)
+
+#16. How do you find the index of the maximum element in a 1D array?
+import numpy as np
+array = np.array([1, 3, 7, 9, 5])
+max_index = np.argmax(array)
+print(max_index)  # Output: 3 (since 9 is the maximum and its index is 3)
+
+# Find all indices of the maximum value
+max_value = array.max()
+all_max_indices = np.where(array == max_value)[0]
+print(all_max_indices)  # Output: [3] (or more if duplicates exist)
+
+
+#17. How can you find the sum of all elements in a 2D array?
+import numpy as np
+array_2d = np.array([[1, 2, 3], [4, 5, 6]])
+total_sum = np.sum(array_2d)
+print(total_sum) 
+
+#18. How do you compute the cumulative sum of an array’s elements?
+import numpy as np
+array = np.array([1, 2, 3, 4, 5])
+cumulative_sum = np.cumsum(array)
+print(cumulative_sum)
+
+import numpy as np
+array = np.array([[1,2,3],[4,5,6]])
+cumulative_sum = np.cumsum(array)
+print(cumulative_sum)
+
+#19. How do you find the mean of all elements in an array?
+import numpy as np
+array = np.array([1, 2, 3, 4, 5])
+mean_value = np.mean(array)
+print(mean_value)
+
+import numpy as np
+array = np.array([[1,2,3],[4,5,6]])
+mean_value = np.mean(array)
+print(mean_value)
+
+
+
+20. How do you check if any element in an array is greater than a specified value?
+import numpy as np
+array = np.array([1, 2, 3, 4, 5])
+value = 3
+is_any_greater = np.any(array > value)
+print(is_any_greater) 
+
+import numpy as np
+array = np.array([[1,2,3],[4,5,6]])
+value = 3
+is_any_greater = np.any(array > value)
+print(is_any_greater)
+
+array_2d =np.array([[1,2,3],[4,5,6]])
+is_any_greater_2d = np.any(array_2d > 4)
+print(is_any_greater_2d)
+
+
+#21. How do you add two NumPy arrays element-wise?
+import numpy as np
+array1 = np.array([1, 2, 3])
+array2 = np.array([4, 5, 6])
+result = array1 + array2
+print(result)
+
+import numpy as np
+array1 = np.array([[1,2,3],[4,5,6]])
+array2 = np.array([[7,9,8],[3,2,1]])
+result_add = np.add(array1,array2)
+print(result_add)
+
+#22. How can you subtract two arrays element-wise?
+import numpy as np
+array1 = np.array([10, 20, 30])
+array2 = np.array([1, 2, 3])
+result = array1 - array2
+print(result)
+
+import numpy as np
+array1 = np.array([10,20,30])
+array2 = np.array([40,20,40])
+result_subtract = np.subtract(array1,array2)
+print(result_subtract)
+
+import numpy as np
+array1 = np.array([[10,20,30],[40,50,60]])
+array2 = np.array([[1,2,3],[4,5,6]])
+result_subtract = np.subtract(array1,array2)
+print(result_subtract)
+
+
+#23. How do you multiply two arrays element-wise?
+import numpy as np
+array1 = np.array([1, 2, 3])
+array2 = np.array([4, 5, 6])
+result = array1 * array2
+print(result)
+
+import numpy as np
+array1 = ([[1,2,3],[4,5,6]])
+array2 = ([[7,8,9],[3,2,1]])
+result_multiply = np.multiply(array1,array2)
+print(result_multiply)
+
+
+#25. How can you calculate the square root of each element in an array?
+import numpy as np
+array = np.array([1, 4, 9, 16, 25])
+square_roots = np.sqrt(array)
+print(square_roots)
+
+import numpy as np
+array = np.array([[1,4,9],[16,25,36]])
+square_roots = np.sqrt(array)
+print(square_roots)
+
+#26. How can you raise every element in an array to the power of 2?
+import numpy as np
+array = np.array([1, 2, 3, 4, 5])
+squared_array = array ** 2
+print(squared_array)
+
+import numpy as np
+array = np.array([[1,2,3],[4,5,6]])
+squared_array = array ** 2
+print(squared_array)
+
+import numpy as np
+array = np.array([1,2,3,4,5])
+array_power = np.power(array,2)
+print(array_power)
+
+import numpy as np
+array = np.array([[1,2,3],[4,5,6]])
+array_power = np.power(array,2)
+print(array_power)
+
+27. How can you compute the dot product of two matrices?
+
+import numpy as np
+matrix1 = np.array([1,2,3])
+matrix2 = np.array([4,5,6])
+dot_product = np.dot(matrix1,matrix2)
+print(dot_product)
+
+import numpy as np
+matrix1 = np.array([[1, 2], [3, 4]])
+matrix2 = np.array([[5, 6], [7, 8]])
+dot_product = np.dot(matrix1, matrix2)
+print(dot_product)
+
+import numpy as np
+matrix1 = np.array([1,2,3])
+matrix2 = np.array([4,5,6])
+dot_product = matrix1 @ matrix2
+print(dot_product)
+
+import numpy as np
+matrix1 = np.array([1,2,3])
+matrix2 = np.array([4,5,6])
+dot_product = np.matmul(matrix1,matrix2)
+print(dot_product)
+
+28. How do you calculate the exponential of each element in an array?
+import numpy as np
+array = np.array([0, 1, 2, 3])
+exponential_array = np.exp(array)
+print(exponential_array)
+
+import numpy as np
+array = np.array([[1,2,3],[4,5,6]])
+exponential_array = np.exp(array)
+print(exponential_array)
+
+
+#29. How do you compute the element-wise maximum of two arrays?
+import numpy as np
+array1 = np.array([1, 4, 3])
+array2 = np.array([2, 3, 5])
+max_array = np.maximum(array1, array2)
+print(max_array)
+
+import numpy as  np
+array1 = np.array([[1,2,3],[5,6,7]])
+array2 = np.array([[3,5,6],[6,4,1]])
+max_array = np.maximum(array1,array2)
+print(max_array)
+
+import numpy as  np
+array1 = np.array([[1,2,3],[5,6,7]])
+array2 = np.array([[3,5,6],[6,4,1]])
+max_array_where = np.where(array1 > array2,array1,array2)
+print(max_array_where)
+
+
+30. How do you compute the product of all elements in an array?
+
+import numpy as np
+array = np.array([1, 2, 3, 4])
+product = np.prod(array)
+print(product)
+
+import numpy as np
+array =np.array([[1,2,3],[5,6,7]])
+product = np.prod(array)
+print(product)
+
+31. How do you access the first element of a 1D array?
+import numpy as np
+array = np.array([10, 20, 30, 40, 50])
+first_element = array[0]
+print(first_element) 
+
+import numpy as np
+array = np.array([[1,2,3],[5,6,7]])
+first_element = array[1]
+print(first_element)
+
+32. How do you access the last element of a 1D array?
+import numpy as np
+array = np.array([10, 20, 30, 40, 50])
+last_element = array[-1]
+print(last_element)  # Output: 50
+
+import numpy as np
+array = np.array([1,2,3],[5,6,7]])
+last_element = array[-1]
+print(last_element)
+
+#33. How do you slice a 1D array to get the elements from index 2 to 5?
+import numpy as np
+array = np.array([10, 20, 30, 40, 50, 60, 70])
+sliced_array = array[2:6]
+print(sliced_array)
+
+
+34. How do you access the element at row 1, column 2 of a 2D array?
+import numpy as np
+array = np.array([[10,20,30],[40,50,60],[70,80,90]])
+element = array[1,2]
+print(element)
+
+
+35. How do you extract the second row from a 2D array?
+import numpy as np
+array = np.array([[10, 20, 30],[40, 50, 60],[70, 80, 90]])
+second_row = array[1]
+print(second_row)
+
+36. How do you extract the last column from a 2D array?
+import numpy as np
+array = np.array([[10, 20, 30],
+                  [40, 50, 60],
+                  [70, 80, 90]])
+last_column = array[:,-1]               #rows with : col with -1
+print(last_column)
+
+#37. How can you reverse the elements in a 1D array?
+import numpy as np
+array = np.array([10, 20, 30, 40, 50])
+reversed_array = array[::-1]
+print(reversed_array)
+
+#38. How do you slice a 2D array to get the top-left 2x2 subarray?
+import numpy as np
+array_2d = np.array([[10, 20, 30, 40],
+                     [50, 60, 70, 80],
+                     [90, 100, 110, 120]])
+top_left_subarray = array_2d[0:2, 0:2]
+print(top_left_subarray)
+
+#39. How can you replace all elements greater than a given value with a specified value?
+import numpy as np
+array = np.array([10, 20, 30, 40, 50, 60])
+threshold = 30
+replacement_value = 100
+array[array > threshold] = replacement_value
+print(array)
+
+#40. How do you use fancy indexing to access the elements at indices [1, 3, 5] of a 1D array?
+import numpy as np
+array = np.array([10, 20, 30, 40, 50, 60, 70])
+selected_elements = array[[1, 3, 5]]
+print(selected_elements)  # Output: [20 40 60]
+
+
+#41. How do you reshape a 1D array of 12 elements into a 2D array of shape (4, 3)?
+import numpy as np
+array_1d = np.arange(12)  # This creates an array: [0, 1, 2, ..., 11]
+array_2d = array_1d.reshape(4, 3)
+print(array_2d)
+
+
+42. How can you flatten a 2D array into a 1D array?
+import numpy as np
+array_2d = np.array([[1, 2, 3],
+                     [4, 5, 6],
+                     [7, 8, 9]])
+flattened_array = array_2d.flatten()
+print(flattened_array)
+
+import numpy as np
+array2d = np.array([[1,2,3],
+                    [4,5,6],
+                    [7,8,9]])
+flattened_array = array2d.ravel()
+print(flattened_array)
+
+#43. How do you concatenate two 1D arrays?
+import numpy as np
+array1 = np.array([1, 2, 3])
+array2 = np.array([4, 5, 6])
+concatenated_array = np.concatenate((array1, array2))
+print(concatenated_array)
+
+import numpy as np
+array1 = np.array([[1,2,4],[5,6,7]])
+array2 = np.array([[4,5,6],[6,7,8]])
+hstacked_array = np.hstack((array1, array2))
+print(hstacked_array)  # Output: [1 2 3 4 5 6]
+
+#44. How can you concatenate two 2D arrays vertically (row-wise)?
+import numpy as np
+array1 = np.array([[1,2,3],[5,6,7]])
+array2 = np.array([[3,4,5],[6,7,8]])
+concatenated_array = np.concatenate((array1,array2),axis = 0)
+print(concatenated_array)
+
+import numpy as np
+array1 = np.array([[1,2,3],[4,5,6]])
+array2 = np.array([[7,8,9],[3,2,1]])
+vstacked_array = np.vstack((array1, array2))
+print(vstacked_array)
+
+#45. How can you concatenate two 2D arrays horizontally (column-wise)?
+import numpy as np
+array1 = np.array([[1, 2, 3],
+                   [4, 5, 6]])
+array2 = np.array([[7, 8],
+                   [9, 10]])
+concatenated_array = np.concatenate((array1, array2), axis=1)
+print(concatenated_array)
+
+46. How do you split a 1D array into three equal parts?
+import numpy as np
+array = np.array([1,2,3,4,5,6,7,8,9])
+split_array = np.array_split(array,3)
+for i, part in enumerate(split_array):
+    print(f"part {i+1}: {part}")
+
+#47. How do you split a 2D array into multiple sub-arrays along rows?
+import numpy as np
+array2d = np.array([[1,2,3],[4,5,6],[6,7,8],[5,7,9],[3,6,9]])
+split_array = np.array_split(array2d , 3, axis = 0)
+for i,part in enumerate(split_array):
+    print(f"part {i+1} : \n{part}\n")
+
+
+48. How do you transpose a 2D array?
+import numpy as np
+array2d = np.array([[1,2,3],[4,5,6],[6,7,8]])
+transposed_array = array2d.T
+print("original array :\n", array2d)
+print("Transposed array:\n", transposed_array)
+
+49. How do you remove duplicate elements from a 1D array?
+import numpy as np
+array = np.array([1,2,3,4,5,5,4,3,2,4,5,8,7,6,6])
+unique_array = np.unique(array)
+print("original array:",array)
+print("array with unique elements:", unique_array)
+
+
+#50. How do you append a new column to an existing 2D array?
+import numpy as np
+array2d = ([[1,2,3],[4,5,6],[6,7,8]])
+new_column = np.array([[9],[0],[2]])
+updated_array = np.append(array2d, new_column, axis = 1)
+print("updated array using np.append:\n", updated_array)
+
+
+import numpy as np
+array2d = ([[1,2,3],[4,5,6],[6,7,8]])
+new_column = np.array([[9],[0],[2]])
+updated_array_cs = np.column_stack((array.2d, new_column))
+print("Updated Array using np.column_stack:\n", updated_array_cs)
+
+---------------------------------------------------------------------------------------------------------------
+1. How do you create a 1D array of integers from 0 to 9?
+import numpy as np
+array = np.arange(10)
+print(array)
+
+2. How do you create a 2D array of shape 3x3 where all elements are 5?
+import numpy as np
+# Create a 2D array of shape 3x3 with all elements equal to 5
+array = np.full((3, 3), 5)
+print(array)
+
+3. How do you create a 3D array of shape 2x3x4 filled with random integers between 1 and 10?
+import numpy as np
+array3d = np.random.randint(1,11,size = (2,3,4))
+print(array3d)
+
+#4. How do you create a 1D array of evenly spaced values between 0 and 1, with a step size of 0.1?
+import numpy as np
+array = np.arange(0, 1.1, 0.1)
+print(array)
+
+5. How do you create a 2D array of shape 4x4 where all diagonal elements are 7, and the rest are 0?
+import numpy as np
+array = np.eye(4) * 7
+print(array)
+
+import numpy as np
+array = np.diag([7,7,7,7])
+print(array)
+
+
+6. How do you create a 1D array with values from 1 to 20, but only include even numbers?
+import numpy as np
+array = np.arange(2, 21, 2)
+print(array)
+
+import numpy as np
+array = np.arange(1,21,2)
+print(array)
+
+7. How do you create a 2D array of random integers between 10 and 50 with shape 5x5?
+import numpy as np
+array = np.random.randint(10, 51, size=(5, 5))
+print(array)
+
+
+#8. How do you create a 1D array with values starting from 5 to 25 with an interval of 3?
+import numpy as np
+array = np.arange(5, 26, 3)
+print(array)
+
+9. How do you create a 2D array of shape 6x6 filled with ones along the diagonal and zeros elsewhere?
+import numpy as np
+array = np.eye(6)
+print(array)
+
+#10. How do you create a 3D array of shape 3x3x3 where each element is the value of its index?
+import numpy as np
+array = np.indices((3, 3, 3))
+print(array)
+
+import numpy as np
+array = np.arange(27).reshape(3, 3, 3)
+print(array)
+
+#11. How do you create a 1D array of shape 10 with all elements equal to the number 8?
+import numpy as np
+array = np.full(10, 8)
+print(array)
+
+#12. How do you create a 2D array of shape 3x4 with random floating-point numbers between 0 and 1?
+import numpy as np
+array = np.random.rand(3, 4)
+print(array)
+
+#13. How do you create a 3D array of zeros with shape 3x3x2?
+import numpy as np
+array = np.zeros((3, 3, 2))
+print(array)
+
+#14. How do you create a 1D array of shape 15 filled with the value of 100?
+import numpy as np
+array = np.full(15, 100)
+print(array)
+
+#15. How do you create a 2D array of random integers between 0 and 100 with shape 4x3?
+import numpy as np
+array = np.random.randint(0, 101, size=(4, 3))
+print(array)
+
+#16. How do you create a 3D array where all elements are random integers between 1 and 20, and the shape is 2x2x4?
+import numpy as np
+array = np.random.randint(1, 21, size=(2, 2, 4))
+print(array)
+
+17. How do you create a 1D array of shape 8 where all elements are 0 except for the last element, which is 1?
+ 
+import numpy as np
+array = np.zeros(8)
+array[-1] = 1
+print(array)
+
+
+18. How do you create a 2D array of shape 3x3 where all elements are 0 except the last row, which is filled with 1?
+import numpy as np
+array = np.zeros((3,3))
+array[-1,:] = 1
+print(array)
+
+# first row      array[0,:]
+# second row     array[1,:]
+# third row      array[-1,:]
+
+#19. How do you create a 3D array of shape 2x2x3 where every element is equal to 2?
+import numpy as np
+array = np.full((2, 2, 3), 2)
+print(array)
+
+#20. How do you create a 1D array of evenly spaced values between 1 and 100, with 10 elements in total?
+import numpy as np
+array = np.linspace(1, 100, num=10)
+print(array)
+
+21. How do you create a 2D array of shape 5x5 where each element is the square of its index?
+import numpy as np
+indices = np.indices((5, 5))
+array = indices[0]**2 + indices[1]**2  # Sum of squares of the indices
+print(array)
+
+#22. How do you create a 3D array of shape 2x3x3 filled with random floating-point numbers?
+import numpy as np
+array = np.random.random((2, 3, 3))
+print(array)
+
+23. How do you create a 1D array of 7 elements, where the first half is 1s and the second half is 2s?
+import numpy as np
+array = np.array([1]*4 + [2]*3)
+print(array)
+
+import numpy as np
+array = np.concatenate((np.ones(4),(np.ones(3)*2))
+print(array)
+
+#24. How do you create a 2D array of shape 3x3 where each element is the sum of its row and column index?
+import numpy as np
+array = np.indices((3,3))
+array = indices[0] + indices[1]  # Sum of row index (indices[0]) and column index (indices[1])
+print(array)
+
+#25. How do you create a 3D array of random integers between 50 and 100 with shape 3x3x3?
+import numpy as np
+array = np.random.randint(50, 101, size=(3, 3, 3))
+print(array)
+
+26. How do you create a 1D array of 10 elements with alternating 1s and 0s?
+import numpy as np
+array = np.zeros(10, dtype=int)  # Start with an array of zeros
+array[1::2] = 1  # Set every second element to 1
+print(array)
+
+array = np.arange(10) % 2
+print(array)
+
+
+#28. How do you create a 3D array of shape 3x2x2 where every element is equal to its row index?
+import numpy as np
+array = np.arange(3).reshape(3, 1, 1)  
+array = array * np.ones((1, 2, 2))
+print(array)
+
+
+#29. How do you create a 1D array of the first 12 multiples of 3?
+import numpy as np
+array = np.arange(1, 13) * 3
+print(array)
+
+#30. How do you create a 2D array of shape 3x3 where each row is the numbers from 1 to 3?
+import numpy as np
+array = np.tile(np.array([1, 2, 3]), (3, 1))
+print(array)
+
+#31. How do you create a 3D array of random floating-point numbers between -1 and 1, with shape 3x3x2?
+import numpy as np
+array = np.random.uniform(-1, 1, size=(3, 3, 2))
+print(array
+
+#32. How do you create a 1D array of 12 elements where all values are evenly spaced between 10 and 20?
+import numpy as np
+array = np.linspace(10, 20, 12)
+print(array)
+
+
+#33. How do you create a 2D array of shape 4x4 where each column is the numbers from 1 to 4?
+import numpy as np
+array = np.tile(np.arange(1, 5), (4, 1)).T
+print(array)
+
+array = [[j for j in range(1, 5)] for i in range(4)]
+print(array)
+
+# 34. How do you create a 3D array of shape 3x3x3 where each element is equal to the sum of its indices?
+import numpy as np
+array = np.zeros((3, 3, 3), dtype=int)
+for i in range(3):
+    for j in range(3):
+        for k in range(3):
+            array[i, j, k] = i + j + k
+
+print(array)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

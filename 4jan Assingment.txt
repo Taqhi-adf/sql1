@@ -1,0 +1,53 @@
+
+1.Comparison of Two Numbers 
+Input the values of a and b as 10 and 20 respectively. Use an if condition to determine which 
+number is greater and print an appropriate statement. 
+ Consider all edge cases (e.g., equal values) and handle them in your code. 
+# Input the values of a and b
+a = 10
+b = 20
+
+# Compare the numbers using if-elif-else
+if a > b:
+    print(f"The number {a} is greater than {b}.")
+elif a < b:
+    print(f"The number {b} is greater than {a}.")
+else:
+    print(f"Both numbers are equal: {a} = {b}.")
+
+
+
+2.Finding the Greatest Number:  
+Take three user inputs and determine the greatest number using an if-else condition. Handle  
+edge cases like all numbers being equal. 
+
+# Input three numbers from the user
+num1 = float(input("Enter the first number: "))
+num2 = float(input("Enter the second number: "))
+num3 = float(input("Enter the third number: "))
+
+# Determine the greatest number
+if num1 > num2 and num1 > num3:
+    print(f"The greatest number is {num1}.")
+elif num2 > num1 and num2 > num3:
+    print(f"The greatest number is {num2}.")
+elif num3 > num1 and num3 > num2:
+    print(f"The greatest number is {num3}.")
+else:
+    print(f"All numbers are equal: {num1}, {num2}, and {num3}.")
+
+
+3.Print Numbers with Loops : 
+Print numbers from 1 to 10 using a while loop.
+
+# Initialize the starting number
+number = 1
+
+# Use a while loop to print numbers from 1 to 10
+while number <= 10:
+    print(number)
+    number += 1
+
+
+
+

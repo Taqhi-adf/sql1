@@ -1,0 +1,84 @@
+import tkinter as tk                #libraries
+import nltk                          #libraries 
+from textblob import texblob     #sentiment analysis            #libraries
+from newspaper import Article                                 #libraries
+
+# pip install nltk                   #packages
+#pip install textblob                #packages
+# pip install newspaper3k             #packages
+
+nltk.download('punkt')
+
+
+
+url = 'https://www.google.com/search?q=youtujGC&sourceid=chrome&ie=UTF-8'
+article = Article(url)
+article.download(0).
+article.parse()
+
+article.nlp()
+
+print(f"Title:{article.title})
+print(f"Authors:{article.authors})
+print(f'publication Date : {article.publish_date})
+print(f"summary:{article.summary})
+
+# sentiment analysis--------------
+analysis = Texttblob(article.text)           # give words that search and gives polarity.
+print(analysis.polarity)
+print(f"sentiment:{"positive" if analysis.polarity > 0 else "neagtive" if analysis.polarity < 0 else "neutral")
+
+root = tk.Tk()    # create gui interface
+root.title("News summarizer")
+root.geometry('1200x600')
+
+tlabel = tk.Label(root,text ='Title')
+tlabel.pack()
+title = tk.Tk(root,height = 1,width = 140)
+title.config(state='disabled',bg ='#dddddd')
+title.pack()
+
+title = tk.Tk(root,height = 1,width = 140)
+title.config(state='disabled',bg ='#dddddd')
+title.pack()
+
+alabel = tk.Label(root,text='Author')
+alabel.pack()
+
+author = tk.Text(root,height=1,width=140)         #Author
+author.config(state='disabled',bg='#ddddd')
+author.pack()
+
+plabel =tk.Label(root,text='publising date')     #plabel  then slabel(summary)
+plabel.pack()
+
+
+publication = tk.Text(root,hieght=1,width=140)      #publication
+publication.config(state='disabled',bg='#dddd')
+publication.pack()
+
+slabel =tk.Label(root,text='publising date')     #plabel  then slabel(summary)
+slabel.pack()
+
+summary = tk.Text(root,hieght=1,width=140)      #publication
+summary.config(state='disabled',bg='#dddd')
+summary.pack()
+
+selabel =tk.Label(root,text='sentiment Analysis')
+selabel.pack()
+
+sentiment =tk.Text(root,hiehgt=1,width=140)
+sentiment.config(state ='disabled',bg ='#dddd')
+sentiment.pack()
+
+ulabel =tk.Label(root,text='url')     #plabel  then slabel(summary)
+ulabel.pack()
+
+utext = tk.Text(root,hieght=1,width=140)      #publication
+utext.pack()
+
+btn = tk.Button(root,text='summarize',command = summarize)
+btn.pack()
+
+root.mainloop()
+

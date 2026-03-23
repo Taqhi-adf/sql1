@@ -1,0 +1,306 @@
+#homework-2
+Variables
+1. Q1: Create a variable x and assign it the value 10. What is the type of x?
+x = 10 
+print(type(x))
+2. Q2: Write a Python program that swaps the values of two variables a and b.
+a = 1 (general thinking)
+b = 2
+c = a swaps b
+print(a)
+print(b)
+print(c)
+3. Q3: Create a variable name and assign it your full name as a string. Print the variable.
+name = str("taqhi")
+print(name)
+
+4. Q4: Declare a variable is_student and assign it the value True. What is the type of is_student?
+
+
+is_student = true 
+print(type(is_student))
+
+ 
+5. Q5: Assign the result of 5 + 10 * 3 to a variable result. What is the value of result?
+
+(5 + 10 * 3) it is bodmas bracket of division next mulitpy,addition,substraction
+x = (5 + 10 * 3)
+print(x)
+result = 35
+
+Data Types
+
+6. Q6: What is the type of the following variable: temperature = 36.5?
+
+temperature = 36.5
+print(type(temparature))
+result:float
+
+7. Q7: Write a Python program to convert the integer 100 to a string and print it.
+x=100
+a = str(x)
+print(a)
+
+8. Q8: Create a list fruits containing the names of three fruits. Access the second fruit in the list.
+
+fruits = ["apple", "banana", "cherry"]
+x, y, z = fruits
+print(x)
+print(y)  ----answer for second one
+print(z)
+
+
+9. Q9: Create a tuple coordinates with values (10, 20, 30). Can you change the first value to 15? Why or why not?
+
+sequence type x = (10, 20, 30)
+change 10 to 15 
+x[0] = 15
+print(x)
+
+
+10. Q10: Write a Python program that checks the type of a variable data and prints whether it is an integer, float, string, or list.
+
+
+type of a variable data and prints 
+whether it is an integer, float, string, or list.
+
+x = [0,1,2.2,3,4,5,taqhi]
+x = (0,1,2.2,3,4,5,taqhi)
+
+x = int(1)
+x = float(2.2)
+x= str("taqhi")
+
+print(type(x))
+
+Arithmetic Operators
+11. Q11: Write a Python program that adds two numbers and prints the result.
+
+x = 1
+y = 2
+sum = x + y
+print(sum)
+
+12. Q12: Calculate the remainder when 25 is divided by 4 and store the result in a variable remainder. Print the value.
+4)25(6 (quotient)
+  24
+-------
+   1 (remainder)
+
+x = 25
+y = 4
+remainder = 1
+z = (x/y + 1)
+print(z)
+
+
+13. Q13: Write a Python program to calculate 3 to the power of 4 using the exponentiation operator.
+x = 3
+y = 4
+print(x**y)
+
+14. Q14: If a = 15 and b = 4, what is the result of a // b?
+a = 15  
+b = 4
+4)15(3 (quotient)
+  12
+------
+   3 (remainder)
+
+print(a//b)
+result is 3(quotient)
+
+15. Q15: Write a program that multiplies two floating-point numbers and prints the result.
+x = 1.2
+y = 2.2
+print(x*y)
+
+
+Mixed Concepts
+16. Q16: Create variables length and width with values 5 and 3, respectively. Calculate and print the area of a rectangle.
+
+l = 5
+w = 3
+a = ?
+
+a = l*b
+print(a)
+
+17. Q17: Write a Python program that prompts the user to input their age and then prints the age plus 5 years.
+
+a = age
+age = age + 5
+print(age)
+
+18. Q18: If x = 10 and y = 3, write a program that calculates x / y and prints the result rounded to 2 decimal places.
+x = 10 
+y = 3
+
+print(round(x/y),2)
+
+
+3)10(3.33 (quotient)
+   9
+-------
+   10
+    9
+---------
+    10
+     9
+-----------
+     1(remainder)
+   
+19. Q19: Write a Python program that takes the radius of a circle as input and calculates the area using the formula π * radius  2. Assume π = 3.14.
+
+r = 2
+a = π * radius  2
+print(π * radius  2)
+print(a)
+
+result:(3.14*4)
+
+
+
+20. Q20: Write a Python program to perform the following operations on two variables a = 20 and b = 7:
+    - Addition
+    - Subtraction
+    - Multiplication
+    - Division
+    - Modulus
+    - Floor Division
+a = 20 
+b = 7
+
+z = a + b
+z = a - b
+z = a * b
+z = a / b
+z = a % b
+z = a // b
+
+ print(z)
+=============*****************************======================
+y = input()
+print(type(y))
+----------------------------------
+#05.09.2024 Thursday
+#Type conversion
+#input() -- it is used for taking the inputs from user
+x = input("Enter the value of x: ")
+#print(x)
+print("The value of x is", x)
+print(type(x))
+---------------------------------------------------
+
+
+
+
+
+
+#Q. 4. Write a program to calculate the division result of two numbers entered by the user.
+num1 = int(input("Enter the integer number1: "))
+num2 = int(input("Enter the integer number2: "))
+
+result = num1/num2
+result
+-----------------------------------------
+# Python program to convert an integer to a string
+
+# Initialize an integer
+num = 100
+
+# Convert the integer to a string
+num_str = str(num)
+
+# Print the converted string
+print(f"The integer {num} as a string is: '{num_str}'")
+type(num_str)
+-----------------------------------------------------------------
+#f-strings
+#formatting string
+'''
+F-strings (formatted string literals) are a way to embed expressions inside string literals
+using curly braces {}. They were introduced in Python 3.6 and are widely used due to their
+readability and ease of use.
+'''
+
+# Python program to swap values of two variables
+city1 = "Mumbai"
+city2 = "Delhi"
+
+
+#print initial values using f-strings
+print(f"Before swapping: City-1 = {city1}, City-2 = {city2}.")
+#print("Before swapping: City-1 = ", city1, "City-2 = ", city2, ".")
+
+#multiple assignment in python
+city1, city2 = city2, city1
+
+print(f"After swapping: City-1 = {city1}, City-2 = {city2}.")
+
+-------------------------------------------------------------------------
+
+#IQ2: Python is case sensitive:
+print is not equal to Print
+-----------------------------------------------
+#CW-3
+1. Write a program to calculate the sum of two numbers entered by the user.
+num1 = int(input("Enter the integer number1: "))
+num2 = int(input("Enter the integer number2: "))
+
+result = num1+num2
+result
+2. Write a program to calculate the difference between two numbers entered by the user.
+num1 = int(input("Enter the integer number1: "))
+num2 = int(input("Enter the integer number2: "))
+
+result = num1-num2
+result
+3. Write a program to calculate the product of two numbers entered by the user.
+num1 = int(input("Enter the integer number1: "))
+num2 = int(input("Enter the integer number2: "))
+
+result = num1*num2
+result
+
+5. Write a program to calculate the remainder of two numbers entered by the user.
+
+num1 = int(input("Enter the integer number1: "))
+num2 = int(input("Enter the integer number2: "))
+
+result = num1%num2
+result
+---------------------------------------------------------------------------------------
+1.Program to check if a user-entered number is even or odd  
+   - Write a Python program that takes an integer input from the user and determines whether it's even or odd.
+
+3. Program to calculate the area of a circle from a user-provided radius  
+   - Write a program that takes the radius as input from the user and calculates the area of the circle using the formula: `area = π * radius^2`.
+
+4. Program to reverse a string entered by the user  
+   - Write a Python program that takes a string input from the user and prints the reversed string.
+
+5. Program to find the largest of three numbers input by the user  
+   - Write a program that prompts the user to input three numbers and prints the largest of the three.
+-----------------------------------------------------------------------------------------------------------
+How do you use the input() function to get user input in Python?
+
+How can you prompt the user with a custom message when using input()?
+
+How do you convert the input received from input() into an integer or float?
+
+What type of data does the input() function return?
+
+How can you handle exceptions or errors when the user provides invalid input using input()?
+--------------------------------------------------------------------------------------------------------
+
+#IQ1: by default the data type of input() is str.
+#Hence there is a need of type conversion
+#i.e. one type to another type
+
+x = int(input("Enter an integer number "))
+print("The value of x is", x)
+print(type(x))
+---------------------------------------------------------------------------
+
+

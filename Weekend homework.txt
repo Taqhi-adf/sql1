@@ -1,0 +1,203 @@
+#Weekend home-work:
+
+Variables & Data Types
+1. How do you declare a variable `name` with the value "John"?
+x = 'john'
+
+2. What data type is the value `45` in Python?
+int(integer)
+
+x = 45 
+print(type(x))
+
+3. How do you check the type of a variable `x` in Python?
+print(x)
+or
+print(type(x))
+type(x) for google colab last line 
+
+4. What is the difference between an integer and a float in Python?
+int means all positive and negative numbers with whole number,float means all decimal values.
+
+5. How do you declare a variable `age` with the value `25`?
+age = 25
+
+6. What data type would the value `True` have in Python?
+bool(boolean)
+
+7. How do you assign a string `"Hello, World!"` to a variable?
+x = `"Hello, World!"`
+
+8. What is the result of the expression `type(3.14)`?
+`type(3.14)` 
+float
+
+9. How do you declare multiple variables `a`, `b`, and `c` with values `1`, `2`, and `3` on a single line?
+a, b, c = 1, 2, 3
+
+10. How can you declare an empty variable in Python?
+var = None
+
+
+`print()` & `input()`
+11. How do you print the string `"Hello"` to the console in Python?
+print("Hello")
+
+12. How do you print the value of a variable `x` using the `print()` function?
+print(x)
+
+13. How do you ask the user to input their name using the `input()` function?
+x = input(" what is your name : ")
+
+14. What function is used to read input from the user in Python?
+input()
+
+15. How can you print multiple values, such as `name` and `age`, in one `print()` statement?
+print("name" , "age")  comma separator
+
+
+16. How do you print a variable `x` along with the text `"The value of x is"`?
+
+print("the value of x is",x)
+
+17. What is the data type of the value returned by the `input()` function?
+depends on value or string
+str(string)
+
+18. How do you convert a user input to an integer using `input()`?
+
+num =int(input("enter a number"))
+
+19. Write a Python code that asks for a user’s name and prints `"Hello, [name]!"`.
+
+
+20. How do you use `input()` to ask the user for a number and store it in the variable `num`?
+
+num = input("enter a number: ")
+
+Arithmetic Operators
+21. What is the result of `5 + 3` in Python?
+x = `5 + 3`
+print(x)
+
+
+22. What does the `*` operator do in Python?
+multiplication
+
+
+23. How do you calculate the remainder of `10 / 3`?
+x = `10 / 3`
+num = num1%num2
+
+24. What is the result of the expression `4 - 2`?
+x = `4 - 2`
+print(x)
+
+25. How do you raise `2` to the power of `3` in Python?
+x = 2**3
+print(x)
+
+
+26. What is the result of `10 // 4` in Python?
+floatdivision 
+
+
+27. How do you add 5 to a variable `x` using an arithmetic operator?
+5 + x 
+print(x + 5)
+
+
+28. What does the `` operator do in Python?
+
+
+
+29. What is the result of the expression `15 % 6`?
+modullous
+
+30. How do you perform division in Python and get a floating-point result?
+x = 5.454/2
+print(x)
+
+
+Logical Operators
+31. What does the `and` operator do in Python?
+both statements true
+
+
+32. How do you check if a number `n` is both greater than 0 and less than 10?
+
+n > 0, n < 10
+print(n)
+
+33. How do you check if at least one of the conditions `x > 5` or `y < 8` is true?
+
+if 
+`x > 5` or `y < 8`if any condition is true then true
+
+34. What is the result of the expression `True and False`?
+true and false gives true
+
+35. What does the `or` operator do in Python?
+any one statement is true then result is true.
+
+36. How do you reverse the truth value of a Boolean variable `flag` using a logical operator?
+x = `flag` (and , or ,not)
+reverse(x) 
+
+37. What is the result of the expression `not True`?
+
+x = `not True`
+print(x)
+false
+
+38. How do you check if `x` is not equal to `y` in Python?
+
+x != y
+
+39. How do you check if a number `n` is not between 1 and 100 using logical operators?
+
+
+40. How do you combine the expressions `a > b` and `c < d` using logical operators?
+
+x = `a > b` 
+y = `c < d`
+z = x and y
+z = x or y
+z = x not y
+
+Assignment Operators
+41. How do you assign the value `10` to the variable `a` in Python?
+a = 10
+
+42. What does the `+=` operator do in Python?
+
+assign with increment x = x + 1
+
+43. How do you subtract 5 from a variable `x` using an assignment operator?
+ 
+-= x
+
+44. How do you multiply `a` by 2 and store the result back in `a` using an assignment operator?
+a = a * 2
+2 *= a
+ 
+
+45. How do you divide `n` by 4 and store the result back in `n` using an assignment operator?
+
+n = n/4
+4 /= n
+46. What is the difference between the `=` and `==` operators in Python?
+= means just equals == means equals to
+
+47. How do you increment the value of a variable `x` by 1 using an assignment operator?
+
+x = ++1
+48. How do you assign the remainder of `n / 2` to `n` using an assignment operator?
+n/2 % n
+
+49. What does the `//=` operator do in Python?
+
+frozenset
+
+50. How do you use an assignment operator to raise a variable `x` to the power of 3?
+x ^ 3
